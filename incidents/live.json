@@ -1,194 +1,10 @@
 {
- "generated_at": "2026-11-28T18:26:36-03:00",
+ "generated_at": "2026-11-28T23:35:30-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 107,
+ "corridor_total": 80,
  "errors": [],
  "incidents": [
-  {
-   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29187451336068000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 349,
-   "length_m": 789,
-   "description": "Tráfico parado",
-   "from": "Calle Bulnes",
-   "to": "Calle Bernardino Bravo / Avenida San Martín",
-   "road_numbers": [
-    "G-48"
-   ],
-   "start": "2026-11-28T19:41:15Z",
-   "end": "2026-11-28T22:02:15Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "entorno",
-   "dist_m": 143,
-   "route": "R5",
-   "km": 34.06,
-   "km_from": 34.06,
-   "km_to": 34.09,
-   "sector": "Buin",
-   "lat": -33.73334,
-   "lon": -70.73564,
-   "geometry": [
-    [
-     -33.73233,
-     -70.74408
-    ],
-    [
-     -33.73247,
-     -70.7427
-    ],
-    [
-     -33.7325,
-     -70.74247
-    ],
-    [
-     -33.73258,
-     -70.74183
-    ],
-    [
-     -33.73261,
-     -70.74163
-    ],
-    [
-     -33.73264,
-     -70.74134
-    ],
-    [
-     -33.7328,
-     -70.73997
-    ],
-    [
-     -33.73288,
-     -70.73922
-    ],
-    [
-     -33.73294,
-     -70.73858
-    ],
-    [
-     -33.73315,
-     -70.73723
-    ],
-    [
-     -33.73319,
-     -70.73689
-    ],
-    [
-     -33.73334,
-     -70.73564
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29276903556030000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 283,
-   "description": "Cerrado",
-   "from": "Caletera Acceso Sur",
-   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
-   "road_numbers": [],
-   "start": "2025-10-02T20:56:30Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 0,
-   "route": "ASS",
-   "km": 4.26,
-   "km_from": 4.21,
-   "km_to": 4.27,
-   "sector": "Gabriela",
-   "lat": -33.5701,
-   "lon": -70.61279,
-   "geometry": [
-    [
-     -33.56971,
-     -70.61325
-    ],
-    [
-     -33.56974,
-     -70.61352
-    ],
-    [
-     -33.56978,
-     -70.61364
-    ],
-    [
-     -33.56984,
-     -70.61369
-    ],
-    [
-     -33.56992,
-     -70.6137
-    ],
-    [
-     -33.56999,
-     -70.61369
-    ],
-    [
-     -33.57004,
-     -70.61365
-    ],
-    [
-     -33.57008,
-     -70.61359
-    ],
-    [
-     -33.5701,
-     -70.61348
-    ],
-    [
-     -33.57011,
-     -70.61334
-    ],
-    [
-     -33.5701,
-     -70.61296
-    ],
-    [
-     -33.5701,
-     -70.61279
-    ],
-    [
-     -33.57009,
-     -70.61264
-    ],
-    [
-     -33.57009,
-     -70.61248
-    ],
-    [
-     -33.57009,
-     -70.6124
-    ],
-    [
-     -33.57008,
-     -70.61203
-    ],
-    [
-     -33.57007,
-     -70.61158
-    ],
-    [
-     -33.57007,
-     -70.61136
-    ]
-   ],
-   "severity": "baja",
-   "related_works": []
-  },
   {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29276903624030000",
    "category": 8,
@@ -301,6 +117,109 @@
    "related_works": []
   },
   {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29276903556030000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 283,
+   "description": "Cerrado",
+   "from": "Caletera Acceso Sur",
+   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
+   "road_numbers": [],
+   "start": "2025-10-02T20:56:30Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "ASS",
+   "km": 4.26,
+   "km_from": 4.21,
+   "km_to": 4.27,
+   "sector": "Gabriela",
+   "lat": -33.5701,
+   "lon": -70.61279,
+   "geometry": [
+    [
+     -33.56971,
+     -70.61325
+    ],
+    [
+     -33.56974,
+     -70.61352
+    ],
+    [
+     -33.56978,
+     -70.61364
+    ],
+    [
+     -33.56984,
+     -70.61369
+    ],
+    [
+     -33.56992,
+     -70.6137
+    ],
+    [
+     -33.56999,
+     -70.61369
+    ],
+    [
+     -33.57004,
+     -70.61365
+    ],
+    [
+     -33.57008,
+     -70.61359
+    ],
+    [
+     -33.5701,
+     -70.61348
+    ],
+    [
+     -33.57011,
+     -70.61334
+    ],
+    [
+     -33.5701,
+     -70.61296
+    ],
+    [
+     -33.5701,
+     -70.61279
+    ],
+    [
+     -33.57009,
+     -70.61264
+    ],
+    [
+     -33.57009,
+     -70.61248
+    ],
+    [
+     -33.57009,
+     -70.6124
+    ],
+    [
+     -33.57008,
+     -70.61203
+    ],
+    [
+     -33.57007,
+     -70.61158
+    ],
+    [
+     -33.57007,
+     -70.61136
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29276903556014000",
    "category": 8,
    "category_name": "Vía cerrada",
@@ -334,57 +253,6 @@
     [
      -33.56835,
      -70.60881
-    ]
-   ],
-   "severity": "baja",
-   "related_works": []
-  },
-  {
-   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29184565792014000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 121,
-   "description": "Cerrado",
-   "from": "Calle Aníbal Pinto / Calle Juan Ramón Hoppe",
-   "to": "Calle Presidente Federico Errázuriz",
-   "road_numbers": [],
-   "start": "2026-09-29T23:20:30Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 252,
-   "route": "R5",
-   "km": 34.83,
-   "km_from": 34.83,
-   "km_to": 34.86,
-   "sector": "Buin",
-   "lat": -33.73952,
-   "lon": -70.73978,
-   "geometry": [
-    [
-     -33.73952,
-     -70.73978
-    ],
-    [
-     -33.7395,
-     -70.74
-    ],
-    [
-     -33.73946,
-     -70.7405
-    ],
-    [
-     -33.73945,
-     -70.74068
-    ],
-    [
-     -33.73941,
-     -70.74109
     ]
    ],
    "severity": "baja",
@@ -436,6 +304,57 @@
     [
      -33.73952,
      -70.73978
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29184565792014000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 121,
+   "description": "Cerrado",
+   "from": "Calle Aníbal Pinto / Calle Juan Ramón Hoppe",
+   "to": "Calle Presidente Federico Errázuriz",
+   "road_numbers": [],
+   "start": "2026-09-29T23:20:30Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 252,
+   "route": "R5",
+   "km": 34.83,
+   "km_from": 34.83,
+   "km_to": 34.86,
+   "sector": "Buin",
+   "lat": -33.73952,
+   "lon": -70.73978,
+   "geometry": [
+    [
+     -33.73952,
+     -70.73978
+    ],
+    [
+     -33.7395,
+     -70.74
+    ],
+    [
+     -33.73946,
+     -70.7405
+    ],
+    [
+     -33.73945,
+     -70.74068
+    ],
+    [
+     -33.73941,
+     -70.74109
     ]
    ],
    "severity": "baja",
