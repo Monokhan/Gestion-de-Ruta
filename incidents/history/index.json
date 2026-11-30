@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-29T15:55:53-03:00",
+ "generated_at": "2026-11-29T21:56:41-03:00",
  "months": {
   "2026-11": {
-   "n": 595,
-   "en_ruta": 402,
+   "n": 597,
+   "en_ruta": 404,
    "por_categoria": {
-    "Congestión": 550,
+    "Congestión": 552,
     "Vía cerrada": 38,
     "Obras": 7
    },
    "por_severidad": {
-    "alta": 253,
+    "alta": 255,
     "media": 213,
     "baja": 129
    },
