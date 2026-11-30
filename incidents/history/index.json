@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-30T06:15:55-03:00",
+ "generated_at": "2026-11-30T19:37:56-03:00",
  "months": {
   "2026-11": {
-   "n": 597,
-   "en_ruta": 404,
+   "n": 604,
+   "en_ruta": 406,
    "por_categoria": {
-    "Congestión": 552,
+    "Congestión": 559,
     "Vía cerrada": 38,
     "Obras": 7
    },
    "por_severidad": {
-    "alta": 255,
-    "media": 213,
-    "baja": 129
+    "alta": 256,
+    "media": 216,
+    "baja": 132
    },
    "file": "incidents/history/2026-11.json"
   }

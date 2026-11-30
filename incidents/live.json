@@ -1,10 +1,427 @@
 {
- "generated_at": "2026-11-30T06:15:54-03:00",
+ "generated_at": "2026-11-30T19:37:56-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 75,
+ "corridor_total": 150,
  "errors": [],
  "incidents": [
+  {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29193222204076000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 131,
+   "length_m": 192,
+   "description": "Tráfico parado",
+   "from": "G-53",
+   "to": "Calle Caletera Ruta 5 Sur",
+   "road_numbers": [
+    "G-51"
+   ],
+   "start": "2026-11-30T22:05:45Z",
+   "end": "2026-11-30T22:56:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 20,
+   "route": "R5",
+   "km": 34.12,
+   "km_from": 34.04,
+   "km_to": 34.12,
+   "sector": "Buin",
+   "lat": -33.73441,
+   "lon": -70.73426,
+   "geometry": [
+    [
+     -33.73438,
+     -70.73218
+    ],
+    [
+     -33.73438,
+     -70.73237
+    ],
+    [
+     -33.73438,
+     -70.73256
+    ],
+    [
+     -33.73439,
+     -70.73274
+    ],
+    [
+     -33.73439,
+     -70.73292
+    ],
+    [
+     -33.73439,
+     -70.73309
+    ],
+    [
+     -33.73439,
+     -70.73324
+    ],
+    [
+     -33.7344,
+     -70.73342
+    ],
+    [
+     -33.7344,
+     -70.73355
+    ],
+    [
+     -33.73441,
+     -70.73426
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29190336768013001",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 375,
+   "length_m": 683,
+   "description": "Tráfico en cola",
+   "from": "Calle Maipú",
+   "to": "Avenida Manuel Rodríguez",
+   "road_numbers": [],
+   "start": "2026-11-30T20:43:15Z",
+   "end": "2026-11-30T22:56:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 48,
+   "route": "R5",
+   "km": 34.28,
+   "km_from": 33.7,
+   "km_to": 34.28,
+   "sector": "Buin",
+   "lat": -33.73549,
+   "lon": -70.73558,
+   "geometry": [
+    [
+     -33.73549,
+     -70.73558
+    ],
+    [
+     -33.73538,
+     -70.73553
+    ],
+    [
+     -33.73449,
+     -70.73554
+    ],
+    [
+     -33.73383,
+     -70.73553
+    ],
+    [
+     -33.73369,
+     -70.73553
+    ],
+    [
+     -33.73335,
+     -70.73552
+    ],
+    [
+     -33.73278,
+     -70.73551
+    ],
+    [
+     -33.73216,
+     -70.7355
+    ],
+    [
+     -33.73192,
+     -70.7355
+    ],
+    [
+     -33.73171,
+     -70.7355
+    ],
+    [
+     -33.73146,
+     -70.73551
+    ],
+    [
+     -33.73138,
+     -70.73553
+    ],
+    [
+     -33.7313,
+     -70.73556
+    ],
+    [
+     -33.73108,
+     -70.73568
+    ],
+    [
+     -33.731,
+     -70.73572
+    ],
+    [
+     -33.73091,
+     -70.73578
+    ],
+    [
+     -33.73086,
+     -70.73582
+    ],
+    [
+     -33.73082,
+     -70.73586
+    ],
+    [
+     -33.73029,
+     -70.73612
+    ],
+    [
+     -33.73015,
+     -70.7362
+    ],
+    [
+     -33.72962,
+     -70.73652
+    ],
+    [
+     -33.72955,
+     -70.73656
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29204764840022000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 106,
+   "length_m": 249,
+   "description": "Tráfico parado",
+   "from": "Autopista Central",
+   "to": "Calle Ribera Norte Rio Maipo",
+   "road_numbers": [],
+   "start": "2026-11-30T20:43:15Z",
+   "end": "2026-11-30T22:56:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 101,
+   "route": "R5",
+   "km": 29.5,
+   "km_from": 29.5,
+   "km_to": 29.5,
+   "sector": "Buin",
+   "lat": -33.6938,
+   "lon": -70.72338,
+   "geometry": [
+    [
+     -33.69341,
+     -70.72275
+    ],
+    [
+     -33.69356,
+     -70.72273
+    ],
+    [
+     -33.69361,
+     -70.72273
+    ],
+    [
+     -33.69369,
+     -70.72275
+    ],
+    [
+     -33.69375,
+     -70.72279
+    ],
+    [
+     -33.6938,
+     -70.72286
+    ],
+    [
+     -33.69381,
+     -70.72294
+    ],
+    [
+     -33.69384,
+     -70.72308
+    ],
+    [
+     -33.69383,
+     -70.72324
+    ],
+    [
+     -33.6938,
+     -70.72338
+    ],
+    [
+     -33.69376,
+     -70.72346
+    ],
+    [
+     -33.69371,
+     -70.72352
+    ],
+    [
+     -33.69363,
+     -70.72356
+    ],
+    [
+     -33.69348,
+     -70.72363
+    ],
+    [
+     -33.69304,
+     -70.72378
+    ],
+    [
+     -33.69279,
+     -70.72389
+    ],
+    [
+     -33.69269,
+     -70.72396
+    ],
+    [
+     -33.69258,
+     -70.72405
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29187451300006000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 466,
+   "length_m": 656,
+   "description": "Tráfico parado",
+   "from": "Calle Maipú",
+   "to": "Avenida Manuel Rodríguez",
+   "road_numbers": [],
+   "start": "2026-11-30T20:26:15Z",
+   "end": "2026-11-30T23:06:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 350,
+   "route": "R5",
+   "km": 34.38,
+   "km_from": 34.25,
+   "km_to": 34.38,
+   "sector": "Buin",
+   "lat": -33.73527,
+   "lon": -70.73901,
+   "geometry": [
+    [
+     -33.73527,
+     -70.73901
+    ],
+    [
+     -33.73414,
+     -70.73878
+    ],
+    [
+     -33.7333,
+     -70.73864
+    ],
+    [
+     -33.73294,
+     -70.73858
+    ],
+    [
+     -33.73233,
+     -70.73848
+    ],
+    [
+     -33.73181,
+     -70.7384
+    ],
+    [
+     -33.73142,
+     -70.73834
+    ],
+    [
+     -33.73111,
+     -70.73829
+    ],
+    [
+     -33.73061,
+     -70.73821
+    ],
+    [
+     -33.72994,
+     -70.73808
+    ],
+    [
+     -33.72944,
+     -70.738
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29158595320012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 142,
+   "length_m": 249,
+   "description": "Tráfico parado",
+   "from": "Avenida Presidente José Joaquín Prieto Vial / Calle Diez Oriente",
+   "to": "Calle Gilda Diaz Giron",
+   "road_numbers": [],
+   "start": "2026-11-30T22:13:45Z",
+   "end": "2026-11-30T22:56:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 266,
+   "route": "R5",
+   "km": 43.0,
+   "km_from": 43.0,
+   "km_to": 43.0,
+   "sector": "Paine",
+   "lat": -33.81329,
+   "lon": -70.74737,
+   "geometry": [
+    [
+     -33.81329,
+     -70.74737
+    ],
+    [
+     -33.81332,
+     -70.74719
+    ],
+    [
+     -33.81348,
+     -70.74584
+    ],
+    [
+     -33.81363,
+     -70.74471
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
   {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29276903624030000",
    "category": 8,
@@ -220,6 +637,117 @@
    "related_works": []
   },
   {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29020086592027000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 1,
+   "magnitude_name": "menor",
+   "delay_s": 65,
+   "length_m": 323,
+   "description": "Tráfico lento",
+   "from": "Carretera Panamericana Sur",
+   "to": "Camino H-210 / Camino H-30",
+   "road_numbers": [],
+   "start": "2026-11-30T22:23:15Z",
+   "end": "2026-11-30T22:56:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 21,
+   "route": "R5",
+   "km": 89.11,
+   "km_from": 88.86,
+   "km_to": 89.11,
+   "sector": "By Pass Rancagua",
+   "lat": -34.18538,
+   "lon": -70.78867,
+   "geometry": [
+    [
+     -34.18538,
+     -70.78867
+    ],
+    [
+     -34.18523,
+     -70.78867
+    ],
+    [
+     -34.18478,
+     -70.78875
+    ],
+    [
+     -34.18464,
+     -70.78875
+    ],
+    [
+     -34.18457,
+     -70.78874
+    ],
+    [
+     -34.18447,
+     -70.78872
+    ],
+    [
+     -34.18434,
+     -70.78868
+    ],
+    [
+     -34.18425,
+     -70.78864
+    ],
+    [
+     -34.1842,
+     -70.78861
+    ],
+    [
+     -34.18415,
+     -70.78859
+    ],
+    [
+     -34.18397,
+     -70.78848
+    ],
+    [
+     -34.1837,
+     -70.78825
+    ],
+    [
+     -34.18339,
+     -70.78794
+    ],
+    [
+     -34.18332,
+     -70.78787
+    ],
+    [
+     -34.18325,
+     -70.7878
+    ],
+    [
+     -34.18305,
+     -70.78761
+    ],
+    [
+     -34.18299,
+     -70.78753
+    ],
+    [
+     -34.18292,
+     -70.78745
+    ],
+    [
+     -34.18289,
+     -70.7874
+    ],
+    [
+     -34.18285,
+     -70.78736
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29276903556014000",
    "category": 8,
    "category_name": "Vía cerrada",
@@ -253,6 +781,154 @@
     [
      -33.56835,
      -70.60881
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29265361016036001",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 182,
+   "length_m": 410,
+   "description": "Tráfico en cola",
+   "from": "Calle La Viña",
+   "to": "Calle Eyzaguirre",
+   "road_numbers": [],
+   "start": "2026-11-30T22:13:15Z",
+   "end": "2026-11-30T22:56:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 255,
+   "route": "ASS",
+   "km": 9.5,
+   "km_from": 9.5,
+   "km_to": 9.5,
+   "sector": "Sargento Menadier",
+   "lat": -33.61499,
+   "lon": -70.59761,
+   "geometry": [
+    [
+     -33.61446,
+     -70.59323
+    ],
+    [
+     -33.61447,
+     -70.59341
+    ],
+    [
+     -33.61449,
+     -70.59362
+    ],
+    [
+     -33.61452,
+     -70.59383
+    ],
+    [
+     -33.61458,
+     -70.59428
+    ],
+    [
+     -33.61464,
+     -70.59475
+    ],
+    [
+     -33.6147,
+     -70.59521
+    ],
+    [
+     -33.61478,
+     -70.59584
+    ],
+    [
+     -33.61478,
+     -70.59586
+    ],
+    [
+     -33.6148,
+     -70.59607
+    ],
+    [
+     -33.61499,
+     -70.59761
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29187451332084000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 162,
+   "length_m": 638,
+   "description": "Tráfico en cola",
+   "from": "Calle Balmaceda",
+   "to": "Calle Balmaceda / Avenida San Martín",
+   "road_numbers": [
+    "G-48"
+   ],
+   "start": "2026-11-30T21:06:45Z",
+   "end": "2026-11-30T22:56:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 143,
+   "route": "R5",
+   "km": 34.06,
+   "km_from": 34.06,
+   "km_to": 34.09,
+   "sector": "Buin",
+   "lat": -33.73334,
+   "lon": -70.73564,
+   "geometry": [
+    [
+     -33.7325,
+     -70.74247
+    ],
+    [
+     -33.73258,
+     -70.74183
+    ],
+    [
+     -33.73261,
+     -70.74163
+    ],
+    [
+     -33.73264,
+     -70.74134
+    ],
+    [
+     -33.7328,
+     -70.73997
+    ],
+    [
+     -33.73288,
+     -70.73922
+    ],
+    [
+     -33.73294,
+     -70.73858
+    ],
+    [
+     -33.73315,
+     -70.73723
+    ],
+    [
+     -33.73319,
+     -70.73689
+    ],
+    [
+     -33.73334,
+     -70.73564
     ]
    ],
    "severity": "baja",
@@ -355,6 +1031,83 @@
     [
      -33.73941,
      -70.74109
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL28627649696060002",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 95,
+   "length_m": 338,
+   "description": "Tráfico en cola",
+   "from": "Calle Alberto Orrego Luco",
+   "to": "Calle Las Heras Sur",
+   "road_numbers": [
+    "J-615"
+   ],
+   "start": "2026-11-30T19:06:15Z",
+   "end": "2026-11-30T22:56:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 86,
+   "route": "R5",
+   "km": 189.81,
+   "km_from": 189.81,
+   "km_to": 189.81,
+   "sector": "Curicó",
+   "lat": -34.98417,
+   "lon": -71.21552,
+   "geometry": [
+    [
+     -34.98658,
+     -71.21326
+    ],
+    [
+     -34.9865,
+     -71.21334
+    ],
+    [
+     -34.98643,
+     -71.21341
+    ],
+    [
+     -34.9862,
+     -71.21362
+    ],
+    [
+     -34.98618,
+     -71.21364
+    ],
+    [
+     -34.98608,
+     -71.21373
+    ],
+    [
+     -34.98602,
+     -71.2138
+    ],
+    [
+     -34.98586,
+     -71.21394
+    ],
+    [
+     -34.98548,
+     -71.21428
+    ],
+    [
+     -34.98515,
+     -71.2146
+    ],
+    [
+     -34.98417,
+     -71.21552
     ]
    ],
    "severity": "baja",
