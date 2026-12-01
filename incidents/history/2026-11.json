@@ -60607,7 +60607,8 @@
    "first_seen": "2026-11-23T21:28:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29276903556030000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29276903556030000",
@@ -60714,7 +60715,8 @@
    "first_seen": "2026-11-23T21:28:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29115310888009000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29115310888009000",
@@ -60955,7 +60957,8 @@
    "first_seen": "2026-11-23T21:28:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29184565720014000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29184565720014000",
@@ -61010,7 +61013,8 @@
    "first_seen": "2026-11-23T21:28:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29184565792014000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTR29184565792014000",
@@ -61065,7 +61069,8 @@
    "first_seen": "2026-11-23T21:28:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29282675036017000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29282675036017000",
@@ -63746,7 +63751,8 @@
    "first_seen": "2026-11-24T17:50:45-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29187451228022000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29187451228022000",
@@ -65813,7 +65819,8 @@
    "first_seen": "2026-11-25T19:43:44-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29204764840022002": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29204764840022002",
@@ -69392,7 +69399,8 @@
    "first_seen": "2026-11-30T19:37:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29187451300006000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29187451300006000",
@@ -69471,7 +69479,8 @@
    "first_seen": "2026-11-30T19:37:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29158595320012000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29158595320012000",
@@ -69522,7 +69531,8 @@
    "first_seen": "2026-11-30T19:37:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29020086592027000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29020086592027000",
@@ -69637,7 +69647,8 @@
    "first_seen": "2026-11-30T19:37:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29265361016036001": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29265361016036001",
@@ -69716,7 +69727,8 @@
    "first_seen": "2026-11-30T19:37:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29187451332084000": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL29187451332084000",
@@ -69793,7 +69805,8 @@
    "first_seen": "2026-11-30T19:37:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   },
   "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL28627649696060002": {
    "id": "TTI-b6af0dc0-690c-4ad4-bc15-f1c77b3e6361-TTL28627649696060002",
@@ -69874,7 +69887,8 @@
    "first_seen": "2026-11-30T19:37:56-03:00",
    "notified": false,
    "last_seen": "2026-11-30T19:37:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-01T08:10:04-03:00"
   }
  }
 }
