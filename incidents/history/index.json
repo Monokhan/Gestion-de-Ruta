@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T13:21:06-03:00",
+ "generated_at": "2026-12-04T20:28:41-03:00",
  "months": {
   "2026-11": {
    "n": 604,
@@ -17,15 +17,15 @@
    "file": "incidents/history/2026-11.json"
   },
   "2026-12": {
-   "n": 88,
-   "en_ruta": 53,
+   "n": 98,
+   "en_ruta": 63,
    "por_categoria": {
-    "Congestión": 83,
-    "Vía cerrada": 5
+    "Congestión": 91,
+    "Vía cerrada": 7
    },
    "por_severidad": {
-    "alta": 35,
-    "media": 33,
+    "alta": 40,
+    "media": 38,
     "baja": 20
    },
    "file": "incidents/history/2026-12.json"
