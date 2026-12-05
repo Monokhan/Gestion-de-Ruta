@@ -4182,7 +4182,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-05T10:53:07-03:00",
+   "last_seen": "2026-12-05T18:36:19-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29276903556030000": {
@@ -4289,7 +4289,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-05T10:53:07-03:00",
+   "last_seen": "2026-12-05T18:36:19-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29178794492030000": {
@@ -4466,7 +4466,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-05T10:53:07-03:00",
+   "last_seen": "2026-12-05T18:36:19-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565792014000": {
@@ -4521,7 +4521,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-05T10:53:07-03:00",
+   "last_seen": "2026-12-05T18:36:19-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565720014000": {
@@ -4576,7 +4576,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-05T10:53:07-03:00",
+   "last_seen": "2026-12-05T18:36:19-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29022972168035000": {
@@ -11200,7 +11200,7 @@
    "related_works": [],
    "first_seen": "2026-12-05T01:40:42-03:00",
    "notified": false,
-   "last_seen": "2026-12-05T10:53:07-03:00",
+   "last_seen": "2026-12-05T18:36:19-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR28835410296030000": {
@@ -11251,7 +11251,7 @@
    "related_works": [],
    "first_seen": "2026-12-05T01:40:42-03:00",
    "notified": false,
-   "last_seen": "2026-12-05T10:53:07-03:00",
+   "last_seen": "2026-12-05T18:36:19-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29285560360049000": {
@@ -11449,7 +11449,8 @@
    "first_seen": "2026-12-05T10:53:07-03:00",
    "notified": false,
    "last_seen": "2026-12-05T10:53:07-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T18:36:19-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29279789204022000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29279789204022000",
@@ -11572,7 +11573,8 @@
    "first_seen": "2026-12-05T10:53:07-03:00",
    "notified": false,
    "last_seen": "2026-12-05T10:53:07-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T18:36:19-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29276904064032000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29276904064032000",
@@ -11769,7 +11771,8 @@
    "first_seen": "2026-12-05T10:53:07-03:00",
    "notified": false,
    "last_seen": "2026-12-05T10:53:07-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T18:36:19-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28896006892033000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28896006892033000",
@@ -11966,6 +11969,247 @@
    "first_seen": "2026-12-05T10:53:07-03:00",
    "notified": false,
    "last_seen": "2026-12-05T10:53:07-03:00",
+   "active": false,
+   "cleared_at": "2026-12-05T18:36:19-03:00"
+  },
+  "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29274017864027001": {
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29274017864027001",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 448,
+   "length_m": 702,
+   "description": "Tráfico parado",
+   "from": "Avenida Creta Norte",
+   "to": "Autopista Acceso Sur / Caletera Acceso Sur",
+   "road_numbers": [],
+   "start": "2026-12-05T19:41:45Z",
+   "end": "2026-12-05T22:05:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 4,
+   "route": "ASS",
+   "km": 5.72,
+   "km_from": 5.72,
+   "km_to": 5.72,
+   "sector": "Gabriela",
+   "lat": -33.58312,
+   "lon": -70.6107,
+   "geometry": [
+    [
+     -33.58217,
+     -70.60369
+    ],
+    [
+     -33.58225,
+     -70.60425
+    ],
+    [
+     -33.5824,
+     -70.60525
+    ],
+    [
+     -33.58244,
+     -70.60556
+    ],
+    [
+     -33.58247,
+     -70.60584
+    ],
+    [
+     -33.5825,
+     -70.60603
+    ],
+    [
+     -33.58254,
+     -70.60632
+    ],
+    [
+     -33.58255,
+     -70.60641
+    ],
+    [
+     -33.58257,
+     -70.60656
+    ],
+    [
+     -33.58259,
+     -70.60668
+    ],
+    [
+     -33.5826,
+     -70.60676
+    ],
+    [
+     -33.58266,
+     -70.60723
+    ],
+    [
+     -33.58268,
+     -70.60736
+    ],
+    [
+     -33.58272,
+     -70.60763
+    ],
+    [
+     -33.58277,
+     -70.60803
+    ],
+    [
+     -33.58289,
+     -70.60885
+    ],
+    [
+     -33.58296,
+     -70.6093
+    ],
+    [
+     -33.58299,
+     -70.6096
+    ],
+    [
+     -33.583,
+     -70.60973
+    ],
+    [
+     -33.58301,
+     -70.60984
+    ],
+    [
+     -33.58312,
+     -70.6107
+    ],
+    [
+     -33.58314,
+     -70.6108
+    ],
+    [
+     -33.58315,
+     -70.61089
+    ],
+    [
+     -33.58318,
+     -70.61107
+    ],
+    [
+     -33.5832,
+     -70.61117
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-05T18:36:19-03:00",
+   "notified": false,
+   "last_seen": "2026-12-05T18:36:19-03:00",
+   "active": true
+  },
+  "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29190336804012001": {
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29190336804012001",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 215,
+   "length_m": 800,
+   "description": "Tráfico en cola",
+   "from": "Calle Manuel Montt",
+   "to": "Calle Caletera Ruta 5 Sur",
+   "road_numbers": [
+    "G-48"
+   ],
+   "start": "2026-12-05T19:22:15Z",
+   "end": "2026-12-05T22:02:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 13,
+   "route": "R5",
+   "km": 34.01,
+   "km_from": 34.01,
+   "km_to": 34.09,
+   "sector": "Buin",
+   "lat": -33.73334,
+   "lon": -70.73414,
+   "geometry": [
+    [
+     -33.73247,
+     -70.7427
+    ],
+    [
+     -33.7325,
+     -70.74247
+    ],
+    [
+     -33.73258,
+     -70.74183
+    ],
+    [
+     -33.73261,
+     -70.74163
+    ],
+    [
+     -33.73264,
+     -70.74134
+    ],
+    [
+     -33.7328,
+     -70.73997
+    ],
+    [
+     -33.73288,
+     -70.73922
+    ],
+    [
+     -33.73294,
+     -70.73858
+    ],
+    [
+     -33.73315,
+     -70.73723
+    ],
+    [
+     -33.73319,
+     -70.73689
+    ],
+    [
+     -33.73334,
+     -70.73564
+    ],
+    [
+     -33.73335,
+     -70.73552
+    ],
+    [
+     -33.73335,
+     -70.73481
+    ],
+    [
+     -33.73335,
+     -70.73461
+    ],
+    [
+     -33.73334,
+     -70.7345
+    ],
+    [
+     -33.73334,
+     -70.73435
+    ],
+    [
+     -33.73334,
+     -70.73414
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-05T18:36:19-03:00",
+   "notified": false,
+   "last_seen": "2026-12-05T18:36:19-03:00",
    "active": true
   }
  }
