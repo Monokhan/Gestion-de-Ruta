@@ -4182,7 +4182,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-04T20:28:41-03:00",
+   "last_seen": "2026-12-05T01:40:42-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29276903556030000": {
@@ -4289,7 +4289,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-04T20:28:41-03:00",
+   "last_seen": "2026-12-05T01:40:42-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29178794492030000": {
@@ -4466,7 +4466,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-04T20:28:41-03:00",
+   "last_seen": "2026-12-05T01:40:42-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565792014000": {
@@ -4521,7 +4521,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-04T20:28:41-03:00",
+   "last_seen": "2026-12-05T01:40:42-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565720014000": {
@@ -4576,7 +4576,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-04T20:28:41-03:00",
+   "last_seen": "2026-12-05T01:40:42-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29022972168035000": {
@@ -6203,7 +6203,8 @@
    "first_seen": "2026-12-03T08:36:46-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29274017864043000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29274017864043000",
@@ -9686,7 +9687,8 @@
    "first_seen": "2026-12-04T13:21:06-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29285560396025000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29285560396025000",
@@ -9817,7 +9819,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29285560284161000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29285560284161000",
@@ -10014,7 +10017,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29279789228004000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29279789228004000",
@@ -10069,7 +10073,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29279789156004000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29279789156004000",
@@ -10140,7 +10145,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28630535168020000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28630535168020000",
@@ -10197,7 +10203,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29279789204054000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29279789204054000",
@@ -10304,7 +10311,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29274017864027000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29274017864027000",
@@ -10479,7 +10487,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29201879020200000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29201879020200000",
@@ -10676,7 +10685,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29190336848027000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29190336848027000",
@@ -10743,7 +10753,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29285560400040003": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29285560400040003",
@@ -10940,6 +10951,306 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-04T20:28:41-03:00",
+   "active": false,
+   "cleared_at": "2026-12-05T01:40:42-03:00"
+  },
+  "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28942176180017000": {
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28942176180017000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 1766,
+   "length_m": 8352,
+   "description": "Tráfico parado",
+   "from": "Calle a San Fernando",
+   "to": "Rengo",
+   "road_numbers": [
+    "5"
+   ],
+   "start": "2026-12-05T01:50:45Z",
+   "end": "2026-12-05T05:40:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "R5",
+   "km": 110.69,
+   "km_from": 106.65,
+   "km_to": 115.0,
+   "sector": "Rengo",
+   "lat": -34.36775,
+   "lon": -70.85311,
+   "geometry": [
+    [
+     -34.33474,
+     -70.83471
+    ],
+    [
+     -34.33655,
+     -70.83533
+    ],
+    [
+     -34.337,
+     -70.83551
+    ],
+    [
+     -34.33913,
+     -70.83671
+    ],
+    [
+     -34.34259,
+     -70.83871
+    ],
+    [
+     -34.34436,
+     -70.83972
+    ],
+    [
+     -34.34511,
+     -70.84014
+    ],
+    [
+     -34.34729,
+     -70.8414
+    ],
+    [
+     -34.34922,
+     -70.8425
+    ],
+    [
+     -34.34973,
+     -70.84279
+    ],
+    [
+     -34.35164,
+     -70.84391
+    ],
+    [
+     -34.35543,
+     -70.84608
+    ],
+    [
+     -34.35785,
+     -70.84745
+    ],
+    [
+     -34.3598,
+     -70.84859
+    ],
+    [
+     -34.36206,
+     -70.84988
+    ],
+    [
+     -34.36405,
+     -70.851
+    ],
+    [
+     -34.36607,
+     -70.85216
+    ],
+    [
+     -34.36695,
+     -70.85265
+    ],
+    [
+     -34.36962,
+     -70.85419
+    ],
+    [
+     -34.37272,
+     -70.85598
+    ],
+    [
+     -34.3757,
+     -70.85769
+    ],
+    [
+     -34.37628,
+     -70.85802
+    ],
+    [
+     -34.37862,
+     -70.85936
+    ],
+    [
+     -34.38047,
+     -70.86042
+    ],
+    [
+     -34.3819,
+     -70.86123
+    ],
+    [
+     -34.38314,
+     -70.86195
+    ],
+    [
+     -34.38552,
+     -70.86329
+    ],
+    [
+     -34.38598,
+     -70.86355
+    ],
+    [
+     -34.38774,
+     -70.86457
+    ],
+    [
+     -34.38881,
+     -70.86518
+    ],
+    [
+     -34.39047,
+     -70.86613
+    ],
+    [
+     -34.39271,
+     -70.86741
+    ],
+    [
+     -34.39357,
+     -70.86791
+    ],
+    [
+     -34.39418,
+     -70.86826
+    ],
+    [
+     -34.39569,
+     -70.86912
+    ],
+    [
+     -34.3981,
+     -70.87051
+    ],
+    [
+     -34.39998,
+     -70.87159
+    ],
+    [
+     -34.40178,
+     -70.87263
+    ],
+    [
+     -34.40215,
+     -70.87284
+    ],
+    [
+     -34.40276,
+     -70.8732
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-05T01:40:42-03:00",
+   "notified": false,
+   "last_seen": "2026-12-05T01:40:42-03:00",
+   "active": true
+  },
+  "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR28835410224030000": {
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR28835410224030000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 267,
+   "description": "Cerrado",
+   "from": "Calle Las Golondrinas",
+   "to": "Avenida Bernardo O'Higgins",
+   "road_numbers": [],
+   "start": "2026-12-05T00:47:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 278,
+   "route": "R5",
+   "km": 136.49,
+   "km_from": 136.42,
+   "km_to": 136.49,
+   "sector": "San Fernando",
+   "lat": -34.57477,
+   "lon": -70.97407,
+   "geometry": [
+    [
+     -34.57349,
+     -70.97654
+    ],
+    [
+     -34.57359,
+     -70.97634
+    ],
+    [
+     -34.57428,
+     -70.97502
+    ],
+    [
+     -34.57477,
+     -70.97407
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-05T01:40:42-03:00",
+   "notified": false,
+   "last_seen": "2026-12-05T01:40:42-03:00",
+   "active": true
+  },
+  "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR28835410296030000": {
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR28835410296030000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 267,
+   "description": "Cerrado",
+   "from": "Avenida Bernardo O'Higgins",
+   "to": "Calle Las Golondrinas",
+   "road_numbers": [],
+   "start": "2026-12-05T00:46:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 278,
+   "route": "R5",
+   "km": 136.49,
+   "km_from": 136.42,
+   "km_to": 136.49,
+   "sector": "San Fernando",
+   "lat": -34.57477,
+   "lon": -70.97407,
+   "geometry": [
+    [
+     -34.57477,
+     -70.97407
+    ],
+    [
+     -34.57428,
+     -70.97502
+    ],
+    [
+     -34.57359,
+     -70.97634
+    ],
+    [
+     -34.57349,
+     -70.97654
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-05T01:40:42-03:00",
+   "notified": false,
+   "last_seen": "2026-12-05T01:40:42-03:00",
    "active": true
   }
  }
