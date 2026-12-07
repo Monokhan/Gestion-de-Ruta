@@ -1,154 +1,135 @@
 {
- "generated_at": "2026-12-06T22:12:35-03:00",
+ "generated_at": "2026-12-07T06:50:20-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 97,
+ "corridor_total": 78,
  "errors": [],
  "incidents": [
   {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29279789228004000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 124,
-   "description": "Cerrado",
-   "from": "Pasaje La Herradura",
-   "to": "Pasaje Los Olmecas",
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29115310744035000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 147,
+   "length_m": 827,
+   "description": "Tráfico en cola",
+   "from": "Carretera Panamericana Sur",
+   "to": "Carretera Panamericana Sur",
    "road_numbers": [],
-   "start": "2026-12-06T23:06:45Z",
-   "end": null,
+   "start": "2026-12-07T09:34:15Z",
+   "end": "2026-12-07T10:09:15Z",
    "last_report": null,
-   "probability": "probable",
+   "probability": "certain",
    "relation": "ruta",
-   "dist_m": 7,
-   "route": "ASS",
-   "km": 3.18,
-   "km_from": 3.18,
-   "km_to": 3.24,
-   "sector": "Gabriela",
-   "lat": -33.56062,
-   "lon": -70.61524,
+   "dist_m": 12,
+   "route": "R5",
+   "km": 61.52,
+   "km_from": 60.7,
+   "km_to": 61.52,
+   "sector": "San Francisco Mostazal",
+   "lat": -33.96915,
+   "lon": -70.70759,
    "geometry": [
     [
-     -33.56062,
-     -70.61524
+     -33.96915,
+     -70.70759
     ],
     [
-     -33.56065,
-     -70.61532
+     -33.96897,
+     -70.70759
     ],
     [
-     -33.56072,
-     -70.61543
+     -33.96885,
+     -70.70758
     ],
     [
-     -33.56077,
-     -70.61551
+     -33.9685,
+     -70.7077
     ],
     [
-     -33.56081,
-     -70.61556
+     -33.96781,
+     -70.70796
     ],
     [
-     -33.56085,
-     -70.61561
+     -33.96768,
+     -70.70801
     ],
     [
-     -33.56098,
-     -70.61573
+     -33.96737,
+     -70.70813
     ],
     [
-     -33.56113,
-     -70.61594
+     -33.96722,
+     -70.70819
     ],
     [
-     -33.56137,
-     -70.61622
+     -33.96707,
+     -70.70824
+    ],
+    [
+     -33.96664,
+     -70.7084
+    ],
+    [
+     -33.96591,
+     -70.70869
+    ],
+    [
+     -33.96567,
+     -70.70877
+    ],
+    [
+     -33.96548,
+     -70.70884
+    ],
+    [
+     -33.96423,
+     -70.70932
+    ],
+    [
+     -33.96383,
+     -70.70947
+    ],
+    [
+     -33.96363,
+     -70.70953
+    ],
+    [
+     -33.96355,
+     -70.70956
+    ],
+    [
+     -33.9633,
+     -70.70966
+    ],
+    [
+     -33.96318,
+     -70.70971
+    ],
+    [
+     -33.96284,
+     -70.70985
+    ],
+    [
+     -33.96261,
+     -70.70996
+    ],
+    [
+     -33.9625,
+     -70.71002
+    ],
+    [
+     -33.96241,
+     -70.71007
+    ],
+    [
+     -33.96211,
+     -70.71032
     ]
    ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29279789156004000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 151,
-   "description": "Cerrado",
-   "from": "Pasaje Los Olmecas",
-   "to": "Pasaje El Piano",
-   "road_numbers": [],
-   "start": "2026-12-06T23:11:45Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 0,
-   "route": "ASS",
-   "km": 3.18,
-   "km_from": 3.18,
-   "km_to": 3.24,
-   "sector": "Gabriela",
-   "lat": -33.56058,
-   "lon": -70.61517,
-   "geometry": [
-    [
-     -33.56137,
-     -70.61622
-    ],
-    [
-     -33.56113,
-     -70.61594
-    ],
-    [
-     -33.56098,
-     -70.61573
-    ],
-    [
-     -33.56085,
-     -70.61561
-    ],
-    [
-     -33.56081,
-     -70.61556
-    ],
-    [
-     -33.56077,
-     -70.61551
-    ],
-    [
-     -33.56072,
-     -70.61543
-    ],
-    [
-     -33.56065,
-     -70.61532
-    ],
-    [
-     -33.56062,
-     -70.61524
-    ],
-    [
-     -33.56058,
-     -70.61517
-    ],
-    [
-     -33.56056,
-     -70.61505
-    ],
-    [
-     -33.56054,
-     -70.61496
-    ]
-   ],
-   "severity": "alta",
+   "severity": "media",
    "related_works": []
   },
   {
@@ -240,6 +221,75 @@
     [
      -34.57349,
      -70.97654
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28699788572020000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 563,
+   "length_m": 258,
+   "description": "Tráfico parado",
+   "from": "J-20",
+   "to": "Teno",
+   "road_numbers": [
+    "J-310"
+   ],
+   "start": "2026-12-07T09:47:45Z",
+   "end": "2026-12-07T10:22:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 110,
+   "route": "R5",
+   "km": 172.29,
+   "km_from": 172.29,
+   "km_to": 172.39,
+   "sector": "Teno",
+   "lat": -34.85189,
+   "lon": -71.11891,
+   "geometry": [
+    [
+     -34.85089,
+     -71.12146
+    ],
+    [
+     -34.85098,
+     -71.12123
+    ],
+    [
+     -34.85108,
+     -71.121
+    ],
+    [
+     -34.85116,
+     -71.12079
+    ],
+    [
+     -34.85129,
+     -71.12046
+    ],
+    [
+     -34.85159,
+     -71.11972
+    ],
+    [
+     -34.85162,
+     -71.11965
+    ],
+    [
+     -34.85175,
+     -71.11927
+    ],
+    [
+     -34.85189,
+     -71.11891
     ]
    ],
    "severity": "media",
@@ -499,57 +549,6 @@
    "related_works": []
   },
   {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565720014000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 121,
-   "description": "Cerrado",
-   "from": "Calle Presidente Federico Errázuriz",
-   "to": "Calle Aníbal Pinto / Calle Juan Ramón Hoppe",
-   "road_numbers": [],
-   "start": "2026-09-29T17:56:00Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 252,
-   "route": "R5",
-   "km": 34.83,
-   "km_from": 34.83,
-   "km_to": 34.86,
-   "sector": "Buin",
-   "lat": -33.73952,
-   "lon": -70.73978,
-   "geometry": [
-    [
-     -33.73941,
-     -70.74109
-    ],
-    [
-     -33.73945,
-     -70.74068
-    ],
-    [
-     -33.73946,
-     -70.7405
-    ],
-    [
-     -33.7395,
-     -70.74
-    ],
-    [
-     -33.73952,
-     -70.73978
-    ]
-   ],
-   "severity": "baja",
-   "related_works": []
-  },
-  {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565792014000",
    "category": 8,
    "category_name": "Vía cerrada",
@@ -595,6 +594,57 @@
     [
      -33.73941,
      -70.74109
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565720014000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 121,
+   "description": "Cerrado",
+   "from": "Calle Presidente Federico Errázuriz",
+   "to": "Calle Aníbal Pinto / Calle Juan Ramón Hoppe",
+   "road_numbers": [],
+   "start": "2026-09-29T17:56:00Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 252,
+   "route": "R5",
+   "km": 34.83,
+   "km_from": 34.83,
+   "km_to": 34.86,
+   "sector": "Buin",
+   "lat": -33.73952,
+   "lon": -70.73978,
+   "geometry": [
+    [
+     -33.73941,
+     -70.74109
+    ],
+    [
+     -33.73945,
+     -70.74068
+    ],
+    [
+     -33.73946,
+     -70.7405
+    ],
+    [
+     -33.7395,
+     -70.74
+    ],
+    [
+     -33.73952,
+     -70.73978
     ]
    ],
    "severity": "baja",

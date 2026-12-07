@@ -4182,7 +4182,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-06T22:12:35-03:00",
+   "last_seen": "2026-12-07T06:50:20-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29276903556030000": {
@@ -4289,7 +4289,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-06T22:12:35-03:00",
+   "last_seen": "2026-12-07T06:50:20-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29178794492030000": {
@@ -4466,7 +4466,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-06T22:12:35-03:00",
+   "last_seen": "2026-12-07T06:50:20-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565792014000": {
@@ -4521,7 +4521,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-06T22:12:35-03:00",
+   "last_seen": "2026-12-07T06:50:20-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565720014000": {
@@ -4576,7 +4576,7 @@
    "related_works": [],
    "first_seen": "2026-12-01T08:10:04-03:00",
    "notified": false,
-   "last_seen": "2026-12-06T22:12:35-03:00",
+   "last_seen": "2026-12-07T06:50:20-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29022972168035000": {
@@ -10089,7 +10089,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-06T22:12:35-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-07T06:50:20-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29279789156004000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29279789156004000",
@@ -10172,7 +10173,8 @@
    "first_seen": "2026-12-04T20:28:41-03:00",
    "notified": false,
    "last_seen": "2026-12-06T22:12:35-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-07T06:50:20-03:00"
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28630535168020000": {
    "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28630535168020000",
@@ -11226,7 +11228,7 @@
    "related_works": [],
    "first_seen": "2026-12-05T01:40:42-03:00",
    "notified": false,
-   "last_seen": "2026-12-06T22:12:35-03:00",
+   "last_seen": "2026-12-07T06:50:20-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR28835410296030000": {
@@ -11277,7 +11279,7 @@
    "related_works": [],
    "first_seen": "2026-12-05T01:40:42-03:00",
    "notified": false,
-   "last_seen": "2026-12-06T22:12:35-03:00",
+   "last_seen": "2026-12-07T06:50:20-03:00",
    "active": true
   },
   "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29285560360049000": {
@@ -12787,6 +12789,210 @@
    "last_seen": "2026-12-05T23:41:53-03:00",
    "active": false,
    "cleared_at": "2026-12-06T08:00:06-03:00"
+  },
+  "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29115310744035000": {
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29115310744035000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 147,
+   "length_m": 827,
+   "description": "Tráfico en cola",
+   "from": "Carretera Panamericana Sur",
+   "to": "Carretera Panamericana Sur",
+   "road_numbers": [],
+   "start": "2026-12-07T09:34:15Z",
+   "end": "2026-12-07T10:09:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 12,
+   "route": "R5",
+   "km": 61.52,
+   "km_from": 60.7,
+   "km_to": 61.52,
+   "sector": "San Francisco Mostazal",
+   "lat": -33.96915,
+   "lon": -70.70759,
+   "geometry": [
+    [
+     -33.96915,
+     -70.70759
+    ],
+    [
+     -33.96897,
+     -70.70759
+    ],
+    [
+     -33.96885,
+     -70.70758
+    ],
+    [
+     -33.9685,
+     -70.7077
+    ],
+    [
+     -33.96781,
+     -70.70796
+    ],
+    [
+     -33.96768,
+     -70.70801
+    ],
+    [
+     -33.96737,
+     -70.70813
+    ],
+    [
+     -33.96722,
+     -70.70819
+    ],
+    [
+     -33.96707,
+     -70.70824
+    ],
+    [
+     -33.96664,
+     -70.7084
+    ],
+    [
+     -33.96591,
+     -70.70869
+    ],
+    [
+     -33.96567,
+     -70.70877
+    ],
+    [
+     -33.96548,
+     -70.70884
+    ],
+    [
+     -33.96423,
+     -70.70932
+    ],
+    [
+     -33.96383,
+     -70.70947
+    ],
+    [
+     -33.96363,
+     -70.70953
+    ],
+    [
+     -33.96355,
+     -70.70956
+    ],
+    [
+     -33.9633,
+     -70.70966
+    ],
+    [
+     -33.96318,
+     -70.70971
+    ],
+    [
+     -33.96284,
+     -70.70985
+    ],
+    [
+     -33.96261,
+     -70.70996
+    ],
+    [
+     -33.9625,
+     -70.71002
+    ],
+    [
+     -33.96241,
+     -70.71007
+    ],
+    [
+     -33.96211,
+     -70.71032
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-07T06:50:20-03:00",
+   "notified": false,
+   "last_seen": "2026-12-07T06:50:20-03:00",
+   "active": true
+  },
+  "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28699788572020000": {
+   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28699788572020000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 563,
+   "length_m": 258,
+   "description": "Tráfico parado",
+   "from": "J-20",
+   "to": "Teno",
+   "road_numbers": [
+    "J-310"
+   ],
+   "start": "2026-12-07T09:47:45Z",
+   "end": "2026-12-07T10:22:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 110,
+   "route": "R5",
+   "km": 172.29,
+   "km_from": 172.29,
+   "km_to": 172.39,
+   "sector": "Teno",
+   "lat": -34.85189,
+   "lon": -71.11891,
+   "geometry": [
+    [
+     -34.85089,
+     -71.12146
+    ],
+    [
+     -34.85098,
+     -71.12123
+    ],
+    [
+     -34.85108,
+     -71.121
+    ],
+    [
+     -34.85116,
+     -71.12079
+    ],
+    [
+     -34.85129,
+     -71.12046
+    ],
+    [
+     -34.85159,
+     -71.11972
+    ],
+    [
+     -34.85162,
+     -71.11965
+    ],
+    [
+     -34.85175,
+     -71.11927
+    ],
+    [
+     -34.85189,
+     -71.11891
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-07T06:50:20-03:00",
+   "notified": false,
+   "last_seen": "2026-12-07T06:50:20-03:00",
+   "active": true
   }
  }
 }
