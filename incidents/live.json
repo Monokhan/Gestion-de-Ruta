@@ -1,139 +1,384 @@
 {
- "generated_at": "2026-12-07T06:50:20-03:00",
+ "generated_at": "2026-12-07T20:25:08-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 78,
+ "corridor_total": 102,
  "errors": [],
  "incidents": [
   {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL29115310744035000",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29279789156012000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 124,
+   "description": "Cerrado",
+   "from": "Pasaje Los Olmecas",
+   "to": "Pasaje La Herradura",
+   "road_numbers": [],
+   "start": "2026-12-07T22:39:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 7,
+   "route": "ASS",
+   "km": 3.18,
+   "km_from": 3.18,
+   "km_to": 3.24,
+   "sector": "Gabriela",
+   "lat": -33.56062,
+   "lon": -70.61524,
+   "geometry": [
+    [
+     -33.56137,
+     -70.61622
+    ],
+    [
+     -33.56113,
+     -70.61594
+    ],
+    [
+     -33.56098,
+     -70.61573
+    ],
+    [
+     -33.56085,
+     -70.61561
+    ],
+    [
+     -33.56081,
+     -70.61556
+    ],
+    [
+     -33.56077,
+     -70.61551
+    ],
+    [
+     -33.56072,
+     -70.61543
+    ],
+    [
+     -33.56065,
+     -70.61532
+    ],
+    [
+     -33.56062,
+     -70.61524
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28921977212019000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 69,
+   "length_m": 231,
+   "description": "Tráfico parado",
+   "from": "Carretera Panamericana Sur / Ruta Cinco Sur",
+   "to": "Calle Ernesto Riquelme",
+   "road_numbers": [],
+   "start": "2026-12-07T23:21:45Z",
+   "end": "2026-12-07T23:43:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 6,
+   "route": "R5",
+   "km": 114.92,
+   "km_from": 114.89,
+   "km_to": 114.98,
+   "sector": "Rengo",
+   "lat": -34.4021,
+   "lon": -70.87291,
+   "geometry": [
+    [
+     -34.4021,
+     -70.87291
+    ],
+    [
+     -34.40226,
+     -70.87308
+    ],
+    [
+     -34.4023,
+     -70.87312
+    ],
+    [
+     -34.40235,
+     -70.87318
+    ],
+    [
+     -34.4024,
+     -70.87327
+    ],
+    [
+     -34.40243,
+     -70.87342
+    ],
+    [
+     -34.40243,
+     -70.87352
+    ],
+    [
+     -34.4024,
+     -70.87361
+    ],
+    [
+     -34.40235,
+     -70.8737
+    ],
+    [
+     -34.4023,
+     -70.87375
+    ],
+    [
+     -34.40222,
+     -70.87382
+    ],
+    [
+     -34.40215,
+     -70.87385
+    ],
+    [
+     -34.40207,
+     -70.87386
+    ],
+    [
+     -34.40199,
+     -70.87384
+    ],
+    [
+     -34.40192,
+     -70.87381
+    ],
+    [
+     -34.40186,
+     -70.87376
+    ],
+    [
+     -34.4018,
+     -70.87368
+    ],
+    [
+     -34.40176,
+     -70.87358
+    ],
+    [
+     -34.40173,
+     -70.87344
+    ],
+    [
+     -34.40176,
+     -70.87292
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29282674676022000",
    "category": 6,
    "category_name": "Congestión",
    "icon": "🚗",
    "magnitude": 2,
    "magnitude_name": "moderada",
-   "delay_s": 147,
-   "length_m": 827,
+   "delay_s": 134,
+   "length_m": 532,
    "description": "Tráfico en cola",
-   "from": "Carretera Panamericana Sur",
-   "to": "Carretera Panamericana Sur",
+   "from": "Avenida San José de La Estrella / Calle San José de La Estrella",
+   "to": "Calle General Arriagada",
    "road_numbers": [],
-   "start": "2026-12-07T09:34:15Z",
-   "end": "2026-12-07T10:09:15Z",
+   "start": "2026-12-07T23:15:15Z",
+   "end": "2026-12-07T23:43:45Z",
    "last_report": null,
    "probability": "certain",
    "relation": "ruta",
-   "dist_m": 12,
-   "route": "R5",
-   "km": 61.52,
-   "km_from": 60.7,
-   "km_to": 61.52,
-   "sector": "San Francisco Mostazal",
-   "lat": -33.96915,
-   "lon": -70.70759,
+   "dist_m": 6,
+   "route": "ASS",
+   "km": 3.06,
+   "km_from": 2.53,
+   "km_to": 3.06,
+   "sector": "Gabriela",
+   "lat": -33.5596,
+   "lon": -70.61542,
    "geometry": [
     [
-     -33.96915,
-     -70.70759
+     -33.55493,
+     -70.61666
     ],
     [
-     -33.96897,
-     -70.70759
+     -33.55503,
+     -70.61663
     ],
     [
-     -33.96885,
-     -70.70758
+     -33.55638,
+     -70.61627
     ],
     [
-     -33.9685,
-     -70.7077
+     -33.55645,
+     -70.61626
     ],
     [
-     -33.96781,
-     -70.70796
+     -33.55654,
+     -70.61623
     ],
     [
-     -33.96768,
-     -70.70801
+     -33.55669,
+     -70.61619
     ],
     [
-     -33.96737,
-     -70.70813
+     -33.55717,
+     -70.61607
     ],
     [
-     -33.96722,
-     -70.70819
+     -33.55753,
+     -70.61599
     ],
     [
-     -33.96707,
-     -70.70824
+     -33.55767,
+     -70.61595
     ],
     [
-     -33.96664,
-     -70.7084
+     -33.55786,
+     -70.61591
     ],
     [
-     -33.96591,
-     -70.70869
+     -33.558,
+     -70.61587
     ],
     [
-     -33.96567,
-     -70.70877
+     -33.55813,
+     -70.61584
     ],
     [
-     -33.96548,
-     -70.70884
+     -33.55834,
+     -70.61577
     ],
     [
-     -33.96423,
-     -70.70932
+     -33.55867,
+     -70.61568
     ],
     [
-     -33.96383,
-     -70.70947
+     -33.5587,
+     -70.61567
     ],
     [
-     -33.96363,
-     -70.70953
+     -33.55908,
+     -70.61557
     ],
     [
-     -33.96355,
-     -70.70956
+     -33.55915,
+     -70.61555
     ],
     [
-     -33.9633,
-     -70.70966
+     -33.55941,
+     -70.61547
     ],
     [
-     -33.96318,
-     -70.70971
-    ],
-    [
-     -33.96284,
-     -70.70985
-    ],
-    [
-     -33.96261,
-     -70.70996
-    ],
-    [
-     -33.9625,
-     -70.71002
-    ],
-    [
-     -33.96241,
-     -70.71007
-    ],
-    [
-     -33.96211,
-     -70.71032
+     -33.5596,
+     -70.61542
     ]
    ],
    "severity": "media",
    "related_works": []
   },
   {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR28835410224030000",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29265361016028001",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 203,
+   "length_m": 405,
+   "description": "Tráfico parado",
+   "from": "Avenida Ejército Libertador",
+   "to": "Calle Eyzaguirre",
+   "road_numbers": [],
+   "start": "2026-12-07T23:05:45Z",
+   "end": "2026-12-07T23:43:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 397,
+   "route": "ASS",
+   "km": 9.5,
+   "km_from": 9.5,
+   "km_to": 9.5,
+   "sector": "Sargento Menadier",
+   "lat": -33.6148,
+   "lon": -70.59607,
+   "geometry": [
+    [
+     -33.61439,
+     -70.59173
+    ],
+    [
+     -33.6144,
+     -70.59213
+    ],
+    [
+     -33.61441,
+     -70.59235
+    ],
+    [
+     -33.61445,
+     -70.59308
+    ],
+    [
+     -33.61446,
+     -70.59323
+    ],
+    [
+     -33.61447,
+     -70.59341
+    ],
+    [
+     -33.61449,
+     -70.59362
+    ],
+    [
+     -33.61452,
+     -70.59383
+    ],
+    [
+     -33.61458,
+     -70.59428
+    ],
+    [
+     -33.61464,
+     -70.59475
+    ],
+    [
+     -33.6147,
+     -70.59521
+    ],
+    [
+     -33.61478,
+     -70.59584
+    ],
+    [
+     -33.61478,
+     -70.59586
+    ],
+    [
+     -33.6148,
+     -70.59607
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410224030000",
    "category": 8,
    "category_name": "Vía cerrada",
    "icon": "⛔",
@@ -145,7 +390,7 @@
    "from": "Calle Las Golondrinas",
    "to": "Avenida Bernardo O'Higgins",
    "road_numbers": [],
-   "start": "2026-12-05T00:47:15Z",
+   "start": "2026-12-05T00:22:15Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
@@ -180,7 +425,7 @@
    "related_works": []
   },
   {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR28835410296030000",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000",
    "category": 8,
    "category_name": "Vía cerrada",
    "icon": "⛔",
@@ -192,7 +437,7 @@
    "from": "Avenida Bernardo O'Higgins",
    "to": "Calle Las Golondrinas",
    "road_numbers": [],
-   "start": "2026-12-05T00:46:45Z",
+   "start": "2026-12-05T00:21:45Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
@@ -227,179 +472,7 @@
    "related_works": []
   },
   {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTL28699788572020000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 563,
-   "length_m": 258,
-   "description": "Tráfico parado",
-   "from": "J-20",
-   "to": "Teno",
-   "road_numbers": [
-    "J-310"
-   ],
-   "start": "2026-12-07T09:47:45Z",
-   "end": "2026-12-07T10:22:15Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "entorno",
-   "dist_m": 110,
-   "route": "R5",
-   "km": 172.29,
-   "km_from": 172.29,
-   "km_to": 172.39,
-   "sector": "Teno",
-   "lat": -34.85189,
-   "lon": -71.11891,
-   "geometry": [
-    [
-     -34.85089,
-     -71.12146
-    ],
-    [
-     -34.85098,
-     -71.12123
-    ],
-    [
-     -34.85108,
-     -71.121
-    ],
-    [
-     -34.85116,
-     -71.12079
-    ],
-    [
-     -34.85129,
-     -71.12046
-    ],
-    [
-     -34.85159,
-     -71.11972
-    ],
-    [
-     -34.85162,
-     -71.11965
-    ],
-    [
-     -34.85175,
-     -71.11927
-    ],
-    [
-     -34.85189,
-     -71.11891
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29276903556030000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 283,
-   "description": "Cerrado",
-   "from": "Caletera Acceso Sur",
-   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
-   "road_numbers": [],
-   "start": "2025-10-02T20:56:30Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 0,
-   "route": "ASS",
-   "km": 4.26,
-   "km_from": 4.21,
-   "km_to": 4.27,
-   "sector": "Gabriela",
-   "lat": -33.5701,
-   "lon": -70.61279,
-   "geometry": [
-    [
-     -33.56971,
-     -70.61325
-    ],
-    [
-     -33.56974,
-     -70.61352
-    ],
-    [
-     -33.56978,
-     -70.61364
-    ],
-    [
-     -33.56984,
-     -70.61369
-    ],
-    [
-     -33.56992,
-     -70.6137
-    ],
-    [
-     -33.56999,
-     -70.61369
-    ],
-    [
-     -33.57004,
-     -70.61365
-    ],
-    [
-     -33.57008,
-     -70.61359
-    ],
-    [
-     -33.5701,
-     -70.61348
-    ],
-    [
-     -33.57011,
-     -70.61334
-    ],
-    [
-     -33.5701,
-     -70.61296
-    ],
-    [
-     -33.5701,
-     -70.61279
-    ],
-    [
-     -33.57009,
-     -70.61264
-    ],
-    [
-     -33.57009,
-     -70.61248
-    ],
-    [
-     -33.57009,
-     -70.6124
-    ],
-    [
-     -33.57008,
-     -70.61203
-    ],
-    [
-     -33.57007,
-     -70.61158
-    ],
-    [
-     -33.57007,
-     -70.61136
-    ]
-   ],
-   "severity": "baja",
-   "related_works": []
-  },
-  {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29276903624030000",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903624030000",
    "category": 8,
    "category_name": "Vía cerrada",
    "icon": "⛔",
@@ -510,7 +583,110 @@
    "related_works": []
   },
   {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29276903556014000",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556030000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 283,
+   "description": "Cerrado",
+   "from": "Caletera Acceso Sur",
+   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
+   "road_numbers": [],
+   "start": "2025-10-02T20:56:30Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "ASS",
+   "km": 4.26,
+   "km_from": 4.21,
+   "km_to": 4.27,
+   "sector": "Gabriela",
+   "lat": -33.5701,
+   "lon": -70.61279,
+   "geometry": [
+    [
+     -33.56971,
+     -70.61325
+    ],
+    [
+     -33.56974,
+     -70.61352
+    ],
+    [
+     -33.56978,
+     -70.61364
+    ],
+    [
+     -33.56984,
+     -70.61369
+    ],
+    [
+     -33.56992,
+     -70.6137
+    ],
+    [
+     -33.56999,
+     -70.61369
+    ],
+    [
+     -33.57004,
+     -70.61365
+    ],
+    [
+     -33.57008,
+     -70.61359
+    ],
+    [
+     -33.5701,
+     -70.61348
+    ],
+    [
+     -33.57011,
+     -70.61334
+    ],
+    [
+     -33.5701,
+     -70.61296
+    ],
+    [
+     -33.5701,
+     -70.61279
+    ],
+    [
+     -33.57009,
+     -70.61264
+    ],
+    [
+     -33.57009,
+     -70.61248
+    ],
+    [
+     -33.57009,
+     -70.6124
+    ],
+    [
+     -33.57008,
+     -70.61203
+    ],
+    [
+     -33.57007,
+     -70.61158
+    ],
+    [
+     -33.57007,
+     -70.61136
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556014000",
    "category": 8,
    "category_name": "Vía cerrada",
    "icon": "⛔",
@@ -549,58 +725,7 @@
    "related_works": []
   },
   {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565792014000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 121,
-   "description": "Cerrado",
-   "from": "Calle Aníbal Pinto / Calle Juan Ramón Hoppe",
-   "to": "Calle Presidente Federico Errázuriz",
-   "road_numbers": [],
-   "start": "2026-09-29T23:37:00Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 252,
-   "route": "R5",
-   "km": 34.83,
-   "km_from": 34.83,
-   "km_to": 34.86,
-   "sector": "Buin",
-   "lat": -33.73952,
-   "lon": -70.73978,
-   "geometry": [
-    [
-     -33.73952,
-     -70.73978
-    ],
-    [
-     -33.7395,
-     -70.74
-    ],
-    [
-     -33.73946,
-     -70.7405
-    ],
-    [
-     -33.73945,
-     -70.74068
-    ],
-    [
-     -33.73941,
-     -70.74109
-    ]
-   ],
-   "severity": "baja",
-   "related_works": []
-  },
-  {
-   "id": "TTI-db87ed52-d0ec-468d-a6be-2272c69531fe-TTR29184565720014000",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565720014000",
    "category": 8,
    "category_name": "Vía cerrada",
    "icon": "⛔",
@@ -612,7 +737,7 @@
    "from": "Calle Presidente Federico Errázuriz",
    "to": "Calle Aníbal Pinto / Calle Juan Ramón Hoppe",
    "road_numbers": [],
-   "start": "2026-09-29T17:56:00Z",
+   "start": "2026-09-29T17:24:00Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
@@ -645,6 +770,57 @@
     [
      -33.73952,
      -70.73978
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565792014000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 121,
+   "description": "Cerrado",
+   "from": "Calle Aníbal Pinto / Calle Juan Ramón Hoppe",
+   "to": "Calle Presidente Federico Errázuriz",
+   "road_numbers": [],
+   "start": "2026-09-29T23:20:30Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 252,
+   "route": "R5",
+   "km": 34.83,
+   "km_from": 34.83,
+   "km_to": 34.86,
+   "sector": "Buin",
+   "lat": -33.73952,
+   "lon": -70.73978,
+   "geometry": [
+    [
+     -33.73952,
+     -70.73978
+    ],
+    [
+     -33.7395,
+     -70.74
+    ],
+    [
+     -33.73946,
+     -70.7405
+    ],
+    [
+     -33.73945,
+     -70.74068
+    ],
+    [
+     -33.73941,
+     -70.74109
     ]
    ],
    "severity": "baja",
