@@ -13443,7 +13443,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-08T05:30:57-03:00",
+   "last_seen": "2026-12-08T17:48:06-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000": {
@@ -13494,7 +13494,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-08T05:30:57-03:00",
+   "last_seen": "2026-12-08T17:48:06-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903624030000": {
@@ -13609,7 +13609,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-08T05:30:57-03:00",
+   "last_seen": "2026-12-08T17:48:06-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556030000": {
@@ -13716,7 +13716,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-08T05:30:57-03:00",
+   "last_seen": "2026-12-08T17:48:06-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556014000": {
@@ -13759,7 +13759,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-08T05:30:57-03:00",
+   "last_seen": "2026-12-08T17:48:06-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565720014000": {
@@ -13814,7 +13814,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-08T05:30:57-03:00",
+   "last_seen": "2026-12-08T17:48:06-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565792014000": {
@@ -13869,7 +13869,52 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-08T05:30:57-03:00",
+   "last_seen": "2026-12-08T17:48:06-03:00",
+   "active": true
+  },
+  "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28601679684033000": {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28601679684033000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 227,
+   "length_m": 161,
+   "description": "Tráfico parado",
+   "from": "Calle Coronel del Canto",
+   "to": "J-722",
+   "road_numbers": [
+    "5"
+   ],
+   "start": "2026-12-08T20:46:45Z",
+   "end": "2026-12-08T21:06:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "R5",
+   "km": 196.72,
+   "km_from": 196.56,
+   "km_to": 196.72,
+   "sector": "Lontué",
+   "lat": -35.03426,
+   "lon": -71.25399,
+   "geometry": [
+    [
+     -35.03302,
+     -71.25309
+    ],
+    [
+     -35.03426,
+     -71.25399
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-08T17:48:06-03:00",
+   "notified": false,
+   "last_seen": "2026-12-08T17:48:06-03:00",
    "active": true
   }
  }
