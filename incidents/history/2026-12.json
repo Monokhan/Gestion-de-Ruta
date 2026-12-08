@@ -13072,7 +13072,8 @@
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
    "last_seen": "2026-12-07T20:25:08-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-08T05:30:57-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28921977212019000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28921977212019000",
@@ -13187,7 +13188,8 @@
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
    "last_seen": "2026-12-07T20:25:08-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-08T05:30:57-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29282674676022000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29282674676022000",
@@ -13298,7 +13300,8 @@
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
    "last_seen": "2026-12-07T20:25:08-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-08T05:30:57-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29265361016028001": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29265361016028001",
@@ -13389,7 +13392,8 @@
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
    "last_seen": "2026-12-07T20:25:08-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-08T05:30:57-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410224030000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410224030000",
@@ -13439,7 +13443,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-07T20:25:08-03:00",
+   "last_seen": "2026-12-08T05:30:57-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000": {
@@ -13490,7 +13494,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-07T20:25:08-03:00",
+   "last_seen": "2026-12-08T05:30:57-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903624030000": {
@@ -13605,7 +13609,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-07T20:25:08-03:00",
+   "last_seen": "2026-12-08T05:30:57-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556030000": {
@@ -13712,7 +13716,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-07T20:25:08-03:00",
+   "last_seen": "2026-12-08T05:30:57-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556014000": {
@@ -13755,7 +13759,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-07T20:25:08-03:00",
+   "last_seen": "2026-12-08T05:30:57-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565720014000": {
@@ -13810,7 +13814,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-07T20:25:08-03:00",
+   "last_seen": "2026-12-08T05:30:57-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565792014000": {
@@ -13865,7 +13869,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-07T20:25:08-03:00",
+   "last_seen": "2026-12-08T05:30:57-03:00",
    "active": true
   }
  }
