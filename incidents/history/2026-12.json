@@ -13443,7 +13443,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-09T15:58:01-03:00",
+   "last_seen": "2026-12-10T05:00:35-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000": {
@@ -13494,7 +13494,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-09T15:58:01-03:00",
+   "last_seen": "2026-12-10T05:00:35-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903624030000": {
@@ -13609,7 +13609,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-09T15:58:01-03:00",
+   "last_seen": "2026-12-10T05:00:35-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556030000": {
@@ -13716,7 +13716,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-09T15:58:01-03:00",
+   "last_seen": "2026-12-10T05:00:35-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556014000": {
@@ -13759,7 +13759,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-09T15:58:01-03:00",
+   "last_seen": "2026-12-10T05:00:35-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565720014000": {
@@ -13814,7 +13814,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-09T15:58:01-03:00",
+   "last_seen": "2026-12-10T05:00:35-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565792014000": {
@@ -13869,7 +13869,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-09T15:58:01-03:00",
+   "last_seen": "2026-12-10T05:00:35-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28601679684033000": {
@@ -14277,7 +14277,8 @@
    "first_seen": "2026-12-09T15:58:01-03:00",
    "notified": false,
    "last_seen": "2026-12-09T15:58:01-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-10T05:00:35-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29020086584019000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29020086584019000",
@@ -14392,7 +14393,8 @@
    "first_seen": "2026-12-09T15:58:01-03:00",
    "notified": false,
    "last_seen": "2026-12-09T15:58:01-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-10T05:00:35-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28838295656007000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28838295656007000",
@@ -14443,7 +14445,8 @@
    "first_seen": "2026-12-09T15:58:01-03:00",
    "notified": false,
    "last_seen": "2026-12-09T15:58:01-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-10T05:00:35-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28630535168004000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28630535168004000",
@@ -14544,7 +14547,8 @@
    "first_seen": "2026-12-09T15:58:01-03:00",
    "notified": false,
    "last_seen": "2026-12-09T15:58:01-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-10T05:00:35-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28610336304025000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28610336304025000",
@@ -14741,7 +14745,8 @@
    "first_seen": "2026-12-09T15:58:01-03:00",
    "notified": false,
    "last_seen": "2026-12-09T15:58:01-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-10T05:00:35-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28924862624014000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28924862624014000",
@@ -14794,7 +14799,8 @@
    "first_seen": "2026-12-09T15:58:01-03:00",
    "notified": false,
    "last_seen": "2026-12-09T15:58:01-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-10T05:00:35-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28644962904028000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28644962904028000",
@@ -14867,7 +14873,8 @@
    "first_seen": "2026-12-09T15:58:01-03:00",
    "notified": false,
    "last_seen": "2026-12-09T15:58:01-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-10T05:00:35-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28593022908030000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28593022908030000",
@@ -14956,7 +14963,8 @@
    "first_seen": "2026-12-09T15:58:01-03:00",
    "notified": false,
    "last_seen": "2026-12-09T15:58:01-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-10T05:00:35-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28630535192022000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28630535192022000",
@@ -15019,6 +15027,165 @@
    "first_seen": "2026-12-09T15:58:01-03:00",
    "notified": false,
    "last_seen": "2026-12-09T15:58:01-03:00",
+   "active": false,
+   "cleared_at": "2026-12-10T05:00:35-03:00"
+  },
+  "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29279789024006000": {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29279789024006000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 195,
+   "description": "Cerrado",
+   "from": "Calle La Serena / Pasaje Escota",
+   "to": "Calle Bahia Catalina",
+   "road_numbers": [],
+   "start": "2026-12-10T00:14:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 168,
+   "route": "ASS",
+   "km": 3.6,
+   "km_from": 3.6,
+   "km_to": 3.62,
+   "sector": "Gabriela",
+   "lat": -33.56395,
+   "lon": -70.61229,
+   "geometry": [
+    [
+     -33.56395,
+     -70.61229
+    ],
+    [
+     -33.56386,
+     -70.61139
+    ],
+    [
+     -33.56383,
+     -70.61112
+    ],
+    [
+     -33.56376,
+     -70.61038
+    ],
+    [
+     -33.56375,
+     -70.61027
+    ],
+    [
+     -33.56373,
+     -70.6102
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-10T05:00:35-03:00",
+   "notified": false,
+   "last_seen": "2026-12-10T05:00:35-03:00",
+   "active": true
+  },
+  "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29279789096006000": {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29279789096006000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 296,
+   "description": "Cerrado",
+   "from": "Pasaje Sor Teresa",
+   "to": "Calle Mástil",
+   "road_numbers": [],
+   "start": "2026-12-10T00:15:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 252,
+   "route": "ASS",
+   "km": 3.61,
+   "km_from": 3.61,
+   "km_to": 3.62,
+   "sector": "Gabriela",
+   "lat": -33.56386,
+   "lon": -70.61139,
+   "geometry": [
+    [
+     -33.5634,
+     -70.60825
+    ],
+    [
+     -33.56343,
+     -70.60859
+    ],
+    [
+     -33.56345,
+     -70.60875
+    ],
+    [
+     -33.56347,
+     -70.60899
+    ],
+    [
+     -33.56351,
+     -70.60936
+    ],
+    [
+     -33.56353,
+     -70.60947
+    ],
+    [
+     -33.56356,
+     -70.60965
+    ],
+    [
+     -33.56359,
+     -70.60977
+    ],
+    [
+     -33.56363,
+     -70.6099
+    ],
+    [
+     -33.56366,
+     -70.60997
+    ],
+    [
+     -33.5637,
+     -70.6101
+    ],
+    [
+     -33.56373,
+     -70.6102
+    ],
+    [
+     -33.56375,
+     -70.61027
+    ],
+    [
+     -33.56376,
+     -70.61038
+    ],
+    [
+     -33.56383,
+     -70.61112
+    ],
+    [
+     -33.56386,
+     -70.61139
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-10T05:00:35-03:00",
+   "notified": false,
+   "last_seen": "2026-12-10T05:00:35-03:00",
    "active": true
   }
  }

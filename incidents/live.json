@@ -1,636 +1,155 @@
 {
- "generated_at": "2026-12-09T15:58:01-03:00",
+ "generated_at": "2026-12-10T05:00:35-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 115,
+ "corridor_total": 70,
  "errors": [],
  "incidents": [
   {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29274017976019000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 264,
-   "length_m": 302,
-   "description": "Tráfico parado",
-   "from": "La Pintana",
-   "to": "Caletera Acceso Sur / Calle Gabriela Poniente",
-   "road_numbers": [],
-   "start": "2026-12-09T18:37:45Z",
-   "end": "2026-12-09T19:17:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 3,
-   "route": "ASS",
-   "km": 5.42,
-   "km_from": 5.42,
-   "km_to": 5.72,
-   "sector": "Gabriela",
-   "lat": -33.58049,
-   "lon": -70.61124,
-   "geometry": [
-    [
-     -33.58049,
-     -70.61124
-    ],
-    [
-     -33.58064,
-     -70.61126
-    ],
-    [
-     -33.58084,
-     -70.61128
-    ],
-    [
-     -33.58118,
-     -70.61129
-    ],
-    [
-     -33.58139,
-     -70.61127
-    ],
-    [
-     -33.58152,
-     -70.61127
-    ],
-    [
-     -33.58175,
-     -70.61126
-    ],
-    [
-     -33.58196,
-     -70.61125
-    ],
-    [
-     -33.58231,
-     -70.61122
-    ],
-    [
-     -33.58262,
-     -70.61121
-    ],
-    [
-     -33.58274,
-     -70.61119
-    ],
-    [
-     -33.58293,
-     -70.61119
-    ],
-    [
-     -33.58307,
-     -70.61118
-    ],
-    [
-     -33.5832,
-     -70.61117
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29020086584019000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 219,
-   "length_m": 323,
-   "description": "Tráfico parado",
-   "from": "Carretera Panamericana Sur",
-   "to": "Camino H-210 / Camino H-30",
-   "road_numbers": [],
-   "start": "2026-12-09T18:40:45Z",
-   "end": "2026-12-09T19:16:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 21,
-   "route": "R5",
-   "km": 89.11,
-   "km_from": 88.86,
-   "km_to": 89.11,
-   "sector": "By Pass Rancagua",
-   "lat": -34.18538,
-   "lon": -70.78867,
-   "geometry": [
-    [
-     -34.18538,
-     -70.78867
-    ],
-    [
-     -34.18523,
-     -70.78867
-    ],
-    [
-     -34.18478,
-     -70.78875
-    ],
-    [
-     -34.18464,
-     -70.78875
-    ],
-    [
-     -34.18457,
-     -70.78874
-    ],
-    [
-     -34.18447,
-     -70.78872
-    ],
-    [
-     -34.18434,
-     -70.78868
-    ],
-    [
-     -34.18425,
-     -70.78864
-    ],
-    [
-     -34.1842,
-     -70.78861
-    ],
-    [
-     -34.18415,
-     -70.78859
-    ],
-    [
-     -34.18397,
-     -70.78848
-    ],
-    [
-     -34.1837,
-     -70.78825
-    ],
-    [
-     -34.18339,
-     -70.78794
-    ],
-    [
-     -34.18332,
-     -70.78787
-    ],
-    [
-     -34.18325,
-     -70.7878
-    ],
-    [
-     -34.18305,
-     -70.78761
-    ],
-    [
-     -34.18299,
-     -70.78753
-    ],
-    [
-     -34.18292,
-     -70.78745
-    ],
-    [
-     -34.18289,
-     -70.7874
-    ],
-    [
-     -34.18285,
-     -70.78736
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28838295656007000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 77,
-   "length_m": 50,
-   "description": "Tráfico parado",
-   "from": "San Fernando",
-   "to": "San Fernando",
-   "road_numbers": [],
-   "start": "2026-12-09T18:42:15Z",
-   "end": "2026-12-09T19:16:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 2,
-   "route": "R5",
-   "km": 136.07,
-   "km_from": 136.06,
-   "km_to": 136.11,
-   "sector": "San Fernando",
-   "lat": -34.57081,
-   "lon": -70.97174,
-   "geometry": [
-    [
-     -34.57112,
-     -70.97193
-    ],
-    [
-     -34.57102,
-     -70.97184
-    ],
-    [
-     -34.57081,
-     -70.97174
-    ],
-    [
-     -34.57073,
-     -70.97167
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28630535168004000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 261,
-   "length_m": 422,
-   "description": "Tráfico parado",
-   "from": "Carretera Camino a Zapallar / Avenida Ángel Lago",
-   "to": "Calle Las Heras Sur",
-   "road_numbers": [
-    "J-615"
-   ],
-   "start": "2026-12-09T17:46:45Z",
-   "end": "2026-12-09T21:31:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 62,
-   "route": "R5",
-   "km": 189.81,
-   "km_from": 189.81,
-   "km_to": 189.81,
-   "sector": "Curicó",
-   "lat": -34.984,
-   "lon": -71.21567,
-   "geometry": [
-    [
-     -34.98701,
-     -71.21286
-    ],
-    [
-     -34.98686,
-     -71.21299
-    ],
-    [
-     -34.98682,
-     -71.21303
-    ],
-    [
-     -34.9867,
-     -71.21314
-    ],
-    [
-     -34.98658,
-     -71.21326
-    ],
-    [
-     -34.9865,
-     -71.21334
-    ],
-    [
-     -34.98643,
-     -71.21341
-    ],
-    [
-     -34.9862,
-     -71.21362
-    ],
-    [
-     -34.98618,
-     -71.21364
-    ],
-    [
-     -34.98608,
-     -71.21373
-    ],
-    [
-     -34.98602,
-     -71.2138
-    ],
-    [
-     -34.98586,
-     -71.21394
-    ],
-    [
-     -34.98548,
-     -71.21428
-    ],
-    [
-     -34.98515,
-     -71.2146
-    ],
-    [
-     -34.98417,
-     -71.21552
-    ],
-    [
-     -34.984,
-     -71.21567
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28610336304025000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 1302,
-   "length_m": 10319,
-   "description": "Tráfico parado",
-   "from": "J-731",
-   "to": "Curicó",
-   "road_numbers": [
-    "5"
-   ],
-   "start": "2026-12-09T15:37:15Z",
-   "end": "2026-12-09T19:27:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 2,
-   "route": "R5",
-   "km": 194.36,
-   "km_from": 191.86,
-   "km_to": 202.18,
-   "sector": "Maquehua",
-   "lat": -35.01452,
-   "lon": -71.24708,
-   "geometry": [
-    [
-     -35.06679,
-     -71.2968
-    ],
-    [
-     -35.06433,
-     -71.29484
-    ],
-    [
-     -35.06053,
-     -71.2918
-    ],
-    [
-     -35.05671,
-     -71.28876
-    ],
-    [
-     -35.05309,
-     -71.28586
-    ],
-    [
-     -35.05181,
-     -71.28462
-    ],
-    [
-     -35.05122,
-     -71.28366
-    ],
-    [
-     -35.05076,
-     -71.28269
-    ],
-    [
-     -35.05027,
-     -71.28171
-    ],
-    [
-     -35.04898,
-     -71.27906
-    ],
-    [
-     -35.04735,
-     -71.27567
-    ],
-    [
-     -35.04402,
-     -71.26873
-    ],
-    [
-     -35.04095,
-     -71.26248
-    ],
-    [
-     -35.03875,
-     -71.25793
-    ],
-    [
-     -35.03824,
-     -71.25697
-    ],
-    [
-     -35.03775,
-     -71.25638
-    ],
-    [
-     -35.03429,
-     -71.25383
-    ],
-    [
-     -35.0304,
-     -71.25102
-    ],
-    [
-     -35.02845,
-     -71.24962
-    ],
-    [
-     -35.02656,
-     -71.24825
-    ],
-    [
-     -35.02535,
-     -71.24749
-    ],
-    [
-     -35.02444,
-     -71.24723
-    ],
-    [
-     -35.02076,
-     -71.24718
-    ],
-    [
-     -35.01831,
-     -71.24714
-    ],
-    [
-     -35.01611,
-     -71.24711
-    ],
-    [
-     -35.01452,
-     -71.24708
-    ],
-    [
-     -35.01309,
-     -71.24704
-    ],
-    [
-     -35.01234,
-     -71.24686
-    ],
-    [
-     -35.01147,
-     -71.24635
-    ],
-    [
-     -35.01046,
-     -71.24555
-    ],
-    [
-     -35.00892,
-     -71.24431
-    ],
-    [
-     -35.00671,
-     -71.2425
-    ],
-    [
-     -35.00507,
-     -71.24115
-    ],
-    [
-     -35.0031,
-     -71.23953
-    ],
-    [
-     -35.00004,
-     -71.23705
-    ],
-    [
-     -34.99948,
-     -71.23659
-    ],
-    [
-     -34.99861,
-     -71.23589
-    ],
-    [
-     -34.99766,
-     -71.23508
-    ],
-    [
-     -34.99646,
-     -71.2341
-    ],
-    [
-     -34.99543,
-     -71.23327
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28924862624014000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 149,
-   "length_m": 116,
-   "description": "Tráfico parado",
-   "from": "Calle Villa del Cobil",
-   "to": "Calle Ernesto Riquelme",
-   "road_numbers": [
-    "H-548"
-   ],
-   "start": "2026-12-09T18:52:45Z",
-   "end": "2026-12-09T19:16:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "entorno",
-   "dist_m": 307,
-   "route": "R5",
-   "km": 114.98,
-   "km_from": 114.87,
-   "km_to": 114.98,
-   "sector": "Rengo",
-   "lat": -34.40141,
-   "lon": -70.87614,
-   "geometry": [
-    [
-     -34.40047,
-     -70.8756
-    ],
-    [
-     -34.40048,
-     -70.87561
-    ],
-    [
-     -34.4011,
-     -70.87597
-    ],
-    [
-     -34.40141,
-     -70.87614
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29279789024006000",
    "category": 8,
    "category_name": "Vía cerrada",
    "icon": "⛔",
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 267,
+   "length_m": 195,
    "description": "Cerrado",
-   "from": "Avenida Bernardo O'Higgins",
-   "to": "Calle Las Golondrinas",
+   "from": "Calle La Serena / Pasaje Escota",
+   "to": "Calle Bahia Catalina",
    "road_numbers": [],
-   "start": "2026-12-05T00:21:45Z",
+   "start": "2026-12-10T00:14:45Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
    "relation": "entorno",
-   "dist_m": 278,
-   "route": "R5",
-   "km": 136.49,
-   "km_from": 136.42,
-   "km_to": 136.49,
-   "sector": "San Fernando",
-   "lat": -34.57477,
-   "lon": -70.97407,
+   "dist_m": 168,
+   "route": "ASS",
+   "km": 3.6,
+   "km_from": 3.6,
+   "km_to": 3.62,
+   "sector": "Gabriela",
+   "lat": -33.56395,
+   "lon": -70.61229,
    "geometry": [
     [
-     -34.57477,
-     -70.97407
+     -33.56395,
+     -70.61229
     ],
     [
-     -34.57428,
-     -70.97502
+     -33.56386,
+     -70.61139
     ],
     [
-     -34.57359,
-     -70.97634
+     -33.56383,
+     -70.61112
     ],
     [
-     -34.57349,
-     -70.97654
+     -33.56376,
+     -70.61038
+    ],
+    [
+     -33.56375,
+     -70.61027
+    ],
+    [
+     -33.56373,
+     -70.6102
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29279789096006000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 296,
+   "description": "Cerrado",
+   "from": "Pasaje Sor Teresa",
+   "to": "Calle Mástil",
+   "road_numbers": [],
+   "start": "2026-12-10T00:15:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 252,
+   "route": "ASS",
+   "km": 3.61,
+   "km_from": 3.61,
+   "km_to": 3.62,
+   "sector": "Gabriela",
+   "lat": -33.56386,
+   "lon": -70.61139,
+   "geometry": [
+    [
+     -33.5634,
+     -70.60825
+    ],
+    [
+     -33.56343,
+     -70.60859
+    ],
+    [
+     -33.56345,
+     -70.60875
+    ],
+    [
+     -33.56347,
+     -70.60899
+    ],
+    [
+     -33.56351,
+     -70.60936
+    ],
+    [
+     -33.56353,
+     -70.60947
+    ],
+    [
+     -33.56356,
+     -70.60965
+    ],
+    [
+     -33.56359,
+     -70.60977
+    ],
+    [
+     -33.56363,
+     -70.6099
+    ],
+    [
+     -33.56366,
+     -70.60997
+    ],
+    [
+     -33.5637,
+     -70.6101
+    ],
+    [
+     -33.56373,
+     -70.6102
+    ],
+    [
+     -33.56375,
+     -70.61027
+    ],
+    [
+     -33.56376,
+     -70.61038
+    ],
+    [
+     -33.56383,
+     -70.61112
+    ],
+    [
+     -33.56386,
+     -70.61139
     ]
    ],
    "severity": "media",
@@ -684,154 +203,47 @@
    "related_works": []
   },
   {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28644962904028000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 100,
-   "length_m": 312,
-   "description": "Tráfico parado",
-   "from": "Romeral",
-   "to": "J-55",
-   "road_numbers": [
-    "J-519"
-   ],
-   "start": "2026-12-09T18:53:15Z",
-   "end": "2026-12-09T19:16:45Z",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 267,
+   "description": "Cerrado",
+   "from": "Avenida Bernardo O'Higgins",
+   "to": "Calle Las Golondrinas",
+   "road_numbers": [],
+   "start": "2026-12-05T00:21:45Z",
+   "end": null,
    "last_report": null,
-   "probability": "certain",
+   "probability": "probable",
    "relation": "entorno",
-   "dist_m": 102,
+   "dist_m": 278,
    "route": "R5",
-   "km": 186.44,
-   "km_from": 186.44,
-   "km_to": 186.73,
-   "sector": "Curicó",
-   "lat": -34.96176,
-   "lon": -71.19104,
+   "km": 136.49,
+   "km_from": 136.42,
+   "km_to": 136.49,
+   "sector": "San Fernando",
+   "lat": -34.57477,
+   "lon": -70.97407,
    "geometry": [
     [
-     -34.96176,
-     -71.19104
+     -34.57477,
+     -70.97407
     ],
     [
-     -34.96182,
-     -71.19107
+     -34.57428,
+     -70.97502
     ],
     [
-     -34.96215,
-     -71.19123
+     -34.57359,
+     -70.97634
     ],
     [
-     -34.96242,
-     -71.19134
-    ],
-    [
-     -34.96256,
-     -71.19135
-    ],
-    [
-     -34.96282,
-     -71.19139
-    ],
-    [
-     -34.96308,
-     -71.1914
-    ],
-    [
-     -34.96436,
-     -71.19144
-    ],
-    [
-     -34.96452,
-     -71.19143
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28593022908030000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 1395,
-   "length_m": 1647,
-   "description": "Tráfico parado",
-   "from": "Calle Iquique",
-   "to": "Carretera Panamericana Sur / J-723",
-   "road_numbers": [
-    "K-145"
-   ],
-   "start": "2026-12-09T18:26:15Z",
-   "end": "2026-12-09T20:08:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "entorno",
-   "dist_m": 114,
-   "route": "R5",
-   "km": 197.33,
-   "km_from": 197.33,
-   "km_to": 197.76,
-   "sector": "Lontué",
-   "lat": -35.03916,
-   "lon": -71.25739,
-   "geometry": [
-    [
-     -35.05194,
-     -71.26655
-    ],
-    [
-     -35.05103,
-     -71.2659
-    ],
-    [
-     -35.04889,
-     -71.26436
-    ],
-    [
-     -35.04803,
-     -71.26376
-    ],
-    [
-     -35.047,
-     -71.263
-    ],
-    [
-     -35.04643,
-     -71.26258
-    ],
-    [
-     -35.04532,
-     -71.26177
-    ],
-    [
-     -35.04308,
-     -71.26017
-    ],
-    [
-     -35.04259,
-     -71.25983
-    ],
-    [
-     -35.04239,
-     -71.25968
-    ],
-    [
-     -35.04203,
-     -71.25943
-    ],
-    [
-     -35.0407,
-     -71.25846
-    ],
-    [
-     -35.03916,
-     -71.25739
+     -34.57349,
+     -70.97654
     ]
    ],
    "severity": "media",
@@ -1187,65 +599,6 @@
     [
      -33.73941,
      -70.74109
-    ]
-   ],
-   "severity": "baja",
-   "related_works": []
-  },
-  {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL28630535192022000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 2,
-   "magnitude_name": "moderada",
-   "delay_s": 111,
-   "length_m": 175,
-   "description": "Tráfico en cola",
-   "from": "Pasaje Río Traiguén",
-   "to": "Avenida Arturo Alessandri / Camino a Rauquen",
-   "road_numbers": [],
-   "start": "2026-12-09T18:52:15Z",
-   "end": "2026-12-09T19:16:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "entorno",
-   "dist_m": 348,
-   "route": "R5",
-   "km": 189.29,
-   "km_from": 189.23,
-   "km_to": 189.29,
-   "sector": "Curicó",
-   "lat": -34.97819,
-   "lon": -71.21409,
-   "geometry": [
-    [
-     -34.97819,
-     -71.21409
-    ],
-    [
-     -34.97778,
-     -71.21396
-    ],
-    [
-     -34.97763,
-     -71.21391
-    ],
-    [
-     -34.97756,
-     -71.21389
-    ],
-    [
-     -34.97699,
-     -71.21371
-    ],
-    [
-     -34.97674,
-     -71.21363
-    ],
-    [
-     -34.97666,
-     -71.21359
     ]
    ],
    "severity": "baja",
