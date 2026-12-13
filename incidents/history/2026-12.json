@@ -13443,7 +13443,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T05:45:36-03:00",
+   "last_seen": "2026-12-12T21:40:33-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000": {
@@ -13494,7 +13494,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T05:45:36-03:00",
+   "last_seen": "2026-12-12T21:40:33-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903624030000": {
@@ -13609,7 +13609,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T05:45:36-03:00",
+   "last_seen": "2026-12-12T21:40:33-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556030000": {
@@ -13716,7 +13716,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T05:45:36-03:00",
+   "last_seen": "2026-12-12T21:40:33-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556014000": {
@@ -13759,7 +13759,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T05:45:36-03:00",
+   "last_seen": "2026-12-12T21:40:33-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565720014000": {
@@ -17783,6 +17783,189 @@
    "first_seen": "2026-12-12T05:45:36-03:00",
    "notified": false,
    "last_seen": "2026-12-12T05:45:36-03:00",
+   "active": false,
+   "cleared_at": "2026-12-12T21:40:33-03:00"
+  },
+  "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29274017864013000": {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29274017864013000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 206,
+   "length_m": 265,
+   "description": "Tráfico parado",
+   "from": "Autopista Acceso Sur / Caletera Acceso Sur",
+   "to": "Calle Juanita / Avenida Juanita",
+   "road_numbers": [],
+   "start": "2026-12-12T23:21:15Z",
+   "end": "2026-12-13T00:59:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 60,
+   "route": "ASS",
+   "km": 5.72,
+   "km_from": 5.72,
+   "km_to": 5.72,
+   "sector": "Gabriela",
+   "lat": -33.58322,
+   "lon": -70.61137,
+   "geometry": [
+    [
+     -33.58322,
+     -70.61137
+    ],
+    [
+     -33.58328,
+     -70.61182
+    ],
+    [
+     -33.58336,
+     -70.61237
+    ],
+    [
+     -33.58342,
+     -70.61281
+    ],
+    [
+     -33.58347,
+     -70.61317
+    ],
+    [
+     -33.58356,
+     -70.61371
+    ],
+    [
+     -33.58363,
+     -70.61418
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-12T21:40:33-03:00",
+   "notified": false,
+   "last_seen": "2026-12-12T21:40:33-03:00",
+   "active": true
+  },
+  "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29274017864027000": {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29274017864027000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 310,
+   "length_m": 500,
+   "description": "Tráfico parado",
+   "from": "Calle Los Cipreses",
+   "to": "Autopista Acceso Sur / Caletera Acceso Sur",
+   "road_numbers": [],
+   "start": "2026-12-12T23:36:15Z",
+   "end": "2026-12-13T01:02:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 4,
+   "route": "ASS",
+   "km": 5.72,
+   "km_from": 5.72,
+   "km_to": 5.72,
+   "sector": "Gabriela",
+   "lat": -33.58312,
+   "lon": -70.6107,
+   "geometry": [
+    [
+     -33.58247,
+     -70.60584
+    ],
+    [
+     -33.5825,
+     -70.60603
+    ],
+    [
+     -33.58254,
+     -70.60632
+    ],
+    [
+     -33.58255,
+     -70.60641
+    ],
+    [
+     -33.58257,
+     -70.60656
+    ],
+    [
+     -33.58259,
+     -70.60668
+    ],
+    [
+     -33.5826,
+     -70.60676
+    ],
+    [
+     -33.58266,
+     -70.60723
+    ],
+    [
+     -33.58268,
+     -70.60736
+    ],
+    [
+     -33.58272,
+     -70.60763
+    ],
+    [
+     -33.58277,
+     -70.60803
+    ],
+    [
+     -33.58289,
+     -70.60885
+    ],
+    [
+     -33.58296,
+     -70.6093
+    ],
+    [
+     -33.58299,
+     -70.6096
+    ],
+    [
+     -33.583,
+     -70.60973
+    ],
+    [
+     -33.58301,
+     -70.60984
+    ],
+    [
+     -33.58312,
+     -70.6107
+    ],
+    [
+     -33.58314,
+     -70.6108
+    ],
+    [
+     -33.58315,
+     -70.61089
+    ],
+    [
+     -33.58318,
+     -70.61107
+    ],
+    [
+     -33.5832,
+     -70.61117
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-12T21:40:33-03:00",
+   "notified": false,
+   "last_seen": "2026-12-12T21:40:33-03:00",
    "active": true
   }
  }

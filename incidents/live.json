@@ -1,55 +1,182 @@
 {
- "generated_at": "2026-12-12T05:45:36-03:00",
+ "generated_at": "2026-12-12T21:40:33-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 64,
+ "corridor_total": 70,
  "errors": [],
  "incidents": [
   {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 267,
-   "description": "Cerrado",
-   "from": "Avenida Bernardo O'Higgins",
-   "to": "Calle Las Golondrinas",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29274017864013000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 206,
+   "length_m": 265,
+   "description": "Tráfico parado",
+   "from": "Autopista Acceso Sur / Caletera Acceso Sur",
+   "to": "Calle Juanita / Avenida Juanita",
    "road_numbers": [],
-   "start": "2026-12-05T00:21:45Z",
-   "end": null,
+   "start": "2026-12-12T23:21:15Z",
+   "end": "2026-12-13T00:59:15Z",
    "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 278,
-   "route": "R5",
-   "km": 136.49,
-   "km_from": 136.42,
-   "km_to": 136.49,
-   "sector": "San Fernando",
-   "lat": -34.57477,
-   "lon": -70.97407,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 60,
+   "route": "ASS",
+   "km": 5.72,
+   "km_from": 5.72,
+   "km_to": 5.72,
+   "sector": "Gabriela",
+   "lat": -33.58322,
+   "lon": -70.61137,
    "geometry": [
     [
-     -34.57477,
-     -70.97407
+     -33.58322,
+     -70.61137
     ],
     [
-     -34.57428,
-     -70.97502
+     -33.58328,
+     -70.61182
     ],
     [
-     -34.57359,
-     -70.97634
+     -33.58336,
+     -70.61237
     ],
     [
-     -34.57349,
-     -70.97654
+     -33.58342,
+     -70.61281
+    ],
+    [
+     -33.58347,
+     -70.61317
+    ],
+    [
+     -33.58356,
+     -70.61371
+    ],
+    [
+     -33.58363,
+     -70.61418
     ]
    ],
-   "severity": "media",
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29274017864027000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 310,
+   "length_m": 500,
+   "description": "Tráfico parado",
+   "from": "Calle Los Cipreses",
+   "to": "Autopista Acceso Sur / Caletera Acceso Sur",
+   "road_numbers": [],
+   "start": "2026-12-12T23:36:15Z",
+   "end": "2026-12-13T01:02:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 4,
+   "route": "ASS",
+   "km": 5.72,
+   "km_from": 5.72,
+   "km_to": 5.72,
+   "sector": "Gabriela",
+   "lat": -33.58312,
+   "lon": -70.6107,
+   "geometry": [
+    [
+     -33.58247,
+     -70.60584
+    ],
+    [
+     -33.5825,
+     -70.60603
+    ],
+    [
+     -33.58254,
+     -70.60632
+    ],
+    [
+     -33.58255,
+     -70.60641
+    ],
+    [
+     -33.58257,
+     -70.60656
+    ],
+    [
+     -33.58259,
+     -70.60668
+    ],
+    [
+     -33.5826,
+     -70.60676
+    ],
+    [
+     -33.58266,
+     -70.60723
+    ],
+    [
+     -33.58268,
+     -70.60736
+    ],
+    [
+     -33.58272,
+     -70.60763
+    ],
+    [
+     -33.58277,
+     -70.60803
+    ],
+    [
+     -33.58289,
+     -70.60885
+    ],
+    [
+     -33.58296,
+     -70.6093
+    ],
+    [
+     -33.58299,
+     -70.6096
+    ],
+    [
+     -33.583,
+     -70.60973
+    ],
+    [
+     -33.58301,
+     -70.60984
+    ],
+    [
+     -33.58312,
+     -70.6107
+    ],
+    [
+     -33.58314,
+     -70.6108
+    ],
+    [
+     -33.58315,
+     -70.61089
+    ],
+    [
+     -33.58318,
+     -70.61107
+    ],
+    [
+     -33.5832,
+     -70.61117
+    ]
+   ],
+   "severity": "alta",
    "related_works": []
   },
   {
@@ -100,106 +227,50 @@
    "related_works": []
   },
   {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556030000",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000",
    "category": 8,
    "category_name": "Vía cerrada",
    "icon": "⛔",
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 283,
+   "length_m": 267,
    "description": "Cerrado",
-   "from": "Caletera Acceso Sur",
-   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
+   "from": "Avenida Bernardo O'Higgins",
+   "to": "Calle Las Golondrinas",
    "road_numbers": [],
-   "start": "2025-10-02T20:56:30Z",
+   "start": "2026-12-05T00:21:45Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 0,
-   "route": "ASS",
-   "km": 4.26,
-   "km_from": 4.21,
-   "km_to": 4.27,
-   "sector": "Gabriela",
-   "lat": -33.5701,
-   "lon": -70.61279,
+   "relation": "entorno",
+   "dist_m": 278,
+   "route": "R5",
+   "km": 136.49,
+   "km_from": 136.42,
+   "km_to": 136.49,
+   "sector": "San Fernando",
+   "lat": -34.57477,
+   "lon": -70.97407,
    "geometry": [
     [
-     -33.56971,
-     -70.61325
+     -34.57477,
+     -70.97407
     ],
     [
-     -33.56974,
-     -70.61352
+     -34.57428,
+     -70.97502
     ],
     [
-     -33.56978,
-     -70.61364
+     -34.57359,
+     -70.97634
     ],
     [
-     -33.56984,
-     -70.61369
-    ],
-    [
-     -33.56992,
-     -70.6137
-    ],
-    [
-     -33.56999,
-     -70.61369
-    ],
-    [
-     -33.57004,
-     -70.61365
-    ],
-    [
-     -33.57008,
-     -70.61359
-    ],
-    [
-     -33.5701,
-     -70.61348
-    ],
-    [
-     -33.57011,
-     -70.61334
-    ],
-    [
-     -33.5701,
-     -70.61296
-    ],
-    [
-     -33.5701,
-     -70.61279
-    ],
-    [
-     -33.57009,
-     -70.61264
-    ],
-    [
-     -33.57009,
-     -70.61248
-    ],
-    [
-     -33.57009,
-     -70.6124
-    ],
-    [
-     -33.57008,
-     -70.61203
-    ],
-    [
-     -33.57007,
-     -70.61158
-    ],
-    [
-     -33.57007,
-     -70.61136
+     -34.57349,
+     -70.97654
     ]
    ],
-   "severity": "baja",
+   "severity": "media",
    "related_works": []
   },
   {
@@ -314,177 +385,103 @@
    "related_works": []
   },
   {
-   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29115310888089000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 1,
-   "magnitude_name": "menor",
-   "delay_s": 108,
-   "length_m": 2054,
-   "description": "Tráfico lento",
-   "from": "Ruta 5 Sur",
-   "to": "Mostazal",
-   "road_numbers": [
-    "5"
-   ],
-   "start": "2026-12-12T08:41:15Z",
-   "end": "2026-12-12T09:04:45Z",
+   "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556030000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 283,
+   "description": "Cerrado",
+   "from": "Caletera Acceso Sur",
+   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
+   "road_numbers": [],
+   "start": "2025-10-02T20:56:30Z",
+   "end": null,
    "last_report": null,
-   "probability": "certain",
+   "probability": "probable",
    "relation": "ruta",
-   "dist_m": 1,
-   "route": "R5",
-   "km": 59.9,
-   "km_from": 59.8,
-   "km_to": 61.86,
-   "sector": "Peuco",
-   "lat": -33.95534,
-   "lon": -70.71292,
+   "dist_m": 0,
+   "route": "ASS",
+   "km": 4.26,
+   "km_from": 4.21,
+   "km_to": 4.27,
+   "sector": "Gabriela",
+   "lat": -33.5701,
+   "lon": -70.61279,
    "geometry": [
     [
-     -33.97206,
-     -70.70646
+     -33.56971,
+     -70.61325
     ],
     [
-     -33.97182,
-     -70.70655
+     -33.56974,
+     -70.61352
     ],
     [
-     -33.97112,
-     -70.70682
+     -33.56978,
+     -70.61364
     ],
     [
-     -33.9708,
-     -70.70695
+     -33.56984,
+     -70.61369
     ],
     [
-     -33.97067,
-     -70.707
+     -33.56992,
+     -70.6137
     ],
     [
-     -33.97004,
-     -70.70724
+     -33.56999,
+     -70.61369
     ],
     [
-     -33.96915,
-     -70.70759
+     -33.57004,
+     -70.61365
     ],
     [
-     -33.96895,
-     -70.70767
+     -33.57008,
+     -70.61359
     ],
     [
-     -33.96889,
-     -70.7077
+     -33.5701,
+     -70.61348
     ],
     [
-     -33.96885,
-     -70.70771
+     -33.57011,
+     -70.61334
     ],
     [
-     -33.9688,
-     -70.70773
+     -33.5701,
+     -70.61296
     ],
     [
-     -33.9684,
-     -70.70788
+     -33.5701,
+     -70.61279
     ],
     [
-     -33.96827,
-     -70.70793
+     -33.57009,
+     -70.61264
     ],
     [
-     -33.96782,
-     -70.70809
+     -33.57009,
+     -70.61248
     ],
     [
-     -33.96761,
-     -70.70817
+     -33.57009,
+     -70.6124
     ],
     [
-     -33.96735,
-     -70.70826
+     -33.57008,
+     -70.61203
     ],
     [
-     -33.96723,
-     -70.70831
+     -33.57007,
+     -70.61158
     ],
     [
-     -33.9672,
-     -70.70833
-    ],
-    [
-     -33.96708,
-     -70.70838
-    ],
-    [
-     -33.96697,
-     -70.70842
-    ],
-    [
-     -33.96648,
-     -70.70862
-    ],
-    [
-     -33.96616,
-     -70.70875
-    ],
-    [
-     -33.96538,
-     -70.70905
-    ],
-    [
-     -33.96372,
-     -70.70969
-    ],
-    [
-     -33.96362,
-     -70.70972
-    ],
-    [
-     -33.96254,
-     -70.71015
-    ],
-    [
-     -33.96234,
-     -70.71022
-    ],
-    [
-     -33.96211,
-     -70.71032
-    ],
-    [
-     -33.96153,
-     -70.71053
-    ],
-    [
-     -33.95999,
-     -70.71113
-    ],
-    [
-     -33.95992,
-     -70.71115
-    ],
-    [
-     -33.95904,
-     -70.7115
-    ],
-    [
-     -33.95555,
-     -70.71285
-    ],
-    [
-     -33.95534,
-     -70.71292
-    ],
-    [
-     -33.95483,
-     -70.71313
-    ],
-    [
-     -33.95447,
-     -70.71326
+     -33.57007,
+     -70.61136
     ]
    ],
    "severity": "baja",
