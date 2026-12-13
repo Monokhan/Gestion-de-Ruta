@@ -13443,7 +13443,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T21:40:33-03:00",
+   "last_seen": "2026-12-13T10:56:32-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR28835410296030000": {
@@ -13494,7 +13494,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T21:40:33-03:00",
+   "last_seen": "2026-12-13T10:56:32-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903624030000": {
@@ -13609,7 +13609,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T21:40:33-03:00",
+   "last_seen": "2026-12-13T10:56:32-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556030000": {
@@ -13716,7 +13716,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T21:40:33-03:00",
+   "last_seen": "2026-12-13T10:56:32-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29276903556014000": {
@@ -13759,7 +13759,7 @@
    "related_works": [],
    "first_seen": "2026-12-07T20:25:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-12T21:40:33-03:00",
+   "last_seen": "2026-12-13T10:56:32-03:00",
    "active": true
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTR29184565720014000": {
@@ -17847,7 +17847,8 @@
    "first_seen": "2026-12-12T21:40:33-03:00",
    "notified": false,
    "last_seen": "2026-12-12T21:40:33-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-13T10:56:32-03:00"
   },
   "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29274017864027000": {
    "id": "TTI-a45169f1-64cb-4be8-9ca1-40cf4526b455-TTL29274017864027000",
@@ -17966,7 +17967,8 @@
    "first_seen": "2026-12-12T21:40:33-03:00",
    "notified": false,
    "last_seen": "2026-12-12T21:40:33-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-13T10:56:32-03:00"
   }
  }
 }
