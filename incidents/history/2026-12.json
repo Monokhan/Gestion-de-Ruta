@@ -20659,7 +20659,7 @@
    "related_works": [],
    "first_seen": "2026-12-14T18:45:29-03:00",
    "notified": false,
-   "last_seen": "2026-12-15T12:49:09-03:00",
+   "last_seen": "2026-12-16T04:31:47-03:00",
    "active": true
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR28835410296030000": {
@@ -20710,7 +20710,7 @@
    "related_works": [],
    "first_seen": "2026-12-14T18:45:29-03:00",
    "notified": false,
-   "last_seen": "2026-12-15T12:49:09-03:00",
+   "last_seen": "2026-12-16T04:31:47-03:00",
    "active": true
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29276903628014000": {
@@ -20869,7 +20869,7 @@
    "related_works": [],
    "first_seen": "2026-12-14T18:45:29-03:00",
    "notified": false,
-   "last_seen": "2026-12-15T12:49:09-03:00",
+   "last_seen": "2026-12-16T04:31:47-03:00",
    "active": true
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29190336768037000": {
@@ -21136,7 +21136,7 @@
    "related_works": [],
    "first_seen": "2026-12-14T18:45:29-03:00",
    "notified": false,
-   "last_seen": "2026-12-15T12:49:09-03:00",
+   "last_seen": "2026-12-16T04:31:47-03:00",
    "active": true
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29259590000028000": {
@@ -21580,7 +21580,8 @@
    "first_seen": "2026-12-14T18:45:29-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29187451372014000": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29187451372014000",
@@ -21775,7 +21776,8 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29167252236006000": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29167252236006000",
@@ -21902,7 +21904,8 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29282674888185000": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29282674888185000",
@@ -22099,7 +22102,8 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29115310884019000": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29115310884019000",
@@ -22194,7 +22198,8 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29190336844004000": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29190336844004000",
@@ -22249,7 +22254,8 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29158595320012000": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29158595320012000",
@@ -22296,7 +22302,8 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29276903624030000": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29276903624030000",
@@ -22410,7 +22417,7 @@
    "related_works": [],
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
-   "last_seen": "2026-12-15T12:49:09-03:00",
+   "last_seen": "2026-12-16T04:31:47-03:00",
    "active": true
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29274017864021002": {
@@ -22514,7 +22521,8 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29274018520016002": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29274018520016002",
@@ -22711,7 +22719,8 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29187451332068000": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29187451332068000",
@@ -22796,7 +22805,8 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
   },
   "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29187451372014002": {
    "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29187451372014002",
@@ -22851,6 +22861,683 @@
    "first_seen": "2026-12-15T12:49:09-03:00",
    "notified": false,
    "last_seen": "2026-12-15T12:49:09-03:00",
+   "active": false,
+   "cleared_at": "2026-12-16T04:31:47-03:00"
+  },
+  "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29271132320022000": {
+   "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29271132320022000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 214,
+   "description": "Cerrado",
+   "from": "Calle La Serena",
+   "to": "Calle Canal Montino",
+   "road_numbers": [],
+   "start": "2026-12-15T22:08:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 79,
+   "route": "ASS",
+   "km": 6.46,
+   "km_from": 6.46,
+   "km_to": 6.49,
+   "sector": "Tocornal",
+   "lat": -33.58929,
+   "lon": -70.60796,
+   "geometry": [
+    [
+     -33.58929,
+     -70.60796
+    ],
+    [
+     -33.58923,
+     -70.60748
+    ],
+    [
+     -33.58916,
+     -70.60705
+    ],
+    [
+     -33.58911,
+     -70.60678
+    ],
+    [
+     -33.58911,
+     -70.60671
+    ],
+    [
+     -33.58906,
+     -70.60637
+    ],
+    [
+     -33.589,
+     -70.60595
+    ],
+    [
+     -33.58896,
+     -70.60568
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-16T04:31:47-03:00",
+   "notified": false,
+   "last_seen": "2026-12-16T04:31:47-03:00",
+   "active": true
+  },
+  "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29025857952064000": {
+   "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTL29025857952064000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 243,
+   "length_m": 1935,
+   "description": "Tráfico parado",
+   "from": "Camino H-30",
+   "to": "Rancagua",
+   "road_numbers": [],
+   "start": "2026-12-16T07:03:45Z",
+   "end": "2026-12-16T07:49:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 2,
+   "route": "R5",
+   "km": 86.26,
+   "km_from": 85.88,
+   "km_to": 87.83,
+   "sector": "By Pass Rancagua",
+   "lat": -34.16029,
+   "lon": -70.79351,
+   "geometry": [
+    [
+     -34.17413,
+     -70.79179
+    ],
+    [
+     -34.17286,
+     -70.79215
+    ],
+    [
+     -34.17247,
+     -70.79227
+    ],
+    [
+     -34.17242,
+     -70.79228
+    ],
+    [
+     -34.17216,
+     -70.79235
+    ],
+    [
+     -34.17153,
+     -70.79253
+    ],
+    [
+     -34.17059,
+     -70.79279
+    ],
+    [
+     -34.17,
+     -70.79295
+    ],
+    [
+     -34.16909,
+     -70.7932
+    ],
+    [
+     -34.16899,
+     -70.79323
+    ],
+    [
+     -34.1686,
+     -70.79334
+    ],
+    [
+     -34.16815,
+     -70.79345
+    ],
+    [
+     -34.1678,
+     -70.79352
+    ],
+    [
+     -34.16753,
+     -70.79358
+    ],
+    [
+     -34.16734,
+     -70.79361
+    ],
+    [
+     -34.16671,
+     -70.79369
+    ],
+    [
+     -34.16626,
+     -70.79375
+    ],
+    [
+     -34.16564,
+     -70.79382
+    ],
+    [
+     -34.16536,
+     -70.79384
+    ],
+    [
+     -34.16505,
+     -70.79386
+    ],
+    [
+     -34.16484,
+     -70.79388
+    ],
+    [
+     -34.16362,
+     -70.7939
+    ],
+    [
+     -34.16286,
+     -70.79385
+    ],
+    [
+     -34.16249,
+     -70.79382
+    ],
+    [
+     -34.1621,
+     -70.79377
+    ],
+    [
+     -34.16144,
+     -70.79369
+    ],
+    [
+     -34.16134,
+     -70.79367
+    ],
+    [
+     -34.16127,
+     -70.79367
+    ],
+    [
+     -34.16059,
+     -70.79356
+    ],
+    [
+     -34.16029,
+     -70.79351
+    ],
+    [
+     -34.15978,
+     -70.79339
+    ],
+    [
+     -34.15942,
+     -70.79331
+    ],
+    [
+     -34.15892,
+     -70.79317
+    ],
+    [
+     -34.15874,
+     -70.79312
+    ],
+    [
+     -34.15839,
+     -70.79301
+    ],
+    [
+     -34.15781,
+     -70.79281
+    ],
+    [
+     -34.15757,
+     -70.79273
+    ],
+    [
+     -34.15744,
+     -70.79268
+    ],
+    [
+     -34.15722,
+     -70.79259
+    ],
+    [
+     -34.15703,
+     -70.79251
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-16T04:31:47-03:00",
+   "notified": false,
+   "last_seen": "2026-12-16T04:31:47-03:00",
+   "active": true
+  },
+  "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29285560328006000": {
+   "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29285560328006000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 268,
+   "description": "Cerrado",
+   "from": "Pasaje Juan Díaz de Solís",
+   "to": "Avenida Joaquín Edwards Bello / Calle Joaquín Edwards Bello",
+   "road_numbers": [],
+   "start": "2026-12-15T22:10:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 281,
+   "route": "ASS",
+   "km": 1.55,
+   "km_from": 1.54,
+   "km_to": 1.55,
+   "sector": "Túnel Acceso Sur",
+   "lat": -33.54668,
+   "lon": -70.62181,
+   "geometry": [
+    [
+     -33.54668,
+     -70.62181
+    ],
+    [
+     -33.5467,
+     -70.62192
+    ],
+    [
+     -33.54672,
+     -70.62209
+    ],
+    [
+     -33.54673,
+     -70.62223
+    ],
+    [
+     -33.54674,
+     -70.62237
+    ],
+    [
+     -33.54675,
+     -70.62263
+    ],
+    [
+     -33.54676,
+     -70.62279
+    ],
+    [
+     -33.54677,
+     -70.6229
+    ],
+    [
+     -33.54679,
+     -70.62306
+    ],
+    [
+     -33.5468,
+     -70.62333
+    ],
+    [
+     -33.5468,
+     -70.62348
+    ],
+    [
+     -33.54681,
+     -70.62389
+    ],
+    [
+     -33.54681,
+     -70.62429
+    ],
+    [
+     -33.54682,
+     -70.62437
+    ],
+    [
+     -33.54683,
+     -70.62469
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-16T04:31:47-03:00",
+   "notified": false,
+   "last_seen": "2026-12-16T04:31:47-03:00",
+   "active": true
+  },
+  "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29279789024014000": {
+   "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29279789024014000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 84,
+   "description": "Cerrado",
+   "from": "Calle La Serena / Pasaje Escota",
+   "to": "Calle Mástil",
+   "road_numbers": [],
+   "start": "2026-12-15T22:31:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 168,
+   "route": "ASS",
+   "km": 3.6,
+   "km_from": 3.6,
+   "km_to": 3.61,
+   "sector": "Gabriela",
+   "lat": -33.56395,
+   "lon": -70.61229,
+   "geometry": [
+    [
+     -33.56395,
+     -70.61229
+    ],
+    [
+     -33.56386,
+     -70.61139
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-16T04:31:47-03:00",
+   "notified": false,
+   "last_seen": "2026-12-16T04:31:47-03:00",
+   "active": true
+  },
+  "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29279789096014000": {
+   "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29279789096014000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 84,
+   "description": "Cerrado",
+   "from": "Calle Mástil",
+   "to": "Calle La Serena / Pasaje Escota",
+   "road_numbers": [],
+   "start": "2026-12-16T00:22:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 168,
+   "route": "ASS",
+   "km": 3.6,
+   "km_from": 3.6,
+   "km_to": 3.61,
+   "sector": "Gabriela",
+   "lat": -33.56395,
+   "lon": -70.61229,
+   "geometry": [
+    [
+     -33.56386,
+     -70.61139
+    ],
+    [
+     -33.56395,
+     -70.61229
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-16T04:31:47-03:00",
+   "notified": false,
+   "last_seen": "2026-12-16T04:31:47-03:00",
+   "active": true
+  },
+  "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29279789092006000": {
+   "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29279789092006000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 139,
+   "description": "Cerrado",
+   "from": "Calle Mesana",
+   "to": "Calle Bahia Catalina",
+   "road_numbers": [],
+   "start": "2026-12-16T00:22:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 362,
+   "route": "ASS",
+   "km": 3.62,
+   "km_from": 3.61,
+   "km_to": 3.62,
+   "sector": "Gabriela",
+   "lat": -33.56373,
+   "lon": -70.6102,
+   "geometry": [
+    [
+     -33.56345,
+     -70.60875
+    ],
+    [
+     -33.56347,
+     -70.60899
+    ],
+    [
+     -33.56351,
+     -70.60936
+    ],
+    [
+     -33.56353,
+     -70.60947
+    ],
+    [
+     -33.56356,
+     -70.60965
+    ],
+    [
+     -33.56359,
+     -70.60977
+    ],
+    [
+     -33.56363,
+     -70.6099
+    ],
+    [
+     -33.56366,
+     -70.60997
+    ],
+    [
+     -33.5637,
+     -70.6101
+    ],
+    [
+     -33.56373,
+     -70.6102
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-16T04:31:47-03:00",
+   "notified": false,
+   "last_seen": "2026-12-16T04:31:47-03:00",
+   "active": true
+  },
+  "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29279789020006000": {
+   "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29279789020006000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 256,
+   "description": "Cerrado",
+   "from": "Calle Bahia Catalina",
+   "to": "Pasaje Sor Teresa",
+   "road_numbers": [],
+   "start": "2026-12-15T22:31:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 362,
+   "route": "ASS",
+   "km": 3.62,
+   "km_from": 3.61,
+   "km_to": 3.62,
+   "sector": "Gabriela",
+   "lat": -33.56373,
+   "lon": -70.6102,
+   "geometry": [
+    [
+     -33.56373,
+     -70.6102
+    ],
+    [
+     -33.5637,
+     -70.6101
+    ],
+    [
+     -33.56366,
+     -70.60997
+    ],
+    [
+     -33.56363,
+     -70.6099
+    ],
+    [
+     -33.56359,
+     -70.60977
+    ],
+    [
+     -33.56356,
+     -70.60965
+    ],
+    [
+     -33.56353,
+     -70.60947
+    ],
+    [
+     -33.56351,
+     -70.60936
+    ],
+    [
+     -33.56347,
+     -70.60899
+    ],
+    [
+     -33.56345,
+     -70.60875
+    ],
+    [
+     -33.56343,
+     -70.60859
+    ],
+    [
+     -33.5634,
+     -70.60825
+    ],
+    [
+     -33.56336,
+     -70.60786
+    ],
+    [
+     -33.56333,
+     -70.60749
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-16T04:31:47-03:00",
+   "notified": false,
+   "last_seen": "2026-12-16T04:31:47-03:00",
+   "active": true
+  },
+  "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29274017792006000": {
+   "id": "TTI-ce1c0a17-d69b-4ed8-9294-dbd5d1dc943c-TTR29274017792006000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 222,
+   "description": "Cerrado",
+   "from": "Calle La Fragua",
+   "to": "Calle del Abasto",
+   "road_numbers": [],
+   "start": "2026-12-15T22:08:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 307,
+   "route": "ASS",
+   "km": 6.49,
+   "km_from": 6.49,
+   "km_to": 6.49,
+   "sector": "Tocornal",
+   "lat": -33.58893,
+   "lon": -70.60552,
+   "geometry": [
+    [
+     -33.58893,
+     -70.60552
+    ],
+    [
+     -33.5888,
+     -70.60485
+    ],
+    [
+     -33.58873,
+     -70.60445
+    ],
+    [
+     -33.5887,
+     -70.60424
+    ],
+    [
+     -33.58869,
+     -70.60417
+    ],
+    [
+     -33.58867,
+     -70.60404
+    ],
+    [
+     -33.58863,
+     -70.60369
+    ],
+    [
+     -33.58854,
+     -70.60317
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-16T04:31:47-03:00",
+   "notified": false,
+   "last_seen": "2026-12-16T04:31:47-03:00",
    "active": true
   }
  }
