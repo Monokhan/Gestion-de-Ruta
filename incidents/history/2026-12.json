@@ -23739,7 +23739,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-17T14:30:31-03:00",
+   "last_seen": "2026-12-17T18:28:00-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR28835410224030000": {
@@ -23790,7 +23790,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-17T14:30:31-03:00",
+   "last_seen": "2026-12-17T18:28:00-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903624030000": {
@@ -23905,7 +23905,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-17T14:30:31-03:00",
+   "last_seen": "2026-12-17T18:28:00-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556030000": {
@@ -24012,7 +24012,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-17T14:30:31-03:00",
+   "last_seen": "2026-12-17T18:28:00-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556014000": {
@@ -24055,7 +24055,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-17T14:30:31-03:00",
+   "last_seen": "2026-12-17T18:28:00-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29204764456028000": {
@@ -25871,14 +25871,14 @@
    "icon": "🚗",
    "magnitude": 3,
    "magnitude_name": "mayor",
-   "delay_s": 130,
-   "length_m": 172,
+   "delay_s": 451,
+   "length_m": 334,
    "description": "Tráfico parado",
-   "from": "Calle Cerro Mármoles",
+   "from": "Calle Cerro Ángeles",
    "to": "Avenida Sargento Menadier",
    "road_numbers": [],
-   "start": "2026-12-17T17:27:15Z",
-   "end": "2026-12-17T17:49:15Z",
+   "start": "2026-12-17T20:11:16Z",
+   "end": "2026-12-17T21:51:45Z",
    "last_report": null,
    "probability": "certain",
    "relation": "ruta",
@@ -25886,11 +25886,27 @@
    "route": "ASS",
    "km": 10.0,
    "km_from": 9.98,
-   "km_to": 10.15,
+   "km_to": 10.31,
    "sector": "Sargento Menadier",
    "lat": -33.62011,
    "lon": -70.59859,
    "geometry": [
+    [
+     -33.62288,
+     -70.59795
+    ],
+    [
+     -33.6226,
+     -70.59802
+    ],
+    [
+     -33.62253,
+     -70.59804
+    ],
+    [
+     -33.62216,
+     -70.59814
+    ],
     [
      -33.62146,
      -70.59832
@@ -25924,7 +25940,7 @@
    "related_works": [],
    "first_seen": "2026-12-17T08:57:48-03:00",
    "notified": false,
-   "last_seen": "2026-12-17T14:30:31-03:00",
+   "last_seen": "2026-12-17T18:28:00-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29274018044097000": {
@@ -26274,7 +26290,8 @@
    "first_seen": "2026-12-17T14:30:31-03:00",
    "notified": false,
    "last_seen": "2026-12-17T14:30:31-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-17T18:28:00-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336804012002": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336804012002",
@@ -26333,7 +26350,8 @@
    "first_seen": "2026-12-17T14:30:31-03:00",
    "notified": false,
    "last_seen": "2026-12-17T14:30:31-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-17T18:28:00-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451372014002": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451372014002",
@@ -26380,7 +26398,8 @@
    "first_seen": "2026-12-17T14:30:31-03:00",
    "notified": false,
    "last_seen": "2026-12-17T14:30:31-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-17T18:28:00-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29184565864020000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29184565864020000",
@@ -26493,7 +26512,8 @@
    "first_seen": "2026-12-17T14:30:31-03:00",
    "notified": false,
    "last_seen": "2026-12-17T14:30:31-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-17T18:28:00-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310744025002": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310744025002",
@@ -26674,6 +26694,2821 @@
    "first_seen": "2026-12-17T14:30:31-03:00",
    "notified": false,
    "last_seen": "2026-12-17T14:30:31-03:00",
+   "active": false,
+   "cleared_at": "2026-12-17T18:28:00-03:00"
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29274018044081000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29274018044081000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 139,
+   "length_m": 1256,
+   "description": "Tráfico parado",
+   "from": "Calle Gabriela Poniente",
+   "to": "Avenida Cardenal Raul Silva Henriquez",
+   "road_numbers": [
+    "79"
+   ],
+   "start": "2026-12-17T21:24:15Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 10,
+   "route": "ASS",
+   "km": 5.52,
+   "km_from": 4.26,
+   "km_to": 5.52,
+   "sector": "Gabriela",
+   "lat": -33.5813,
+   "lon": -70.61098,
+   "geometry": [
+    [
+     -33.5813,
+     -70.61098
+    ],
+    [
+     -33.58127,
+     -70.61098
+    ],
+    [
+     -33.58037,
+     -70.61108
+    ],
+    [
+     -33.58002,
+     -70.61113
+    ],
+    [
+     -33.57912,
+     -70.61128
+    ],
+    [
+     -33.57855,
+     -70.61137
+    ],
+    [
+     -33.57827,
+     -70.61141
+    ],
+    [
+     -33.57769,
+     -70.6115
+    ],
+    [
+     -33.57755,
+     -70.61152
+    ],
+    [
+     -33.57688,
+     -70.61162
+    ],
+    [
+     -33.57614,
+     -70.61173
+    ],
+    [
+     -33.57514,
+     -70.61189
+    ],
+    [
+     -33.5744,
+     -70.612
+    ],
+    [
+     -33.57312,
+     -70.61218
+    ],
+    [
+     -33.57203,
+     -70.61234
+    ],
+    [
+     -33.57165,
+     -70.61239
+    ],
+    [
+     -33.57071,
+     -70.61254
+    ],
+    [
+     -33.57009,
+     -70.61264
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29271132320014000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29271132320014000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 255,
+   "length_m": 358,
+   "description": "Tráfico parado",
+   "from": "Avenida Juanita",
+   "to": "Calle Cuatro Oriente",
+   "road_numbers": [],
+   "start": "2026-12-17T20:30:22Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 2,
+   "route": "ASS",
+   "km": 5.98,
+   "km_from": 5.97,
+   "km_to": 5.98,
+   "sector": "Gabriela",
+   "lat": -33.58539,
+   "lon": -70.61032,
+   "geometry": [
+    [
+     -33.58589,
+     -70.61382
+    ],
+    [
+     -33.58582,
+     -70.61334
+    ],
+    [
+     -33.58566,
+     -70.61216
+    ],
+    [
+     -33.58563,
+     -70.61194
+    ],
+    [
+     -33.58559,
+     -70.61164
+    ],
+    [
+     -33.58551,
+     -70.61103
+    ],
+    [
+     -33.58548,
+     -70.61065
+    ],
+    [
+     -33.58546,
+     -70.6105
+    ],
+    [
+     -33.58539,
+     -70.61032
+    ],
+    [
+     -33.58536,
+     -70.61021
+    ],
+    [
+     -33.58534,
+     -70.61003
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29268246704014002": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29268246704014002",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 359,
+   "length_m": 317,
+   "description": "Tráfico parado",
+   "from": "Calle Seis",
+   "to": "Avenida San Carlos / Calle La Serena",
+   "road_numbers": [],
+   "start": "2026-12-17T21:08:21Z",
+   "end": "2026-12-17T21:55:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 8,
+   "route": "ASS",
+   "km": 7.42,
+   "km_from": 7.41,
+   "km_to": 7.42,
+   "sector": "Tocornal",
+   "lat": -33.59797,
+   "lon": -70.60681,
+   "geometry": [
+    [
+     -33.59839,
+     -70.60978
+    ],
+    [
+     -33.59829,
+     -70.60907
+    ],
+    [
+     -33.59821,
+     -70.60837
+    ],
+    [
+     -33.59818,
+     -70.60808
+    ],
+    [
+     -33.59807,
+     -70.60773
+    ],
+    [
+     -33.598,
+     -70.60705
+    ],
+    [
+     -33.59797,
+     -70.60681
+    ],
+    [
+     -33.59797,
+     -70.60664
+    ],
+    [
+     -33.59795,
+     -70.60641
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265360800021000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265360800021000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 171,
+   "length_m": 176,
+   "description": "Tráfico parado",
+   "from": "Calle San Pedro",
+   "to": "Avenida Cuatro Oriente / Calle Arco Iris",
+   "road_numbers": [],
+   "start": "2026-12-17T20:50:19Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 9,
+   "route": "ASS",
+   "km": 9.86,
+   "km_from": 9.86,
+   "km_to": 9.91,
+   "sector": "Sargento Menadier",
+   "lat": -33.61898,
+   "lon": -70.59942,
+   "geometry": [
+    [
+     -33.61938,
+     -70.59935
+    ],
+    [
+     -33.61913,
+     -70.59939
+    ],
+    [
+     -33.61898,
+     -70.59942
+    ],
+    [
+     -33.619,
+     -70.59963
+    ],
+    [
+     -33.61902,
+     -70.59978
+    ],
+    [
+     -33.61903,
+     -70.59982
+    ],
+    [
+     -33.61904,
+     -70.59985
+    ],
+    [
+     -33.61906,
+     -70.5999
+    ],
+    [
+     -33.61909,
+     -70.59993
+    ],
+    [
+     -33.61914,
+     -70.59996
+    ],
+    [
+     -33.61921,
+     -70.59997
+    ],
+    [
+     -33.61929,
+     -70.59995
+    ],
+    [
+     -33.6193,
+     -70.59994
+    ],
+    [
+     -33.61931,
+     -70.59993
+    ],
+    [
+     -33.61933,
+     -70.59989
+    ],
+    [
+     -33.61935,
+     -70.59981
+    ],
+    [
+     -33.61937,
+     -70.59975
+    ],
+    [
+     -33.61938,
+     -70.59967
+    ],
+    [
+     -33.61938,
+     -70.59949
+    ],
+    [
+     -33.61938,
+     -70.59935
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336824012000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336824012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 742,
+   "length_m": 1085,
+   "description": "Tráfico parado",
+   "from": "Calle Presidente Federico Errázuriz",
+   "to": "Camino Estacion",
+   "road_numbers": [
+    "G-48"
+   ],
+   "start": "2026-12-17T20:04:45Z",
+   "end": "2026-12-17T22:13:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "R5",
+   "km": 34.0,
+   "km_from": 33.82,
+   "km_to": 34.09,
+   "sector": "Buin",
+   "lat": -33.73334,
+   "lon": -70.73398,
+   "geometry": [
+    [
+     -33.7328,
+     -70.73997
+    ],
+    [
+     -33.73288,
+     -70.73922
+    ],
+    [
+     -33.73294,
+     -70.73858
+    ],
+    [
+     -33.73315,
+     -70.73723
+    ],
+    [
+     -33.73319,
+     -70.73689
+    ],
+    [
+     -33.73334,
+     -70.73564
+    ],
+    [
+     -33.73335,
+     -70.73552
+    ],
+    [
+     -33.73335,
+     -70.73481
+    ],
+    [
+     -33.73335,
+     -70.73461
+    ],
+    [
+     -33.73334,
+     -70.7345
+    ],
+    [
+     -33.73334,
+     -70.73435
+    ],
+    [
+     -33.73334,
+     -70.73414
+    ],
+    [
+     -33.73334,
+     -70.73398
+    ],
+    [
+     -33.73334,
+     -70.73381
+    ],
+    [
+     -33.73333,
+     -70.7337
+    ],
+    [
+     -33.73332,
+     -70.73344
+    ],
+    [
+     -33.73331,
+     -70.73298
+    ],
+    [
+     -33.7333,
+     -70.73273
+    ],
+    [
+     -33.7333,
+     -70.73269
+    ],
+    [
+     -33.73328,
+     -70.73235
+    ],
+    [
+     -33.73328,
+     -70.73217
+    ],
+    [
+     -33.73326,
+     -70.73171
+    ],
+    [
+     -33.73324,
+     -70.73133
+    ],
+    [
+     -33.73323,
+     -70.73098
+    ],
+    [
+     -33.73321,
+     -70.73016
+    ],
+    [
+     -33.73319,
+     -70.72933
+    ],
+    [
+     -33.73361,
+     -70.72941
+    ],
+    [
+     -33.73404,
+     -70.72949
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29141281820022000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29141281820022000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 237,
+   "length_m": 458,
+   "description": "Tráfico parado",
+   "from": "Ruta 5",
+   "to": "Calle Dario Pavez",
+   "road_numbers": [],
+   "start": "2026-12-17T21:24:15Z",
+   "end": "2026-12-17T21:47:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 16,
+   "route": "R5",
+   "km": 47.32,
+   "km_from": 47.32,
+   "km_to": 47.67,
+   "sector": "Champa",
+   "lat": -33.85122,
+   "lon": -70.74905,
+   "geometry": [
+    [
+     -33.85122,
+     -70.74905
+    ],
+    [
+     -33.85132,
+     -70.74903
+    ],
+    [
+     -33.8516,
+     -70.74899
+    ],
+    [
+     -33.85174,
+     -70.74899
+    ],
+    [
+     -33.85206,
+     -70.74902
+    ],
+    [
+     -33.85215,
+     -70.74901
+    ],
+    [
+     -33.85221,
+     -70.74901
+    ],
+    [
+     -33.85227,
+     -70.74899
+    ],
+    [
+     -33.8523,
+     -70.74897
+    ],
+    [
+     -33.85256,
+     -70.74882
+    ],
+    [
+     -33.85263,
+     -70.74879
+    ],
+    [
+     -33.85277,
+     -70.74873
+    ],
+    [
+     -33.85278,
+     -70.74873
+    ],
+    [
+     -33.85286,
+     -70.7487
+    ],
+    [
+     -33.85305,
+     -70.74867
+    ],
+    [
+     -33.85312,
+     -70.74867
+    ],
+    [
+     -33.85322,
+     -70.74868
+    ],
+    [
+     -33.85331,
+     -70.7487
+    ],
+    [
+     -33.85332,
+     -70.7487
+    ],
+    [
+     -33.85341,
+     -70.74874
+    ],
+    [
+     -33.85342,
+     -70.74874
+    ],
+    [
+     -33.85359,
+     -70.74887
+    ],
+    [
+     -33.85363,
+     -70.74891
+    ],
+    [
+     -33.85364,
+     -70.74893
+    ],
+    [
+     -33.8537,
+     -70.749
+    ],
+    [
+     -33.85372,
+     -70.74904
+    ],
+    [
+     -33.85377,
+     -70.74914
+    ],
+    [
+     -33.85381,
+     -70.74925
+    ],
+    [
+     -33.85384,
+     -70.74938
+    ],
+    [
+     -33.85387,
+     -70.74957
+    ],
+    [
+     -33.85388,
+     -70.74962
+    ],
+    [
+     -33.85391,
+     -70.74981
+    ],
+    [
+     -33.85392,
+     -70.74989
+    ],
+    [
+     -33.85397,
+     -70.75002
+    ],
+    [
+     -33.854,
+     -70.75005
+    ],
+    [
+     -33.85403,
+     -70.75008
+    ],
+    [
+     -33.85413,
+     -70.75012
+    ],
+    [
+     -33.85422,
+     -70.75012
+    ],
+    [
+     -33.85438,
+     -70.75009
+    ],
+    [
+     -33.85454,
+     -70.75001
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29141281796003000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29141281796003000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 55,
+   "length_m": 32,
+   "description": "Tráfico parado",
+   "from": "Paine",
+   "to": "Ruta 5",
+   "road_numbers": [],
+   "start": "2026-12-17T21:20:54Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 79,
+   "route": "R5",
+   "km": 47.65,
+   "km_from": 47.65,
+   "km_to": 47.68,
+   "sector": "Champa",
+   "lat": -33.85423,
+   "lon": -70.74916,
+   "geometry": [
+    [
+     -33.85423,
+     -70.74916
+    ],
+    [
+     -33.85429,
+     -70.74919
+    ],
+    [
+     -33.85432,
+     -70.74921
+    ],
+    [
+     -33.85435,
+     -70.74921
+    ],
+    [
+     -33.85439,
+     -70.74922
+    ],
+    [
+     -33.85444,
+     -70.74921
+    ],
+    [
+     -33.85447,
+     -70.7492
+    ],
+    [
+     -33.8545,
+     -70.74917
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28644962916092001": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28644962916092001",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 219,
+   "length_m": 1090,
+   "description": "Tráfico parado",
+   "from": "Carretera Panamericana Sur / Calle Rauquén",
+   "to": "Calle Los Vidales",
+   "road_numbers": [],
+   "start": "2026-12-17T21:11:55Z",
+   "end": "2026-12-17T21:47:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 14,
+   "route": "R5",
+   "km": 186.15,
+   "km_from": 186.15,
+   "km_to": 187.16,
+   "sector": "Curicó",
+   "lat": -34.95897,
+   "lon": -71.19068,
+   "geometry": [
+    [
+     -34.95897,
+     -71.19068
+    ],
+    [
+     -34.95951,
+     -71.19103
+    ],
+    [
+     -34.96184,
+     -71.19255
+    ],
+    [
+     -34.96244,
+     -71.19293
+    ],
+    [
+     -34.96303,
+     -71.19337
+    ],
+    [
+     -34.96331,
+     -71.19355
+    ],
+    [
+     -34.96366,
+     -71.19376
+    ],
+    [
+     -34.96385,
+     -71.19389
+    ],
+    [
+     -34.96392,
+     -71.19396
+    ],
+    [
+     -34.96396,
+     -71.194
+    ],
+    [
+     -34.96402,
+     -71.19411
+    ],
+    [
+     -34.96405,
+     -71.19425
+    ],
+    [
+     -34.96406,
+     -71.19438
+    ],
+    [
+     -34.96405,
+     -71.19453
+    ],
+    [
+     -34.96404,
+     -71.19468
+    ],
+    [
+     -34.96405,
+     -71.19478
+    ],
+    [
+     -34.96408,
+     -71.19493
+    ],
+    [
+     -34.9641,
+     -71.19499
+    ],
+    [
+     -34.96415,
+     -71.1951
+    ],
+    [
+     -34.96421,
+     -71.1952
+    ],
+    [
+     -34.96428,
+     -71.19527
+    ],
+    [
+     -34.96434,
+     -71.19532
+    ],
+    [
+     -34.96438,
+     -71.19535
+    ],
+    [
+     -34.96446,
+     -71.19539
+    ],
+    [
+     -34.96456,
+     -71.1954
+    ],
+    [
+     -34.96466,
+     -71.19539
+    ],
+    [
+     -34.96474,
+     -71.19538
+    ],
+    [
+     -34.96484,
+     -71.19534
+    ],
+    [
+     -34.96499,
+     -71.19526
+    ],
+    [
+     -34.96512,
+     -71.19518
+    ],
+    [
+     -34.96522,
+     -71.19512
+    ],
+    [
+     -34.96531,
+     -71.19508
+    ],
+    [
+     -34.96539,
+     -71.19506
+    ],
+    [
+     -34.96545,
+     -71.19505
+    ],
+    [
+     -34.96554,
+     -71.19505
+    ],
+    [
+     -34.96567,
+     -71.19509
+    ],
+    [
+     -34.96575,
+     -71.19513
+    ],
+    [
+     -34.96585,
+     -71.19519
+    ],
+    [
+     -34.96679,
+     -71.1958
+    ],
+    [
+     -34.96699,
+     -71.19593
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28633420676018002": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28633420676018002",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 133,
+   "length_m": 201,
+   "description": "Tráfico parado",
+   "from": "Carretera Panamericana Sur",
+   "to": "Avenida Arturo Alessandri",
+   "road_numbers": [],
+   "start": "2026-12-17T21:24:52Z",
+   "end": "2026-12-17T21:47:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 25,
+   "route": "R5",
+   "km": 188.9,
+   "km_from": 188.77,
+   "km_to": 188.97,
+   "sector": "Curicó",
+   "lat": -34.97863,
+   "lon": -71.2082,
+   "geometry": [
+    [
+     -34.97902,
+     -71.2088
+    ],
+    [
+     -34.97875,
+     -71.20838
+    ],
+    [
+     -34.97863,
+     -71.2082
+    ],
+    [
+     -34.97859,
+     -71.20815
+    ],
+    [
+     -34.97803,
+     -71.20725
+    ],
+    [
+     -34.97798,
+     -71.20718
+    ],
+    [
+     -34.97791,
+     -71.20706
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28633420680010000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28633420680010000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 82,
+   "length_m": 114,
+   "description": "Tráfico parado",
+   "from": "Carretera Panamericana Sur",
+   "to": "Avenida Arturo Alessandri",
+   "road_numbers": [],
+   "start": "2026-12-17T21:24:52Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 7,
+   "route": "R5",
+   "km": 189.08,
+   "km_from": 188.97,
+   "km_to": 189.08,
+   "sector": "Curicó",
+   "lat": -34.97953,
+   "lon": -71.20988,
+   "geometry": [
+    [
+     -34.97953,
+     -71.20988
+    ],
+    [
+     -34.97944,
+     -71.20967
+    ],
+    [
+     -34.97938,
+     -71.20952
+    ],
+    [
+     -34.97927,
+     -71.2093
+    ],
+    [
+     -34.97919,
+     -71.20913
+    ],
+    [
+     -34.97902,
+     -71.2088
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28630535060012000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28630535060012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 148,
+   "length_m": 139,
+   "description": "Tráfico parado",
+   "from": "Avenida Manso de Velasco",
+   "to": "Camino a Zapallar",
+   "road_numbers": [],
+   "start": "2026-12-17T20:31:20Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 24,
+   "route": "R5",
+   "km": 189.94,
+   "km_from": 189.81,
+   "km_to": 189.95,
+   "sector": "Curicó",
+   "lat": -34.98446,
+   "lon": -71.21704,
+   "geometry": [
+    [
+     -34.98451,
+     -71.21712
+    ],
+    [
+     -34.98446,
+     -71.21704
+    ],
+    [
+     -34.98403,
+     -71.21638
+    ],
+    [
+     -34.98395,
+     -71.21627
+    ],
+    [
+     -34.98373,
+     -71.21593
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29274017792021000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29274017792021000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 215,
+   "length_m": 825,
+   "description": "Tráfico en cola",
+   "from": "Avenida Santa Rosa",
+   "to": "Autopista Acceso Sur / Avenida Gabriela Poniente",
+   "road_numbers": [],
+   "start": "2026-12-17T20:12:45Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 42,
+   "route": "ASS",
+   "km": 5.73,
+   "km_from": 5.73,
+   "km_to": 5.74,
+   "sector": "Gabriela",
+   "lat": -33.58329,
+   "lon": -70.61116,
+   "geometry": [
+    [
+     -33.58451,
+     -70.61993
+    ],
+    [
+     -33.58448,
+     -70.61968
+    ],
+    [
+     -33.58446,
+     -70.61956
+    ],
+    [
+     -33.58445,
+     -70.61944
+    ],
+    [
+     -33.58441,
+     -70.61912
+    ],
+    [
+     -33.58437,
+     -70.61882
+    ],
+    [
+     -33.58435,
+     -70.61862
+    ],
+    [
+     -33.58425,
+     -70.61779
+    ],
+    [
+     -33.58416,
+     -70.61711
+    ],
+    [
+     -33.58406,
+     -70.61633
+    ],
+    [
+     -33.584,
+     -70.6158
+    ],
+    [
+     -33.584,
+     -70.61579
+    ],
+    [
+     -33.58396,
+     -70.61551
+    ],
+    [
+     -33.58388,
+     -70.61501
+    ],
+    [
+     -33.58384,
+     -70.61472
+    ],
+    [
+     -33.58373,
+     -70.61398
+    ],
+    [
+     -33.58367,
+     -70.61357
+    ],
+    [
+     -33.58355,
+     -70.61292
+    ],
+    [
+     -33.58352,
+     -70.61279
+    ],
+    [
+     -33.58346,
+     -70.61236
+    ],
+    [
+     -33.58341,
+     -70.612
+    ],
+    [
+     -33.58333,
+     -70.61146
+    ],
+    [
+     -33.58331,
+     -70.61129
+    ],
+    [
+     -33.58329,
+     -70.61116
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336848019000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336848019000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 112,
+   "length_m": 299,
+   "description": "Tráfico en cola",
+   "from": "Caletera Ruta 5 Sur",
+   "to": "Calle Arturo Prat / Calle Jose Alberto Bravo",
+   "road_numbers": [],
+   "start": "2026-12-17T20:33:18Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 9,
+   "route": "R5",
+   "km": 33.89,
+   "km_from": 33.84,
+   "km_to": 34.14,
+   "sector": "Buin",
+   "lat": -33.73242,
+   "lon": -70.73363,
+   "geometry": [
+    [
+     -33.73195,
+     -70.73343
+    ],
+    [
+     -33.73217,
+     -70.73352
+    ],
+    [
+     -33.73242,
+     -70.73363
+    ],
+    [
+     -33.73334,
+     -70.73414
+    ],
+    [
+     -33.73352,
+     -70.73422
+    ],
+    [
+     -33.73376,
+     -70.73432
+    ],
+    [
+     -33.73444,
+     -70.73465
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336768029000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336768029000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 346,
+   "length_m": 691,
+   "description": "Tráfico en cola",
+   "from": "Calle Maipú",
+   "to": "Avenida Manuel Rodríguez",
+   "road_numbers": [],
+   "start": "2026-12-17T20:28:20Z",
+   "end": "2026-12-17T21:52:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 45,
+   "route": "R5",
+   "km": 34.28,
+   "km_from": 33.7,
+   "km_to": 34.28,
+   "sector": "Buin",
+   "lat": -33.73556,
+   "lon": -70.73558,
+   "geometry": [
+    [
+     -33.73556,
+     -70.73558
+    ],
+    [
+     -33.73549,
+     -70.73558
+    ],
+    [
+     -33.73538,
+     -70.73553
+    ],
+    [
+     -33.73449,
+     -70.73554
+    ],
+    [
+     -33.73383,
+     -70.73553
+    ],
+    [
+     -33.73369,
+     -70.73553
+    ],
+    [
+     -33.73335,
+     -70.73552
+    ],
+    [
+     -33.73278,
+     -70.73551
+    ],
+    [
+     -33.73216,
+     -70.7355
+    ],
+    [
+     -33.73192,
+     -70.7355
+    ],
+    [
+     -33.73171,
+     -70.7355
+    ],
+    [
+     -33.73146,
+     -70.73551
+    ],
+    [
+     -33.73138,
+     -70.73553
+    ],
+    [
+     -33.7313,
+     -70.73556
+    ],
+    [
+     -33.73108,
+     -70.73568
+    ],
+    [
+     -33.731,
+     -70.73572
+    ],
+    [
+     -33.73091,
+     -70.73578
+    ],
+    [
+     -33.73086,
+     -70.73582
+    ],
+    [
+     -33.73082,
+     -70.73586
+    ],
+    [
+     -33.73029,
+     -70.73612
+    ],
+    [
+     -33.73015,
+     -70.7362
+    ],
+    [
+     -33.72962,
+     -70.73652
+    ],
+    [
+     -33.72955,
+     -70.73656
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28627649696020001": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28627649696020001",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 265,
+   "length_m": 636,
+   "description": "Tráfico en cola",
+   "from": "Carretera Camino a Zapallar / Avenida Ángel Lago",
+   "to": "Calle Río Loa",
+   "road_numbers": [
+    "J-615"
+   ],
+   "start": "2026-12-17T20:14:15Z",
+   "end": "2026-12-17T21:49:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "R5",
+   "km": 189.81,
+   "km_from": 189.81,
+   "km_to": 189.93,
+   "sector": "Curicó",
+   "lat": -34.98355,
+   "lon": -71.21609,
+   "geometry": [
+    [
+     -34.98686,
+     -71.21299
+    ],
+    [
+     -34.98682,
+     -71.21303
+    ],
+    [
+     -34.9867,
+     -71.21314
+    ],
+    [
+     -34.98658,
+     -71.21326
+    ],
+    [
+     -34.9865,
+     -71.21334
+    ],
+    [
+     -34.98643,
+     -71.21341
+    ],
+    [
+     -34.9862,
+     -71.21362
+    ],
+    [
+     -34.98618,
+     -71.21364
+    ],
+    [
+     -34.98608,
+     -71.21373
+    ],
+    [
+     -34.98602,
+     -71.2138
+    ],
+    [
+     -34.98586,
+     -71.21394
+    ],
+    [
+     -34.98548,
+     -71.21428
+    ],
+    [
+     -34.98515,
+     -71.2146
+    ],
+    [
+     -34.98417,
+     -71.21552
+    ],
+    [
+     -34.984,
+     -71.21568
+    ],
+    [
+     -34.98389,
+     -71.21578
+    ],
+    [
+     -34.98373,
+     -71.21593
+    ],
+    [
+     -34.9836,
+     -71.21605
+    ],
+    [
+     -34.98355,
+     -71.21609
+    ],
+    [
+     -34.98343,
+     -71.21622
+    ],
+    [
+     -34.98338,
+     -71.21629
+    ],
+    [
+     -34.98336,
+     -71.21635
+    ],
+    [
+     -34.98334,
+     -71.21649
+    ],
+    [
+     -34.98348,
+     -71.21788
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336844014000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336844014000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 344,
+   "length_m": 269,
+   "description": "Tráfico parado",
+   "from": "Avenida Estadio",
+   "to": "Calle Bernardino Bravo",
+   "road_numbers": [],
+   "start": "2026-12-17T20:38:22Z",
+   "end": "2026-12-17T21:51:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 338,
+   "route": "R5",
+   "km": 33.56,
+   "km_from": 33.56,
+   "km_to": 33.82,
+   "sector": "Buin",
+   "lat": -33.73082,
+   "lon": -70.72879,
+   "geometry": [
+    [
+     -33.73082,
+     -70.72879
+    ],
+    [
+     -33.73096,
+     -70.72882
+    ],
+    [
+     -33.73106,
+     -70.72885
+    ],
+    [
+     -33.73212,
+     -70.7291
+    ],
+    [
+     -33.73237,
+     -70.72916
+    ],
+    [
+     -33.73319,
+     -70.72933
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336792014000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336792014000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 105,
+   "length_m": 210,
+   "description": "Tráfico parado",
+   "from": "Calle Caletera Ruta 5 Sur",
+   "to": "Calle Camino Estación",
+   "road_numbers": [],
+   "start": "2026-12-17T21:03:22Z",
+   "end": "2026-12-17T21:47:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 203,
+   "route": "R5",
+   "km": 33.72,
+   "km_from": 33.56,
+   "km_to": 33.72,
+   "sector": "Buin",
+   "lat": -33.7317,
+   "lon": -70.7308,
+   "geometry": [
+    [
+     -33.7317,
+     -70.7308
+    ],
+    [
+     -33.73137,
+     -70.73004
+    ],
+    [
+     -33.73113,
+     -70.72946
+    ],
+    [
+     -33.73112,
+     -70.72944
+    ],
+    [
+     -33.73096,
+     -70.72908
+    ],
+    [
+     -33.73082,
+     -70.72879
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29158595320012000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29158595320012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 500,
+   "length_m": 416,
+   "description": "Tráfico parado",
+   "from": "Avenida Presidente José Joaquín Prieto Vial / Calle Diez Oriente",
+   "to": "Avenida General Baquedano",
+   "road_numbers": [],
+   "start": "2026-12-17T20:38:22Z",
+   "end": "2026-12-17T21:53:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 283,
+   "route": "R5",
+   "km": 43.0,
+   "km_from": 43.0,
+   "km_to": 43.0,
+   "sector": "Paine",
+   "lat": -33.81332,
+   "lon": -70.74719,
+   "geometry": [
+    [
+     -33.81332,
+     -70.74719
+    ],
+    [
+     -33.81348,
+     -70.74584
+    ],
+    [
+     -33.81363,
+     -70.74471
+    ],
+    [
+     -33.81375,
+     -70.74369
+    ],
+    [
+     -33.81378,
+     -70.74347
+    ],
+    [
+     -33.81379,
+     -70.74332
+    ],
+    [
+     -33.8138,
+     -70.74304
+    ],
+    [
+     -33.81385,
+     -70.74273
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28647848560030000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28647848560030000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 194,
+   "length_m": 356,
+   "description": "Tráfico parado",
+   "from": "Callejón Villa Los Rojas",
+   "to": "Avenida Rauquen",
+   "road_numbers": [],
+   "start": "2026-12-17T21:05:16Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 239,
+   "route": "R5",
+   "km": 185.4,
+   "km_from": 185.4,
+   "km_to": 185.47,
+   "sector": "Romeral",
+   "lat": -34.95201,
+   "lon": -71.18903,
+   "geometry": [
+    [
+     -34.95201,
+     -71.18903
+    ],
+    [
+     -34.95201,
+     -71.18913
+    ],
+    [
+     -34.95202,
+     -71.18932
+    ],
+    [
+     -34.95211,
+     -71.18976
+    ],
+    [
+     -34.95216,
+     -71.19002
+    ],
+    [
+     -34.95216,
+     -71.19015
+    ],
+    [
+     -34.95216,
+     -71.19017
+    ],
+    [
+     -34.95209,
+     -71.1906
+    ],
+    [
+     -34.95195,
+     -71.19125
+    ],
+    [
+     -34.9516,
+     -71.19283
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28642077332014000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28642077332014000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 265,
+   "length_m": 461,
+   "description": "Tráfico parado",
+   "from": "Curicó",
+   "to": "Avenida Rauquen / Camino a Rauquen",
+   "road_numbers": [],
+   "start": "2026-12-17T21:07:23Z",
+   "end": "2026-12-17T21:47:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 205,
+   "route": "R5",
+   "km": 187.18,
+   "km_from": 187.18,
+   "km_to": 187.21,
+   "sector": "Curicó",
+   "lat": -34.96641,
+   "lon": -71.19781,
+   "geometry": [
+    [
+     -34.96641,
+     -71.19781
+    ],
+    [
+     -34.96635,
+     -71.19798
+    ],
+    [
+     -34.96583,
+     -71.19975
+    ],
+    [
+     -34.96573,
+     -71.20005
+    ],
+    [
+     -34.9656,
+     -71.2005
+    ],
+    [
+     -34.96557,
+     -71.20061
+    ],
+    [
+     -34.96552,
+     -71.20077
+    ],
+    [
+     -34.96531,
+     -71.20145
+    ],
+    [
+     -34.96522,
+     -71.20173
+    ],
+    [
+     -34.9651,
+     -71.20212
+    ],
+    [
+     -34.96497,
+     -71.20255
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28624764200014000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28624764200014000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 208,
+   "length_m": 87,
+   "description": "Tráfico parado",
+   "from": "Calle Las Heras",
+   "to": "Avenida Manso de Velasco / Calle Buen Pastor",
+   "road_numbers": [],
+   "start": "2026-12-17T21:12:23Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 346,
+   "route": "R5",
+   "km": 191.42,
+   "km_from": 191.42,
+   "km_to": 191.49,
+   "sector": "Curicó",
+   "lat": -34.99023,
+   "lon": -71.23223,
+   "geometry": [
+    [
+     -34.99023,
+     -71.23223
+    ],
+    [
+     -34.99026,
+     -71.23266
+    ],
+    [
+     -34.99028,
+     -71.23303
+    ],
+    [
+     -34.9903,
+     -71.23318
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29279789132041002": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29279789132041002",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 1,
+   "magnitude_name": "menor",
+   "delay_s": 103,
+   "length_m": 1348,
+   "description": "Tráfico lento",
+   "from": "Avenida Cardenal Raul Silva Henriquez",
+   "to": "Autopista Vespucio Sur Express",
+   "road_numbers": [
+    "79"
+   ],
+   "start": "2026-12-17T21:24:15Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "ASS",
+   "km": 1.41,
+   "km_from": 1.0,
+   "km_to": 2.22,
+   "sector": "Túnel Acceso Sur",
+   "lat": -33.54511,
+   "lon": -70.61917,
+   "geometry": [
+    [
+     -33.55216,
+     -70.61736
+    ],
+    [
+     -33.55156,
+     -70.61753
+    ],
+    [
+     -33.55109,
+     -70.61766
+    ],
+    [
+     -33.5509,
+     -70.61771
+    ],
+    [
+     -33.55031,
+     -70.61787
+    ],
+    [
+     -33.5498,
+     -70.618
+    ],
+    [
+     -33.5495,
+     -70.61808
+    ],
+    [
+     -33.54887,
+     -70.61823
+    ],
+    [
+     -33.54877,
+     -70.61825
+    ],
+    [
+     -33.54831,
+     -70.6183
+    ],
+    [
+     -33.54807,
+     -70.61832
+    ],
+    [
+     -33.5478,
+     -70.61834
+    ],
+    [
+     -33.5471,
+     -70.61839
+    ],
+    [
+     -33.54696,
+     -70.6184
+    ],
+    [
+     -33.54673,
+     -70.61844
+    ],
+    [
+     -33.54641,
+     -70.61853
+    ],
+    [
+     -33.54622,
+     -70.61858
+    ],
+    [
+     -33.54598,
+     -70.61868
+    ],
+    [
+     -33.54532,
+     -70.61903
+    ],
+    [
+     -33.54525,
+     -70.61908
+    ],
+    [
+     -33.54511,
+     -70.61917
+    ],
+    [
+     -33.54495,
+     -70.61926
+    ],
+    [
+     -33.54416,
+     -70.61961
+    ],
+    [
+     -33.5438,
+     -70.61973
+    ],
+    [
+     -33.54366,
+     -70.61978
+    ],
+    [
+     -33.54287,
+     -70.62005
+    ],
+    [
+     -33.54268,
+     -70.62011
+    ],
+    [
+     -33.54263,
+     -70.62012
+    ],
+    [
+     -33.54218,
+     -70.62021
+    ],
+    [
+     -33.54213,
+     -70.62019
+    ],
+    [
+     -33.54211,
+     -70.62018
+    ],
+    [
+     -33.5419,
+     -70.62019
+    ],
+    [
+     -33.5417,
+     -70.62023
+    ],
+    [
+     -33.54155,
+     -70.62026
+    ],
+    [
+     -33.54146,
+     -70.62027
+    ],
+    [
+     -33.54112,
+     -70.62033
+    ],
+    [
+     -33.54077,
+     -70.62037
+    ],
+    [
+     -33.54056,
+     -70.6204
+    ],
+    [
+     -33.54043,
+     -70.62043
+    ],
+    [
+     -33.5404,
+     -70.62045
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29282674676057000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29282674676057000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 1,
+   "magnitude_name": "menor",
+   "delay_s": 131,
+   "length_m": 2027,
+   "description": "Tráfico lento",
+   "from": "La Granja",
+   "to": "La Pintana",
+   "road_numbers": [
+    "79"
+   ],
+   "start": "2026-12-17T21:22:21Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "ASS",
+   "km": 3.18,
+   "km_from": 2.23,
+   "km_to": 4.25,
+   "sector": "Gabriela",
+   "lat": -33.56058,
+   "lon": -70.61517,
+   "geometry": [
+    [
+     -33.55226,
+     -70.61746
+    ],
+    [
+     -33.55273,
+     -70.61734
+    ],
+    [
+     -33.55289,
+     -70.61729
+    ],
+    [
+     -33.55313,
+     -70.61722
+    ],
+    [
+     -33.55355,
+     -70.61711
+    ],
+    [
+     -33.5537,
+     -70.61707
+    ],
+    [
+     -33.55406,
+     -70.61697
+    ],
+    [
+     -33.55416,
+     -70.61695
+    ],
+    [
+     -33.55443,
+     -70.61687
+    ],
+    [
+     -33.55492,
+     -70.61673
+    ],
+    [
+     -33.5554,
+     -70.61661
+    ],
+    [
+     -33.55626,
+     -70.61637
+    ],
+    [
+     -33.5564,
+     -70.61633
+    ],
+    [
+     -33.55647,
+     -70.61632
+    ],
+    [
+     -33.55656,
+     -70.61629
+    ],
+    [
+     -33.55694,
+     -70.6162
+    ],
+    [
+     -33.5572,
+     -70.61614
+    ],
+    [
+     -33.55769,
+     -70.61603
+    ],
+    [
+     -33.55788,
+     -70.61599
+    ],
+    [
+     -33.55835,
+     -70.61585
+    ],
+    [
+     -33.55856,
+     -70.61579
+    ],
+    [
+     -33.55873,
+     -70.61573
+    ],
+    [
+     -33.55916,
+     -70.61561
+    ],
+    [
+     -33.5597,
+     -70.61545
+    ],
+    [
+     -33.55978,
+     -70.61542
+    ],
+    [
+     -33.56031,
+     -70.61527
+    ],
+    [
+     -33.56058,
+     -70.61517
+    ],
+    [
+     -33.56109,
+     -70.61501
+    ],
+    [
+     -33.56178,
+     -70.61479
+    ],
+    [
+     -33.56237,
+     -70.6146
+    ],
+    [
+     -33.56376,
+     -70.61413
+    ],
+    [
+     -33.56394,
+     -70.61407
+    ],
+    [
+     -33.56407,
+     -70.61403
+    ],
+    [
+     -33.5648,
+     -70.61379
+    ],
+    [
+     -33.56527,
+     -70.61365
+    ],
+    [
+     -33.56631,
+     -70.61339
+    ],
+    [
+     -33.56715,
+     -70.61323
+    ],
+    [
+     -33.56778,
+     -70.61313
+    ],
+    [
+     -33.56839,
+     -70.61303
+    ],
+    [
+     -33.57005,
+     -70.61279
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28627649624012000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28627649624012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 1,
+   "magnitude_name": "menor",
+   "delay_s": 179,
+   "length_m": 840,
+   "description": "Tráfico lento",
+   "from": "Calle Luis Pasteur",
+   "to": "Carretera Camino a Zapallar / Avenida Ángel Lago",
+   "road_numbers": [
+    "J-615"
+   ],
+   "start": "2026-12-17T21:23:18Z",
+   "end": "2026-12-17T21:48:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "R5",
+   "km": 189.81,
+   "km_from": 189.81,
+   "km_to": 190.09,
+   "sector": "Curicó",
+   "lat": -34.98355,
+   "lon": -71.21609,
+   "geometry": [
+    [
+     -34.98372,
+     -71.21986
+    ],
+    [
+     -34.9837,
+     -71.21944
+    ],
+    [
+     -34.98369,
+     -71.21939
+    ],
+    [
+     -34.98366,
+     -71.21923
+    ],
+    [
+     -34.9836,
+     -71.2188
+    ],
+    [
+     -34.98358,
+     -71.21863
+    ],
+    [
+     -34.98356,
+     -71.21848
+    ],
+    [
+     -34.98348,
+     -71.21788
+    ],
+    [
+     -34.98334,
+     -71.21649
+    ],
+    [
+     -34.98336,
+     -71.21635
+    ],
+    [
+     -34.98338,
+     -71.21629
+    ],
+    [
+     -34.98343,
+     -71.21622
+    ],
+    [
+     -34.98355,
+     -71.21609
+    ],
+    [
+     -34.9836,
+     -71.21605
+    ],
+    [
+     -34.98373,
+     -71.21593
+    ],
+    [
+     -34.98389,
+     -71.21578
+    ],
+    [
+     -34.984,
+     -71.21568
+    ],
+    [
+     -34.98417,
+     -71.21552
+    ],
+    [
+     -34.98515,
+     -71.2146
+    ],
+    [
+     -34.98548,
+     -71.21428
+    ],
+    [
+     -34.98586,
+     -71.21394
+    ],
+    [
+     -34.98602,
+     -71.2138
+    ],
+    [
+     -34.98608,
+     -71.21373
+    ],
+    [
+     -34.98618,
+     -71.21364
+    ],
+    [
+     -34.9862,
+     -71.21362
+    ],
+    [
+     -34.98643,
+     -71.21341
+    ],
+    [
+     -34.9865,
+     -71.21334
+    ],
+    [
+     -34.98658,
+     -71.21326
+    ],
+    [
+     -34.9867,
+     -71.21314
+    ],
+    [
+     -34.98682,
+     -71.21303
+    ],
+    [
+     -34.98686,
+     -71.21299
+    ],
+    [
+     -34.98701,
+     -71.21286
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29285560260021000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29285560260021000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 162,
+   "length_m": 649,
+   "description": "Tráfico en cola",
+   "from": "Calle Isla Mamiña",
+   "to": "Avenida Punta Arenas",
+   "road_numbers": [],
+   "start": "2026-12-17T21:23:18Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 105,
+   "route": "ASS",
+   "km": 1.51,
+   "km_from": 1.51,
+   "km_to": 1.64,
+   "sector": "Túnel Acceso Sur",
+   "lat": -33.5458,
+   "lon": -70.61778,
+   "geometry": [
+    [
+     -33.5458,
+     -70.61778
+    ],
+    [
+     -33.54592,
+     -70.6176
+    ],
+    [
+     -33.54597,
+     -70.61738
+    ],
+    [
+     -33.54606,
+     -70.61698
+    ],
+    [
+     -33.54608,
+     -70.61692
+    ],
+    [
+     -33.5462,
+     -70.61629
+    ],
+    [
+     -33.54622,
+     -70.61622
+    ],
+    [
+     -33.54632,
+     -70.61573
+    ],
+    [
+     -33.54639,
+     -70.61538
+    ],
+    [
+     -33.54641,
+     -70.61518
+    ],
+    [
+     -33.54643,
+     -70.61498
+    ],
+    [
+     -33.54641,
+     -70.61489
+    ],
+    [
+     -33.54641,
+     -70.61484
+    ],
+    [
+     -33.54642,
+     -70.61478
+    ],
+    [
+     -33.54647,
+     -70.6145
+    ],
+    [
+     -33.54653,
+     -70.61414
+    ],
+    [
+     -33.54654,
+     -70.61405
+    ],
+    [
+     -33.54656,
+     -70.61395
+    ],
+    [
+     -33.54657,
+     -70.61389
+    ],
+    [
+     -33.54657,
+     -70.61376
+    ],
+    [
+     -33.5466,
+     -70.61299
+    ],
+    [
+     -33.5466,
+     -70.61256
+    ],
+    [
+     -33.54661,
+     -70.6115
+    ],
+    [
+     -33.54663,
+     -70.61143
+    ],
+    [
+     -33.54664,
+     -70.6111
+    ],
+    [
+     -33.54665,
+     -70.61093
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016036000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016036000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 213,
+   "length_m": 618,
+   "description": "Tráfico en cola",
+   "from": "Calle Carlos Condell",
+   "to": "Calle Eyzaguirre",
+   "road_numbers": [],
+   "start": "2026-12-17T21:09:19Z",
+   "end": "2026-12-17T21:46:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 397,
+   "route": "ASS",
+   "km": 9.5,
+   "km_from": 9.5,
+   "km_to": 9.5,
+   "sector": "Sargento Menadier",
+   "lat": -33.6148,
+   "lon": -70.59607,
+   "geometry": [
+    [
+     -33.6144,
+     -70.58943
+    ],
+    [
+     -33.6144,
+     -70.58998
+    ],
+    [
+     -33.6144,
+     -70.59084
+    ],
+    [
+     -33.6144,
+     -70.59105
+    ],
+    [
+     -33.6144,
+     -70.59127
+    ],
+    [
+     -33.61439,
+     -70.59162
+    ],
+    [
+     -33.61439,
+     -70.59173
+    ],
+    [
+     -33.6144,
+     -70.59213
+    ],
+    [
+     -33.61441,
+     -70.59235
+    ],
+    [
+     -33.61445,
+     -70.59308
+    ],
+    [
+     -33.61446,
+     -70.59323
+    ],
+    [
+     -33.61447,
+     -70.59341
+    ],
+    [
+     -33.61449,
+     -70.59362
+    ],
+    [
+     -33.61452,
+     -70.59383
+    ],
+    [
+     -33.61458,
+     -70.59428
+    ],
+    [
+     -33.61464,
+     -70.59475
+    ],
+    [
+     -33.6147,
+     -70.59521
+    ],
+    [
+     -33.61478,
+     -70.59584
+    ],
+    [
+     -33.61478,
+     -70.59586
+    ],
+    [
+     -33.6148,
+     -70.59607
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-17T18:28:00-03:00",
+   "notified": false,
+   "last_seen": "2026-12-17T18:28:00-03:00",
    "active": true
   }
  }
