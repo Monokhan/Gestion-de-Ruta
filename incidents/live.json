@@ -1,180 +1,1108 @@
 {
- "generated_at": "2026-12-16T15:18:18-03:00",
+ "generated_at": "2026-12-16T21:13:23-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 88,
+ "corridor_total": 127,
  "errors": [],
  "incidents": [
   {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29274017972030000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 215,
-   "length_m": 253,
-   "description": "Tráfico parado",
-   "from": "Calle Rosa Ester",
-   "to": "Avenida Gabriela / Calle Gabriela Poniente",
-   "road_numbers": [],
-   "start": "2026-12-16T18:08:15Z",
-   "end": "2026-12-16T18:38:15Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 26,
-   "route": "ASS",
-   "km": 5.47,
-   "km_from": 5.47,
-   "km_to": 5.72,
-   "sector": "Gabriela",
-   "lat": -33.58097,
-   "lon": -70.61142,
-   "geometry": [
-    [
-     -33.58097,
-     -70.61142
-    ],
-    [
-     -33.58149,
-     -70.61139
-    ],
-    [
-     -33.58211,
-     -70.61133
-    ],
-    [
-     -33.58293,
-     -70.61126
-    ],
-    [
-     -33.58304,
-     -70.61126
-    ],
-    [
-     -33.58314,
-     -70.61131
-    ],
-    [
-     -33.58322,
-     -70.61137
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28630535168020000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 139,
-   "length_m": 308,
-   "description": "Tráfico parado",
-   "from": "Calle Los Arados",
-   "to": "Calle Las Heras Sur",
-   "road_numbers": [
-    "J-615"
-   ],
-   "start": "2026-12-16T17:54:15Z",
-   "end": "2026-12-16T21:17:15Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 62,
-   "route": "R5",
-   "km": 189.81,
-   "km_from": 189.81,
-   "km_to": 189.81,
-   "sector": "Curicó",
-   "lat": -34.984,
-   "lon": -71.21567,
-   "geometry": [
-    [
-     -34.9862,
-     -71.21362
-    ],
-    [
-     -34.98618,
-     -71.21364
-    ],
-    [
-     -34.98608,
-     -71.21373
-    ],
-    [
-     -34.98602,
-     -71.2138
-    ],
-    [
-     -34.98586,
-     -71.21394
-    ],
-    [
-     -34.98548,
-     -71.21428
-    ],
-    [
-     -34.98515,
-     -71.2146
-    ],
-    [
-     -34.98417,
-     -71.21552
-    ],
-    [
-     -34.984,
-     -71.21567
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR28835410296030000",
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29285560332006000",
    "category": 8,
    "category_name": "Vía cerrada",
    "icon": "⛔",
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 267,
+   "length_m": 775,
    "description": "Cerrado",
-   "from": "Avenida Bernardo O'Higgins",
-   "to": "Calle Las Golondrinas",
+   "from": "Avenida Cardenal Raul Silva Henriquez",
+   "to": "Pasaje Padre Alejandro Muñoz",
    "road_numbers": [],
-   "start": "2026-12-05T00:21:45Z",
+   "start": "2026-12-16T22:42:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 9,
+   "route": "ASS",
+   "km": 1.56,
+   "km_from": 1.54,
+   "km_to": 1.57,
+   "sector": "Túnel Acceso Sur",
+   "lat": -33.54641,
+   "lon": -70.6187,
+   "geometry": [
+    [
+     -33.54642,
+     -70.61865
+    ],
+    [
+     -33.54641,
+     -70.6187
+    ],
+    [
+     -33.54643,
+     -70.61895
+    ],
+    [
+     -33.54646,
+     -70.61922
+    ],
+    [
+     -33.5465,
+     -70.61954
+    ],
+    [
+     -33.54653,
+     -70.61987
+    ],
+    [
+     -33.54655,
+     -70.62023
+    ],
+    [
+     -33.54659,
+     -70.62058
+    ],
+    [
+     -33.54664,
+     -70.62103
+    ],
+    [
+     -33.54666,
+     -70.62142
+    ],
+    [
+     -33.54668,
+     -70.62181
+    ],
+    [
+     -33.5467,
+     -70.62192
+    ],
+    [
+     -33.54672,
+     -70.62209
+    ],
+    [
+     -33.54673,
+     -70.62223
+    ],
+    [
+     -33.54674,
+     -70.62237
+    ],
+    [
+     -33.54675,
+     -70.62263
+    ],
+    [
+     -33.54676,
+     -70.62279
+    ],
+    [
+     -33.54677,
+     -70.6229
+    ],
+    [
+     -33.54679,
+     -70.62306
+    ],
+    [
+     -33.5468,
+     -70.62333
+    ],
+    [
+     -33.5468,
+     -70.62348
+    ],
+    [
+     -33.54681,
+     -70.62389
+    ],
+    [
+     -33.54681,
+     -70.62429
+    ],
+    [
+     -33.54682,
+     -70.62437
+    ],
+    [
+     -33.54683,
+     -70.62469
+    ],
+    [
+     -33.54686,
+     -70.62505
+    ],
+    [
+     -33.54688,
+     -70.62519
+    ],
+    [
+     -33.5469,
+     -70.626
+    ],
+    [
+     -33.54693,
+     -70.62631
+    ],
+    [
+     -33.54696,
+     -70.62698
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789228004000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 184,
+   "description": "Cerrado",
+   "from": "Pasaje La Herradura",
+   "to": "Pasaje Mahuida",
+   "road_numbers": [],
+   "start": "2026-12-16T23:07:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 7,
+   "route": "ASS",
+   "km": 3.18,
+   "km_from": 3.18,
+   "km_to": 3.26,
+   "sector": "Gabriela",
+   "lat": -33.56062,
+   "lon": -70.61524,
+   "geometry": [
+    [
+     -33.56062,
+     -70.61524
+    ],
+    [
+     -33.56065,
+     -70.61532
+    ],
+    [
+     -33.56072,
+     -70.61543
+    ],
+    [
+     -33.56077,
+     -70.61551
+    ],
+    [
+     -33.56081,
+     -70.61556
+    ],
+    [
+     -33.56085,
+     -70.61561
+    ],
+    [
+     -33.56098,
+     -70.61573
+    ],
+    [
+     -33.56113,
+     -70.61594
+    ],
+    [
+     -33.56137,
+     -70.61622
+    ],
+    [
+     -33.56155,
+     -70.61646
+    ],
+    [
+     -33.56161,
+     -70.61655
+    ],
+    [
+     -33.56164,
+     -70.61663
+    ],
+    [
+     -33.56167,
+     -70.61674
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789156004000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 151,
+   "description": "Cerrado",
+   "from": "Pasaje Los Olmecas",
+   "to": "Pasaje El Piano",
+   "road_numbers": [],
+   "start": "2026-12-16T22:51:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "ASS",
+   "km": 3.18,
+   "km_from": 3.18,
+   "km_to": 3.24,
+   "sector": "Gabriela",
+   "lat": -33.56058,
+   "lon": -70.61517,
+   "geometry": [
+    [
+     -33.56137,
+     -70.61622
+    ],
+    [
+     -33.56113,
+     -70.61594
+    ],
+    [
+     -33.56098,
+     -70.61573
+    ],
+    [
+     -33.56085,
+     -70.61561
+    ],
+    [
+     -33.56081,
+     -70.61556
+    ],
+    [
+     -33.56077,
+     -70.61551
+    ],
+    [
+     -33.56072,
+     -70.61543
+    ],
+    [
+     -33.56065,
+     -70.61532
+    ],
+    [
+     -33.56062,
+     -70.61524
+    ],
+    [
+     -33.56058,
+     -70.61517
+    ],
+    [
+     -33.56056,
+     -70.61505
+    ],
+    [
+     -33.56054,
+     -70.61496
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789168004000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 151,
+   "description": "Cerrado",
+   "from": "Calle La Serena",
+   "to": "Calle La Orquesta",
+   "road_numbers": [],
+   "start": "2026-12-16T22:31:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 49,
+   "route": "ASS",
+   "km": 3.18,
+   "km_from": 3.18,
+   "km_to": 3.18,
+   "sector": "Gabriela",
+   "lat": -33.56046,
+   "lon": -70.61467,
+   "geometry": [
+    [
+     -33.56046,
+     -70.61467
+    ],
+    [
+     -33.56044,
+     -70.61454
+    ],
+    [
+     -33.5604,
+     -70.61436
+    ],
+    [
+     -33.56037,
+     -70.61418
+    ],
+    [
+     -33.56015,
+     -70.61308
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789240004000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 151,
+   "description": "Cerrado",
+   "from": "Calle La Orquesta",
+   "to": "Calle La Serena",
+   "road_numbers": [],
+   "start": "2026-12-16T23:29:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 49,
+   "route": "ASS",
+   "km": 3.18,
+   "km_from": 3.18,
+   "km_to": 3.18,
+   "sector": "Gabriela",
+   "lat": -33.56046,
+   "lon": -70.61467,
+   "geometry": [
+    [
+     -33.56015,
+     -70.61308
+    ],
+    [
+     -33.56037,
+     -70.61418
+    ],
+    [
+     -33.5604,
+     -70.61436
+    ],
+    [
+     -33.56044,
+     -70.61454
+    ],
+    [
+     -33.56046,
+     -70.61467
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29274017864014000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 639,
+   "description": "Cerrado",
+   "from": "Avenida Creta",
+   "to": "Calle La Serena",
+   "road_numbers": [],
+   "start": "2026-12-16T23:13:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 79,
+   "route": "ASS",
+   "km": 6.46,
+   "km_from": 6.46,
+   "km_to": 6.49,
+   "sector": "Tocornal",
+   "lat": -33.58929,
+   "lon": -70.60796,
+   "geometry": [
+    [
+     -33.5883,
+     -70.60116
+    ],
+    [
+     -33.58831,
+     -70.6013
+    ],
+    [
+     -33.58844,
+     -70.60231
+    ],
+    [
+     -33.58849,
+     -70.60272
+    ],
+    [
+     -33.58853,
+     -70.60298
+    ],
+    [
+     -33.58854,
+     -70.60311
+    ],
+    [
+     -33.58854,
+     -70.60317
+    ],
+    [
+     -33.58863,
+     -70.60369
+    ],
+    [
+     -33.58867,
+     -70.60404
+    ],
+    [
+     -33.58869,
+     -70.60417
+    ],
+    [
+     -33.5887,
+     -70.60424
+    ],
+    [
+     -33.58873,
+     -70.60445
+    ],
+    [
+     -33.5888,
+     -70.60485
+    ],
+    [
+     -33.58893,
+     -70.60552
+    ],
+    [
+     -33.58896,
+     -70.60568
+    ],
+    [
+     -33.589,
+     -70.60595
+    ],
+    [
+     -33.58906,
+     -70.60637
+    ],
+    [
+     -33.58911,
+     -70.60671
+    ],
+    [
+     -33.58911,
+     -70.60678
+    ],
+    [
+     -33.58916,
+     -70.60705
+    ],
+    [
+     -33.58923,
+     -70.60748
+    ],
+    [
+     -33.58929,
+     -70.60796
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29274017792014000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 639,
+   "description": "Cerrado",
+   "from": "Calle La Serena",
+   "to": "Avenida Creta",
+   "road_numbers": [],
+   "start": "2026-12-15T22:08:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 79,
+   "route": "ASS",
+   "km": 6.46,
+   "km_from": 6.46,
+   "km_to": 6.49,
+   "sector": "Tocornal",
+   "lat": -33.58929,
+   "lon": -70.60796,
+   "geometry": [
+    [
+     -33.58929,
+     -70.60796
+    ],
+    [
+     -33.58923,
+     -70.60748
+    ],
+    [
+     -33.58916,
+     -70.60705
+    ],
+    [
+     -33.58911,
+     -70.60678
+    ],
+    [
+     -33.58911,
+     -70.60671
+    ],
+    [
+     -33.58906,
+     -70.60637
+    ],
+    [
+     -33.589,
+     -70.60595
+    ],
+    [
+     -33.58896,
+     -70.60568
+    ],
+    [
+     -33.58893,
+     -70.60552
+    ],
+    [
+     -33.5888,
+     -70.60485
+    ],
+    [
+     -33.58873,
+     -70.60445
+    ],
+    [
+     -33.5887,
+     -70.60424
+    ],
+    [
+     -33.58869,
+     -70.60417
+    ],
+    [
+     -33.58867,
+     -70.60404
+    ],
+    [
+     -33.58863,
+     -70.60369
+    ],
+    [
+     -33.58854,
+     -70.60317
+    ],
+    [
+     -33.58854,
+     -70.60311
+    ],
+    [
+     -33.58853,
+     -70.60298
+    ],
+    [
+     -33.58849,
+     -70.60272
+    ],
+    [
+     -33.58844,
+     -70.60231
+    ],
+    [
+     -33.58831,
+     -70.6013
+    ],
+    [
+     -33.5883,
+     -70.60116
+    ]
+   ],
+   "severity": "alta",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29201879160104000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 122,
+   "length_m": 1399,
+   "description": "Tráfico en cola",
+   "from": "exit [25s]",
+   "to": "Calle Caletera Ruta 5 Sur",
+   "road_numbers": [
+    "5"
+   ],
+   "start": "2026-12-17T00:10:15Z",
+   "end": "2026-12-17T00:50:16Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "R5",
+   "km": 29.56,
+   "km_from": 29.5,
+   "km_to": 30.88,
+   "sector": "Buin",
+   "lat": -33.69509,
+   "lon": -70.72378,
+   "geometry": [
+    [
+     -33.6944,
+     -70.724
+    ],
+    [
+     -33.69509,
+     -70.72378
+    ],
+    [
+     -33.69557,
+     -70.72362
+    ],
+    [
+     -33.69569,
+     -70.72359
+    ],
+    [
+     -33.69644,
+     -70.72334
+    ],
+    [
+     -33.69662,
+     -70.72328
+    ],
+    [
+     -33.69722,
+     -70.72309
+    ],
+    [
+     -33.69774,
+     -70.72293
+    ],
+    [
+     -33.69825,
+     -70.72277
+    ],
+    [
+     -33.69833,
+     -70.72274
+    ],
+    [
+     -33.69892,
+     -70.72259
+    ],
+    [
+     -33.69928,
+     -70.72251
+    ],
+    [
+     -33.69968,
+     -70.72245
+    ],
+    [
+     -33.70005,
+     -70.7224
+    ],
+    [
+     -33.70061,
+     -70.72237
+    ],
+    [
+     -33.70102,
+     -70.72238
+    ],
+    [
+     -33.70137,
+     -70.72241
+    ],
+    [
+     -33.70179,
+     -70.72247
+    ],
+    [
+     -33.70211,
+     -70.72253
+    ],
+    [
+     -33.70271,
+     -70.72266
+    ],
+    [
+     -33.70326,
+     -70.72277
+    ],
+    [
+     -33.7034,
+     -70.7228
+    ],
+    [
+     -33.70392,
+     -70.72291
+    ],
+    [
+     -33.70435,
+     -70.72299
+    ],
+    [
+     -33.7049,
+     -70.72311
+    ],
+    [
+     -33.70523,
+     -70.72318
+    ],
+    [
+     -33.70554,
+     -70.72325
+    ],
+    [
+     -33.70594,
+     -70.72335
+    ],
+    [
+     -33.70673,
+     -70.72354
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789024006000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 593,
+   "description": "Cerrado",
+   "from": "Calle La Serena / Pasaje Escota",
+   "to": "Calle San Patricio",
+   "road_numbers": [],
+   "start": "2026-12-16T22:25:15Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
    "relation": "entorno",
-   "dist_m": 278,
-   "route": "R5",
-   "km": 136.49,
-   "km_from": 136.42,
-   "km_to": 136.49,
-   "sector": "San Fernando",
-   "lat": -34.57477,
-   "lon": -70.97407,
+   "dist_m": 168,
+   "route": "ASS",
+   "km": 3.6,
+   "km_from": 3.6,
+   "km_to": 3.62,
+   "sector": "Gabriela",
+   "lat": -33.56395,
+   "lon": -70.61229,
    "geometry": [
     [
-     -34.57477,
-     -70.97407
+     -33.56395,
+     -70.61229
     ],
     [
-     -34.57428,
-     -70.97502
+     -33.56386,
+     -70.61139
     ],
     [
-     -34.57359,
-     -70.97634
+     -33.56383,
+     -70.61112
     ],
     [
-     -34.57349,
-     -70.97654
+     -33.56376,
+     -70.61038
+    ],
+    [
+     -33.56375,
+     -70.61027
+    ],
+    [
+     -33.56373,
+     -70.6102
+    ],
+    [
+     -33.5637,
+     -70.6101
+    ],
+    [
+     -33.56366,
+     -70.60997
+    ],
+    [
+     -33.56363,
+     -70.6099
+    ],
+    [
+     -33.56359,
+     -70.60977
+    ],
+    [
+     -33.56356,
+     -70.60965
+    ],
+    [
+     -33.56353,
+     -70.60947
+    ],
+    [
+     -33.56351,
+     -70.60936
+    ],
+    [
+     -33.56347,
+     -70.60899
+    ],
+    [
+     -33.56345,
+     -70.60875
+    ],
+    [
+     -33.56343,
+     -70.60859
+    ],
+    [
+     -33.5634,
+     -70.60825
+    ],
+    [
+     -33.56336,
+     -70.60786
+    ],
+    [
+     -33.56333,
+     -70.60749
+    ],
+    [
+     -33.5633,
+     -70.60713
+    ],
+    [
+     -33.56326,
+     -70.60675
+    ],
+    [
+     -33.56322,
+     -70.60639
+    ],
+    [
+     -33.56318,
+     -70.60597
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29276903588014000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 268,
+   "length_m": 391,
+   "description": "Tráfico parado",
+   "from": "Calle Recalada",
+   "to": "Calle Recalada Sur",
+   "road_numbers": [],
+   "start": "2026-12-17T00:11:45Z",
+   "end": "2026-12-17T00:34:16Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 325,
+   "route": "ASS",
+   "km": 4.06,
+   "km_from": 3.81,
+   "km_to": 4.17,
+   "sector": "Gabriela",
+   "lat": -33.56799,
+   "lon": -70.60958,
+   "geometry": [
+    [
+     -33.56547,
+     -70.60995
+    ],
+    [
+     -33.5659,
+     -70.60988
+    ],
+    [
+     -33.56632,
+     -70.60982
+    ],
+    [
+     -33.56668,
+     -70.60977
+    ],
+    [
+     -33.56676,
+     -70.60976
+    ],
+    [
+     -33.56713,
+     -70.6097
+    ],
+    [
+     -33.56756,
+     -70.60964
+    ],
+    [
+     -33.56799,
+     -70.60958
+    ],
+    [
+     -33.56841,
+     -70.60952
+    ],
+    [
+     -33.56881,
+     -70.60944
+    ],
+    [
+     -33.56896,
+     -70.60942
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016020000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 225,
+   "length_m": 488,
+   "description": "Tráfico parado",
+   "from": "Avenida Ejército Libertador",
+   "to": "Calle Eyzaguirre",
+   "road_numbers": [],
+   "start": "2026-12-16T22:58:16Z",
+   "end": "2026-12-17T00:33:16Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 397,
+   "route": "ASS",
+   "km": 9.5,
+   "km_from": 9.5,
+   "km_to": 9.5,
+   "sector": "Sargento Menadier",
+   "lat": -33.6148,
+   "lon": -70.59607,
+   "geometry": [
+    [
+     -33.6144,
+     -70.59084
+    ],
+    [
+     -33.6144,
+     -70.59105
+    ],
+    [
+     -33.6144,
+     -70.59127
+    ],
+    [
+     -33.61439,
+     -70.59162
+    ],
+    [
+     -33.61439,
+     -70.59173
+    ],
+    [
+     -33.6144,
+     -70.59213
+    ],
+    [
+     -33.61441,
+     -70.59235
+    ],
+    [
+     -33.61445,
+     -70.59308
+    ],
+    [
+     -33.61446,
+     -70.59323
+    ],
+    [
+     -33.61447,
+     -70.59341
+    ],
+    [
+     -33.61449,
+     -70.59362
+    ],
+    [
+     -33.61452,
+     -70.59383
+    ],
+    [
+     -33.61458,
+     -70.59428
+    ],
+    [
+     -33.61464,
+     -70.59475
+    ],
+    [
+     -33.6147,
+     -70.59521
+    ],
+    [
+     -33.61478,
+     -70.59584
+    ],
+    [
+     -33.61478,
+     -70.59586
+    ],
+    [
+     -33.6148,
+     -70.59607
     ]
    ],
    "severity": "media",
@@ -225,6 +1153,156 @@
     ]
    ],
    "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR28835410296030000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 267,
+   "description": "Cerrado",
+   "from": "Avenida Bernardo O'Higgins",
+   "to": "Calle Las Golondrinas",
+   "road_numbers": [],
+   "start": "2026-12-05T00:21:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 278,
+   "route": "R5",
+   "km": 136.49,
+   "km_from": 136.42,
+   "km_to": 136.49,
+   "sector": "San Fernando",
+   "lat": -34.57477,
+   "lon": -70.97407,
+   "geometry": [
+    [
+     -34.57477,
+     -70.97407
+    ],
+    [
+     -34.57428,
+     -70.97502
+    ],
+    [
+     -34.57359,
+     -70.97634
+    ],
+    [
+     -34.57349,
+     -70.97654
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556030000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 283,
+   "description": "Cerrado",
+   "from": "Caletera Acceso Sur",
+   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
+   "road_numbers": [],
+   "start": "2025-10-02T20:56:30Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "ASS",
+   "km": 4.26,
+   "km_from": 4.21,
+   "km_to": 4.27,
+   "sector": "Gabriela",
+   "lat": -33.5701,
+   "lon": -70.61279,
+   "geometry": [
+    [
+     -33.56971,
+     -70.61325
+    ],
+    [
+     -33.56974,
+     -70.61352
+    ],
+    [
+     -33.56978,
+     -70.61364
+    ],
+    [
+     -33.56984,
+     -70.61369
+    ],
+    [
+     -33.56992,
+     -70.6137
+    ],
+    [
+     -33.56999,
+     -70.61369
+    ],
+    [
+     -33.57004,
+     -70.61365
+    ],
+    [
+     -33.57008,
+     -70.61359
+    ],
+    [
+     -33.5701,
+     -70.61348
+    ],
+    [
+     -33.57011,
+     -70.61334
+    ],
+    [
+     -33.5701,
+     -70.61296
+    ],
+    [
+     -33.5701,
+     -70.61279
+    ],
+    [
+     -33.57009,
+     -70.61264
+    ],
+    [
+     -33.57009,
+     -70.61248
+    ],
+    [
+     -33.57009,
+     -70.6124
+    ],
+    [
+     -33.57008,
+     -70.61203
+    ],
+    [
+     -33.57007,
+     -70.61158
+    ],
+    [
+     -33.57007,
+     -70.61136
+    ]
+   ],
+   "severity": "baja",
    "related_works": []
   },
   {
@@ -339,103 +1417,193 @@
    "related_works": []
   },
   {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556030000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 283,
-   "description": "Cerrado",
-   "from": "Caletera Acceso Sur",
-   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
-   "road_numbers": [],
-   "start": "2025-10-02T20:56:30Z",
-   "end": null,
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310816113000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 1,
+   "magnitude_name": "menor",
+   "delay_s": 125,
+   "length_m": 2441,
+   "description": "Tráfico lento",
+   "from": "Mostazal",
+   "to": "Ruta 5 Sur",
+   "road_numbers": [
+    "5"
+   ],
+   "start": "2026-12-17T00:02:45Z",
+   "end": "2026-12-17T00:45:16Z",
    "last_report": null,
-   "probability": "probable",
+   "probability": "certain",
    "relation": "ruta",
    "dist_m": 0,
-   "route": "ASS",
-   "km": 4.26,
-   "km_from": 4.21,
-   "km_to": 4.27,
-   "sector": "Gabriela",
-   "lat": -33.5701,
-   "lon": -70.61279,
+   "route": "R5",
+   "km": 60.7,
+   "km_from": 59.11,
+   "km_to": 61.55,
+   "sector": "San Francisco Mostazal",
+   "lat": -33.96216,
+   "lon": -70.71045,
    "geometry": [
     [
-     -33.56971,
-     -70.61325
+     -33.94841,
+     -70.71256
     ],
     [
-     -33.56974,
-     -70.61352
+     -33.94845,
+     -70.71257
     ],
     [
-     -33.56978,
-     -70.61364
+     -33.95019,
+     -70.71303
     ],
     [
-     -33.56984,
-     -70.61369
+     -33.95039,
+     -70.71308
     ],
     [
-     -33.56992,
-     -70.6137
+     -33.95087,
+     -70.7132
     ],
     [
-     -33.56999,
-     -70.61369
+     -33.95131,
+     -70.71331
     ],
     [
-     -33.57004,
-     -70.61365
+     -33.95174,
+     -70.71342
     ],
     [
-     -33.57008,
-     -70.61359
+     -33.9523,
+     -70.71357
     ],
     [
-     -33.5701,
-     -70.61348
+     -33.95255,
+     -70.71361
     ],
     [
-     -33.57011,
-     -70.61334
+     -33.95307,
+     -70.71364
     ],
     [
-     -33.5701,
-     -70.61296
+     -33.95325,
+     -70.71363
     ],
     [
-     -33.5701,
-     -70.61279
+     -33.95336,
+     -70.71363
     ],
     [
-     -33.57009,
-     -70.61264
+     -33.9536,
+     -70.7136
     ],
     [
-     -33.57009,
-     -70.61248
+     -33.95383,
+     -70.71357
     ],
     [
-     -33.57009,
-     -70.6124
+     -33.95397,
+     -70.71353
     ],
     [
-     -33.57008,
-     -70.61203
+     -33.95445,
+     -70.7134
     ],
     [
-     -33.57007,
-     -70.61158
+     -33.9551,
+     -70.71315
     ],
     [
-     -33.57007,
-     -70.61136
+     -33.95539,
+     -70.71303
+    ],
+    [
+     -33.9565,
+     -70.71259
+    ],
+    [
+     -33.95703,
+     -70.71238
+    ],
+    [
+     -33.95766,
+     -70.71213
+    ],
+    [
+     -33.95983,
+     -70.71129
+    ],
+    [
+     -33.96102,
+     -70.71089
+    ],
+    [
+     -33.96157,
+     -70.71067
+    ],
+    [
+     -33.96216,
+     -70.71045
+    ],
+    [
+     -33.96359,
+     -70.70989
+    ],
+    [
+     -33.96379,
+     -70.70981
+    ],
+    [
+     -33.96399,
+     -70.70973
+    ],
+    [
+     -33.96529,
+     -70.70925
+    ],
+    [
+     -33.9662,
+     -70.70891
+    ],
+    [
+     -33.9663,
+     -70.70886
+    ],
+    [
+     -33.96689,
+     -70.70863
+    ],
+    [
+     -33.96704,
+     -70.70856
+    ],
+    [
+     -33.96717,
+     -70.70851
+    ],
+    [
+     -33.96725,
+     -70.70847
+    ],
+    [
+     -33.96762,
+     -70.70835
+    ],
+    [
+     -33.96804,
+     -70.7082
+    ],
+    [
+     -33.96897,
+     -70.7078
+    ],
+    [
+     -33.96923,
+     -70.70772
+    ],
+    [
+     -33.9695,
+     -70.70762
     ]
    ],
    "severity": "baja",
@@ -481,81 +1649,83 @@
    "related_works": []
   },
   {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29204764456028000",
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336908013000",
    "category": 6,
    "category_name": "Congestión",
    "icon": "🚗",
    "magnitude": 2,
    "magnitude_name": "moderada",
-   "delay_s": 145,
-   "length_m": 753,
+   "delay_s": 128,
+   "length_m": 262,
    "description": "Tráfico en cola",
-   "from": "Camino Los Tilos",
-   "to": "Camino de Alto Jahuel a Santiago",
-   "road_numbers": [
-    "G-489"
-   ],
-   "start": "2026-12-16T18:02:48Z",
-   "end": "2026-12-16T18:37:15Z",
+   "from": "Calle Balmaceda / Calle Bernardino Bravo",
+   "to": "Avenida Manuel Rodríguez",
+   "road_numbers": [],
+   "start": "2026-12-17T00:09:45Z",
+   "end": "2026-12-17T00:32:16Z",
    "last_report": null,
    "probability": "certain",
    "relation": "entorno",
-   "dist_m": 260,
-   "route": "ASS",
-   "km": 25.96,
-   "km_from": 25.96,
-   "km_to": 26.0,
-   "sector": "Buin - Acceso Sur",
-   "lat": -33.71162,
-   "lon": -70.69686,
+   "dist_m": 199,
+   "route": "R5",
+   "km": 33.89,
+   "km_from": 33.7,
+   "km_to": 33.89,
+   "sector": "Buin",
+   "lat": -33.7317,
+   "lon": -70.7355,
    "geometry": [
     [
-     -33.71162,
-     -70.69686
+     -33.7317,
+     -70.7355
     ],
     [
-     -33.71166,
-     -70.69666
+     -33.73146,
+     -70.73551
     ],
     [
-     -33.71183,
-     -70.69583
+     -33.73138,
+     -70.73553
     ],
     [
-     -33.71189,
-     -70.69554
+     -33.7313,
+     -70.73556
     ],
     [
-     -33.71208,
-     -70.6947
+     -33.73108,
+     -70.73568
     ],
     [
-     -33.71215,
-     -70.69433
+     -33.731,
+     -70.73572
     ],
     [
-     -33.71229,
-     -70.69364
+     -33.73091,
+     -70.73578
     ],
     [
-     -33.71266,
-     -70.69192
+     -33.73086,
+     -70.73582
     ],
     [
-     -33.71266,
-     -70.69191
+     -33.73082,
+     -70.73586
     ],
     [
-     -33.71302,
-     -70.69011
+     -33.73029,
+     -70.73612
     ],
     [
-     -33.71312,
-     -70.68965
+     -33.73015,
+     -70.7362
     ],
     [
-     -33.71326,
-     -70.68896
+     -33.72962,
+     -70.73652
+    ],
+    [
+     -33.72955,
+     -70.73656
     ]
    ],
    "severity": "baja",
