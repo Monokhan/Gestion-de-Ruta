@@ -1,481 +1,188 @@
 {
- "generated_at": "2026-12-18T03:04:45-03:00",
+ "generated_at": "2026-12-18T09:46:04-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 117,
+ "corridor_total": 114,
  "errors": [],
  "incidents": [
   {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28740186220033002",
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265360832013000",
    "category": 6,
    "category_name": "Congestión",
    "icon": "🚗",
    "magnitude": 3,
    "magnitude_name": "mayor",
-   "delay_s": 129,
-   "length_m": 1036,
+   "delay_s": 227,
+   "length_m": 213,
    "description": "Tráfico parado",
-   "from": "I-725",
-   "to": "I-914",
-   "road_numbers": [
-    "5"
-   ],
-   "start": "2026-12-18T05:59:45Z",
-   "end": "2026-12-18T06:23:45Z",
+   "from": "Calle San Pedro",
+   "to": "Avenida Cuatro Oriente / Calle Arco Iris",
+   "road_numbers": [],
+   "start": "2026-12-18T12:38:15Z",
+   "end": "2026-12-18T13:06:45Z",
    "last_report": null,
    "probability": "certain",
    "relation": "ruta",
-   "dist_m": 0,
-   "route": "R5",
-   "km": 163.43,
-   "km_from": 162.39,
-   "km_to": 163.43,
-   "sector": "Quinta",
-   "lat": -34.79938,
-   "lon": -71.04951,
+   "dist_m": 7,
+   "route": "ASS",
+   "km": 9.91,
+   "km_from": 9.86,
+   "km_to": 9.92,
+   "sector": "Sargento Menadier",
+   "lat": -33.61939,
+   "lon": -70.59913,
    "geometry": [
     [
-     -34.7904,
-     -71.04652
+     -33.61938,
+     -70.59935
     ],
     [
-     -34.79068,
-     -71.04661
+     -33.61913,
+     -70.59939
     ],
     [
-     -34.79102,
-     -71.0467
+     -33.61898,
+     -70.59942
     ],
     [
-     -34.79111,
-     -71.04673
+     -33.619,
+     -70.59963
     ],
     [
-     -34.79117,
-     -71.04675
+     -33.61902,
+     -70.59978
     ],
     [
-     -34.79123,
-     -71.04677
+     -33.61903,
+     -70.59982
     ],
     [
-     -34.79156,
-     -71.04689
+     -33.61904,
+     -70.59985
     ],
     [
-     -34.79173,
-     -71.04694
+     -33.61906,
+     -70.5999
     ],
     [
-     -34.79203,
-     -71.04704
+     -33.61909,
+     -70.59993
     ],
     [
-     -34.79204,
-     -71.04705
+     -33.61914,
+     -70.59996
     ],
     [
-     -34.79225,
-     -71.04712
+     -33.61921,
+     -70.59997
     ],
     [
-     -34.79241,
-     -71.04717
+     -33.61929,
+     -70.59995
     ],
     [
-     -34.79249,
-     -71.04721
+     -33.6193,
+     -70.59994
     ],
     [
-     -34.79275,
-     -71.0473
+     -33.61931,
+     -70.59993
     ],
     [
-     -34.79284,
-     -71.04733
+     -33.61933,
+     -70.59989
     ],
     [
-     -34.79298,
-     -71.04737
+     -33.61935,
+     -70.59981
     ],
     [
-     -34.79322,
-     -71.04744
+     -33.61937,
+     -70.59975
     ],
     [
-     -34.79368,
-     -71.04758
+     -33.61938,
+     -70.59967
     ],
     [
-     -34.79489,
-     -71.04795
+     -33.61938,
+     -70.59949
     ],
     [
-     -34.79537,
-     -71.04807
+     -33.61938,
+     -70.59935
     ],
     [
-     -34.7957,
-     -71.04818
+     -33.61939,
+     -70.59913
     ],
     [
-     -34.79604,
-     -71.0483
-    ],
-    [
-     -34.79624,
-     -71.04838
-    ],
-    [
-     -34.79628,
-     -71.0484
-    ],
-    [
-     -34.79654,
-     -71.0485
-    ],
-    [
-     -34.79674,
-     -71.04857
-    ],
-    [
-     -34.79701,
-     -71.04867
-    ],
-    [
-     -34.79733,
-     -71.04879
-    ],
-    [
-     -34.7976,
-     -71.0489
-    ],
-    [
-     -34.79822,
-     -71.04912
-    ],
-    [
-     -34.79829,
-     -71.04915
-    ],
-    [
-     -34.79888,
-     -71.04935
-    ],
-    [
-     -34.79901,
-     -71.04939
-    ],
-    [
-     -34.79914,
-     -71.04943
-    ],
-    [
-     -34.79925,
-     -71.04948
-    ],
-    [
-     -34.79938,
-     -71.04951
+     -33.61938,
+     -70.59895
     ]
    ],
    "severity": "alta",
    "related_works": []
   },
   {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29285560328006000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 301,
-   "description": "Cerrado",
-   "from": "Pasaje Juan Díaz de Solís",
-   "to": "Avenida Joaquín Edwards Bello / Calle Joaquín Edwards Bello",
-   "road_numbers": [],
-   "start": "2026-12-17T22:08:15Z",
-   "end": null,
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28627649696020000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 193,
+   "length_m": 299,
+   "description": "Tráfico parado",
+   "from": "Calle Los Arados",
+   "to": "Calle Las Heras Sur",
+   "road_numbers": [
+    "J-615"
+   ],
+   "start": "2026-12-18T11:41:45Z",
+   "end": "2026-12-18T13:05:45Z",
    "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 281,
-   "route": "ASS",
-   "km": 1.55,
-   "km_from": 1.54,
-   "km_to": 1.55,
-   "sector": "Túnel Acceso Sur",
-   "lat": -33.54668,
-   "lon": -70.62181,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 24,
+   "route": "R5",
+   "km": 189.81,
+   "km_from": 189.81,
+   "km_to": 189.81,
+   "sector": "Curicó",
+   "lat": -34.98373,
+   "lon": -71.21593,
    "geometry": [
     [
-     -33.54668,
-     -70.62181
+     -34.98586,
+     -71.21394
     ],
     [
-     -33.5467,
-     -70.62192
+     -34.98548,
+     -71.21428
     ],
     [
-     -33.54672,
-     -70.62209
+     -34.98515,
+     -71.2146
     ],
     [
-     -33.54673,
-     -70.62223
+     -34.98417,
+     -71.21552
     ],
     [
-     -33.54674,
-     -70.62237
+     -34.984,
+     -71.21568
     ],
     [
-     -33.54675,
-     -70.62263
+     -34.98389,
+     -71.21578
     ],
     [
-     -33.54676,
-     -70.62279
-    ],
-    [
-     -33.54677,
-     -70.6229
-    ],
-    [
-     -33.54679,
-     -70.62306
-    ],
-    [
-     -33.5468,
-     -70.62333
-    ],
-    [
-     -33.5468,
-     -70.62348
-    ],
-    [
-     -33.54681,
-     -70.62389
-    ],
-    [
-     -33.54681,
-     -70.62429
-    ],
-    [
-     -33.54682,
-     -70.62437
-    ],
-    [
-     -33.54683,
-     -70.62469
-    ],
-    [
-     -33.54686,
-     -70.62505
+     -34.98373,
+     -71.21593
     ]
    ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789096014000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 195,
-   "description": "Cerrado",
-   "from": "Calle Bahia Catalina",
-   "to": "Calle La Serena / Pasaje Escota",
-   "road_numbers": [],
-   "start": "2026-12-18T00:04:45Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 168,
-   "route": "ASS",
-   "km": 3.6,
-   "km_from": 3.6,
-   "km_to": 3.62,
-   "sector": "Gabriela",
-   "lat": -33.56395,
-   "lon": -70.61229,
-   "geometry": [
-    [
-     -33.56373,
-     -70.6102
-    ],
-    [
-     -33.56375,
-     -70.61027
-    ],
-    [
-     -33.56376,
-     -70.61038
-    ],
-    [
-     -33.56383,
-     -70.61112
-    ],
-    [
-     -33.56386,
-     -70.61139
-    ],
-    [
-     -33.56395,
-     -70.61229
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29274017864014000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 522,
-   "description": "Cerrado",
-   "from": "Avenida Creta",
-   "to": "Pasaje Canal El Celador",
-   "road_numbers": [],
-   "start": "2026-12-17T22:47:45Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 196,
-   "route": "ASS",
-   "km": 6.47,
-   "km_from": 6.47,
-   "km_to": 6.49,
-   "sector": "Tocornal",
-   "lat": -33.58911,
-   "lon": -70.60671,
-   "geometry": [
-    [
-     -33.5883,
-     -70.60116
-    ],
-    [
-     -33.58831,
-     -70.6013
-    ],
-    [
-     -33.58844,
-     -70.60231
-    ],
-    [
-     -33.58849,
-     -70.60272
-    ],
-    [
-     -33.58853,
-     -70.60298
-    ],
-    [
-     -33.58854,
-     -70.60311
-    ],
-    [
-     -33.58854,
-     -70.60317
-    ],
-    [
-     -33.58863,
-     -70.60369
-    ],
-    [
-     -33.58867,
-     -70.60404
-    ],
-    [
-     -33.58869,
-     -70.60417
-    ],
-    [
-     -33.5887,
-     -70.60424
-    ],
-    [
-     -33.58873,
-     -70.60445
-    ],
-    [
-     -33.5888,
-     -70.60485
-    ],
-    [
-     -33.58893,
-     -70.60552
-    ],
-    [
-     -33.58896,
-     -70.60568
-    ],
-    [
-     -33.589,
-     -70.60595
-    ],
-    [
-     -33.58906,
-     -70.60637
-    ],
-    [
-     -33.58911,
-     -70.60671
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29274017792006000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 41,
-   "description": "Cerrado",
-   "from": "Calle Islas Baleares / Pasaje Canal San Diego",
-   "to": "Calle La Fragua",
-   "road_numbers": [],
-   "start": "2026-12-17T22:07:45Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 267,
-   "route": "ASS",
-   "km": 6.48,
-   "km_from": 6.48,
-   "km_to": 6.49,
-   "sector": "Tocornal",
-   "lat": -33.589,
-   "lon": -70.60595,
-   "geometry": [
-    [
-     -33.589,
-     -70.60595
-    ],
-    [
-     -33.58896,
-     -70.60568
-    ],
-    [
-     -33.58893,
-     -70.60552
-    ]
-   ],
-   "severity": "media",
+   "severity": "alta",
    "related_works": []
   },
   {

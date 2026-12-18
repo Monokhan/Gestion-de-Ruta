@@ -23739,7 +23739,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-18T03:04:45-03:00",
+   "last_seen": "2026-12-18T09:46:04-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR28835410224030000": {
@@ -23790,7 +23790,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-18T03:04:45-03:00",
+   "last_seen": "2026-12-18T09:46:04-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903624030000": {
@@ -23905,7 +23905,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-18T03:04:45-03:00",
+   "last_seen": "2026-12-18T09:46:04-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556030000": {
@@ -24012,7 +24012,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-18T03:04:45-03:00",
+   "last_seen": "2026-12-18T09:46:04-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556014000": {
@@ -24055,7 +24055,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-18T03:04:45-03:00",
+   "last_seen": "2026-12-18T09:46:04-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29204764456028000": {
@@ -24709,7 +24709,8 @@
    "first_seen": "2026-12-16T21:13:23-03:00",
    "notified": false,
    "last_seen": "2026-12-18T03:04:45-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-18T09:46:04-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29274017792014000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29274017792014000",
@@ -25888,7 +25889,8 @@
    "first_seen": "2026-12-17T02:52:36-03:00",
    "notified": false,
    "last_seen": "2026-12-18T03:04:45-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-18T09:46:04-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29262475436013000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29262475436013000",
@@ -26211,25 +26213,25 @@
    "icon": "🚗",
    "magnitude": 3,
    "magnitude_name": "mayor",
-   "delay_s": 112,
-   "length_m": 176,
+   "delay_s": 227,
+   "length_m": 213,
    "description": "Tráfico parado",
    "from": "Calle San Pedro",
    "to": "Avenida Cuatro Oriente / Calle Arco Iris",
    "road_numbers": [],
-   "start": "2026-12-17T16:58:45Z",
-   "end": "2026-12-17T17:49:15Z",
+   "start": "2026-12-18T12:38:15Z",
+   "end": "2026-12-18T13:06:45Z",
    "last_report": null,
    "probability": "certain",
    "relation": "ruta",
-   "dist_m": 9,
+   "dist_m": 7,
    "route": "ASS",
-   "km": 9.86,
+   "km": 9.91,
    "km_from": 9.86,
-   "km_to": 9.91,
+   "km_to": 9.92,
    "sector": "Sargento Menadier",
-   "lat": -33.61898,
-   "lon": -70.59942,
+   "lat": -33.61939,
+   "lon": -70.59913,
    "geometry": [
     [
      -33.61938,
@@ -26310,15 +26312,22 @@
     [
      -33.61938,
      -70.59935
+    ],
+    [
+     -33.61939,
+     -70.59913
+    ],
+    [
+     -33.61938,
+     -70.59895
     ]
    ],
    "severity": "alta",
    "related_works": [],
    "first_seen": "2026-12-17T14:30:31-03:00",
    "notified": false,
-   "last_seen": "2026-12-17T14:30:31-03:00",
-   "active": false,
-   "cleared_at": "2026-12-17T18:28:00-03:00"
+   "last_seen": "2026-12-18T09:46:04-03:00",
+   "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336804012002": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336804012002",
@@ -29729,7 +29738,8 @@
    "first_seen": "2026-12-17T21:57:13-03:00",
    "notified": false,
    "last_seen": "2026-12-18T03:04:45-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-18T09:46:04-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29274017792006000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29274017792006000",
@@ -29776,7 +29786,8 @@
    "first_seen": "2026-12-17T21:57:13-03:00",
    "notified": false,
    "last_seen": "2026-12-18T03:04:45-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-18T09:46:04-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336768013003": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336768013003",
@@ -30879,6 +30890,72 @@
    "first_seen": "2026-12-18T03:04:45-03:00",
    "notified": false,
    "last_seen": "2026-12-18T03:04:45-03:00",
+   "active": false,
+   "cleared_at": "2026-12-18T09:46:04-03:00"
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28627649696020000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL28627649696020000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 193,
+   "length_m": 299,
+   "description": "Tráfico parado",
+   "from": "Calle Los Arados",
+   "to": "Calle Las Heras Sur",
+   "road_numbers": [
+    "J-615"
+   ],
+   "start": "2026-12-18T11:41:45Z",
+   "end": "2026-12-18T13:05:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 24,
+   "route": "R5",
+   "km": 189.81,
+   "km_from": 189.81,
+   "km_to": 189.81,
+   "sector": "Curicó",
+   "lat": -34.98373,
+   "lon": -71.21593,
+   "geometry": [
+    [
+     -34.98586,
+     -71.21394
+    ],
+    [
+     -34.98548,
+     -71.21428
+    ],
+    [
+     -34.98515,
+     -71.2146
+    ],
+    [
+     -34.98417,
+     -71.21552
+    ],
+    [
+     -34.984,
+     -71.21568
+    ],
+    [
+     -34.98389,
+     -71.21578
+    ],
+    [
+     -34.98373,
+     -71.21593
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-18T09:46:04-03:00",
+   "notified": false,
+   "last_seen": "2026-12-18T09:46:04-03:00",
    "active": true
   }
  }
