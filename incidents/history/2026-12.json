@@ -23907,7 +23907,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T12:54:20-03:00",
+   "last_seen": "2026-12-19T16:22:42-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556030000": {
@@ -24014,7 +24014,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T12:54:20-03:00",
+   "last_seen": "2026-12-19T16:22:42-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556014000": {
@@ -24057,7 +24057,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T12:54:20-03:00",
+   "last_seen": "2026-12-19T16:22:42-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29204764456028000": {
@@ -27987,7 +27987,8 @@
    "first_seen": "2026-12-17T18:28:00-03:00",
    "notified": false,
    "last_seen": "2026-12-19T12:54:20-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-19T16:22:42-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336848019000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336848019000",
@@ -30964,7 +30965,8 @@
    "first_seen": "2026-12-18T09:46:04-03:00",
    "notified": false,
    "last_seen": "2026-12-19T12:54:20-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-19T16:22:42-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29279789276014000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29279789276014000",
@@ -35098,7 +35100,8 @@
    "first_seen": "2026-12-19T12:54:20-03:00",
    "notified": false,
    "last_seen": "2026-12-19T12:54:20-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-19T16:22:42-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29147052740019000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29147052740019000",
@@ -35157,47 +35160,36 @@
    "first_seen": "2026-12-19T12:54:20-03:00",
    "notified": false,
    "last_seen": "2026-12-19T12:54:20-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-19T16:22:42-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451164037000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451164037000",
    "category": 6,
    "category_name": "Congestión",
    "icon": "🚗",
-   "magnitude": 2,
-   "magnitude_name": "moderada",
-   "delay_s": 204,
-   "length_m": 263,
-   "description": "Tráfico en cola",
-   "from": "Calle Santa Maria",
+   "magnitude": 1,
+   "magnitude_name": "menor",
+   "delay_s": 112,
+   "length_m": 238,
+   "description": "Tráfico lento",
+   "from": "Calle Maipú",
    "to": "Calle Balmaceda / Calle Bernardino Bravo",
    "road_numbers": [],
-   "start": "2026-12-19T14:10:15Z",
-   "end": "2026-12-19T16:13:15Z",
+   "start": "2026-12-19T19:11:15Z",
+   "end": "2026-12-19T19:41:15Z",
    "last_report": null,
    "probability": "certain",
    "relation": "ruta",
-   "dist_m": 45,
+   "dist_m": 48,
    "route": "R5",
    "km": 34.28,
    "km_from": 34.06,
-   "km_to": 34.3,
+   "km_to": 34.28,
    "sector": "Buin",
-   "lat": -33.73556,
+   "lat": -33.73549,
    "lon": -70.73558,
    "geometry": [
-    [
-     -33.73564,
-     -70.73573
-    ],
-    [
-     -33.73562,
-     -70.73564
-    ],
-    [
-     -33.73556,
-     -70.73558
-    ],
     [
      -33.73549,
      -70.73558
@@ -35223,11 +35215,11 @@
      -70.73552
     ]
    ],
-   "severity": "media",
+   "severity": "baja",
    "related_works": [],
    "first_seen": "2026-12-19T12:54:20-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T12:54:20-03:00",
+   "last_seen": "2026-12-19T16:22:42-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451156014000": {
@@ -35287,7 +35279,8 @@
    "first_seen": "2026-12-19T12:54:20-03:00",
    "notified": false,
    "last_seen": "2026-12-19T12:54:20-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-19T16:22:42-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451336012001": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451336012001",
@@ -35372,7 +35365,8 @@
    "first_seen": "2026-12-19T12:54:20-03:00",
    "notified": false,
    "last_seen": "2026-12-19T12:54:20-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-19T16:22:42-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451372038000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451372038000",
@@ -35435,6 +35429,135 @@
    "first_seen": "2026-12-19T12:54:20-03:00",
    "notified": false,
    "last_seen": "2026-12-19T12:54:20-03:00",
+   "active": false,
+   "cleared_at": "2026-12-19T16:22:42-03:00"
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451332084000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451332084000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 400,
+   "length_m": 638,
+   "description": "Tráfico parado",
+   "from": "Calle Balmaceda",
+   "to": "Calle Balmaceda / Avenida San Martín",
+   "road_numbers": [
+    "G-48"
+   ],
+   "start": "2026-12-19T16:21:45Z",
+   "end": "2026-12-19T22:02:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 143,
+   "route": "R5",
+   "km": 34.06,
+   "km_from": 34.06,
+   "km_to": 34.09,
+   "sector": "Buin",
+   "lat": -33.73334,
+   "lon": -70.73564,
+   "geometry": [
+    [
+     -33.7325,
+     -70.74247
+    ],
+    [
+     -33.73258,
+     -70.74183
+    ],
+    [
+     -33.73261,
+     -70.74163
+    ],
+    [
+     -33.73264,
+     -70.74134
+    ],
+    [
+     -33.7328,
+     -70.73997
+    ],
+    [
+     -33.73288,
+     -70.73922
+    ],
+    [
+     -33.73294,
+     -70.73858
+    ],
+    [
+     -33.73315,
+     -70.73723
+    ],
+    [
+     -33.73319,
+     -70.73689
+    ],
+    [
+     -33.73334,
+     -70.73564
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-19T16:22:42-03:00",
+   "notified": false,
+   "last_seen": "2026-12-19T16:22:42-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451300006002": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29187451300006002",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 136,
+   "length_m": 263,
+   "description": "Tráfico en cola",
+   "from": "Calle Maipú",
+   "to": "Calle José Manuel Balmaceda",
+   "road_numbers": [],
+   "start": "2026-12-19T19:19:45Z",
+   "end": "2026-12-19T19:41:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 350,
+   "route": "R5",
+   "km": 34.38,
+   "km_from": 34.25,
+   "km_to": 34.38,
+   "sector": "Buin",
+   "lat": -33.73527,
+   "lon": -70.73901,
+   "geometry": [
+    [
+     -33.73527,
+     -70.73901
+    ],
+    [
+     -33.73414,
+     -70.73878
+    ],
+    [
+     -33.7333,
+     -70.73864
+    ],
+    [
+     -33.73294,
+     -70.73858
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-19T16:22:42-03:00",
+   "notified": false,
+   "last_seen": "2026-12-19T16:22:42-03:00",
    "active": true
   }
  }
