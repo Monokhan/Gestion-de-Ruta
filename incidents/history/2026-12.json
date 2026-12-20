@@ -23907,7 +23907,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-20T17:49:15-03:00",
+   "last_seen": "2026-12-20T20:58:45-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556030000": {
@@ -24014,7 +24014,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-20T17:49:15-03:00",
+   "last_seen": "2026-12-20T20:58:45-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556014000": {
@@ -24057,7 +24057,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-20T17:49:15-03:00",
+   "last_seen": "2026-12-20T20:58:45-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29204764456028000": {
@@ -24154,12 +24154,12 @@
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 775,
+   "length_m": 713,
    "description": "Cerrado",
    "from": "Avenida Cardenal Raul Silva Henriquez",
-   "to": "Pasaje Padre Alejandro Muñoz",
+   "to": "Pasaje Padre Juan Sepulveda",
    "road_numbers": [],
-   "start": "2026-12-16T22:42:45Z",
+   "start": "2026-12-20T21:47:45Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
@@ -24288,19 +24288,14 @@
     [
      -33.54693,
      -70.62631
-    ],
-    [
-     -33.54696,
-     -70.62698
     ]
    ],
    "severity": "alta",
    "related_works": [],
    "first_seen": "2026-12-16T21:13:23-03:00",
    "notified": false,
-   "last_seen": "2026-12-16T21:13:23-03:00",
-   "active": false,
-   "cleared_at": "2026-12-17T02:52:36-03:00"
+   "last_seen": "2026-12-20T20:58:45-03:00",
+   "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789228004000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789228004000",
@@ -24310,12 +24305,59 @@
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 184,
+   "length_m": 63,
    "description": "Cerrado",
-   "from": "Pasaje La Herradura",
-   "to": "Pasaje Mahuida",
+   "from": "Calle La Recova",
+   "to": "Pasaje Los Olmecas",
    "road_numbers": [],
-   "start": "2026-12-19T23:23:45Z",
+   "start": "2026-12-20T23:37:15Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 61,
+   "route": "ASS",
+   "km": 3.2,
+   "km_from": 3.2,
+   "km_to": 3.24,
+   "sector": "Gabriela",
+   "lat": -33.56098,
+   "lon": -70.61573,
+   "geometry": [
+    [
+     -33.56098,
+     -70.61573
+    ],
+    [
+     -33.56113,
+     -70.61594
+    ],
+    [
+     -33.56137,
+     -70.61622
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-16T21:13:23-03:00",
+   "notified": false,
+   "last_seen": "2026-12-20T20:58:45-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789156004000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789156004000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 219,
+   "description": "Cerrado",
+   "from": "Calle Las Parcelas",
+   "to": "Pasaje La Herradura",
+   "road_numbers": [],
+   "start": "2026-12-20T22:58:15Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
@@ -24330,93 +24372,25 @@
    "lon": -70.61524,
    "geometry": [
     [
-     -33.56062,
-     -70.61524
+     -33.56175,
+     -70.61711
     ],
     [
-     -33.56065,
-     -70.61532
-    ],
-    [
-     -33.56072,
-     -70.61543
-    ],
-    [
-     -33.56077,
-     -70.61551
-    ],
-    [
-     -33.56081,
-     -70.61556
-    ],
-    [
-     -33.56085,
-     -70.61561
-    ],
-    [
-     -33.56098,
-     -70.61573
-    ],
-    [
-     -33.56113,
-     -70.61594
-    ],
-    [
-     -33.56137,
-     -70.61622
-    ],
-    [
-     -33.56155,
-     -70.61646
-    ],
-    [
-     -33.56161,
-     -70.61655
+     -33.56167,
+     -70.61674
     ],
     [
      -33.56164,
      -70.61663
     ],
     [
-     -33.56167,
-     -70.61674
-    ]
-   ],
-   "severity": "alta",
-   "related_works": [],
-   "first_seen": "2026-12-16T21:13:23-03:00",
-   "notified": false,
-   "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": false,
-   "cleared_at": "2026-12-20T04:00:30-03:00"
-  },
-  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789156004000": {
-   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789156004000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 124,
-   "description": "Cerrado",
-   "from": "Pasaje Los Olmecas",
-   "to": "Pasaje La Herradura",
-   "road_numbers": [],
-   "start": "2026-12-19T22:39:45Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 7,
-   "route": "ASS",
-   "km": 3.18,
-   "km_from": 3.18,
-   "km_to": 3.24,
-   "sector": "Gabriela",
-   "lat": -33.56062,
-   "lon": -70.61524,
-   "geometry": [
+     -33.56161,
+     -70.61655
+    ],
+    [
+     -33.56155,
+     -70.61646
+    ],
     [
      -33.56137,
      -70.61622
@@ -24458,9 +24432,8 @@
    "related_works": [],
    "first_seen": "2026-12-16T21:13:23-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": false,
-   "cleared_at": "2026-12-20T04:00:30-03:00"
+   "last_seen": "2026-12-20T20:58:45-03:00",
+   "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789168004000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789168004000",
@@ -24707,7 +24680,7 @@
    "from": "Calle La Serena",
    "to": "Avenida Creta",
    "road_numbers": [],
-   "start": "2026-12-15T22:08:45Z",
+   "start": "2026-12-20T22:15:15Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
@@ -24814,9 +24787,8 @@
    "related_works": [],
    "first_seen": "2026-12-16T21:13:23-03:00",
    "notified": false,
-   "last_seen": "2026-12-16T21:13:23-03:00",
-   "active": false,
-   "cleared_at": "2026-12-17T02:52:36-03:00"
+   "last_seen": "2026-12-20T20:58:45-03:00",
+   "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29201879160104000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29201879160104000",
@@ -25285,7 +25257,8 @@
    "first_seen": "2026-12-16T21:13:23-03:00",
    "notified": false,
    "last_seen": "2026-12-20T17:49:15-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T20:58:45-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310816113000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310816113000",
@@ -33689,12 +33662,12 @@
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 451,
+   "length_m": 195,
    "description": "Cerrado",
-   "from": "Pasaje Sor Teresa",
+   "from": "Calle Bahia Catalina",
    "to": "Calle La Serena / Pasaje Escota",
    "road_numbers": [],
-   "start": "2026-12-18T22:54:45Z",
+   "start": "2026-12-20T22:58:15Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
@@ -33708,58 +33681,6 @@
    "lat": -33.56395,
    "lon": -70.61229,
    "geometry": [
-    [
-     -33.56333,
-     -70.60749
-    ],
-    [
-     -33.56336,
-     -70.60786
-    ],
-    [
-     -33.5634,
-     -70.60825
-    ],
-    [
-     -33.56343,
-     -70.60859
-    ],
-    [
-     -33.56345,
-     -70.60875
-    ],
-    [
-     -33.56347,
-     -70.60899
-    ],
-    [
-     -33.56351,
-     -70.60936
-    ],
-    [
-     -33.56353,
-     -70.60947
-    ],
-    [
-     -33.56356,
-     -70.60965
-    ],
-    [
-     -33.56359,
-     -70.60977
-    ],
-    [
-     -33.56363,
-     -70.6099
-    ],
-    [
-     -33.56366,
-     -70.60997
-    ],
-    [
-     -33.5637,
-     -70.6101
-    ],
     [
      -33.56373,
      -70.6102
@@ -33789,9 +33710,8 @@
    "related_works": [],
    "first_seen": "2026-12-18T21:51:32-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T02:47:26-03:00",
-   "active": false,
-   "cleared_at": "2026-12-19T08:06:07-03:00"
+   "last_seen": "2026-12-20T20:58:45-03:00",
+   "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29268246492028001": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29268246492028001",
@@ -35507,7 +35427,7 @@
    "from": "Avenida Creta",
    "to": "Calle La Serena / Calle Valle Del Elqui",
    "road_numbers": [],
-   "start": "2026-12-19T22:04:45Z",
+   "start": "2026-12-20T21:58:15Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
@@ -35630,9 +35550,8 @@
    "related_works": [],
    "first_seen": "2026-12-19T19:29:34-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": false,
-   "cleared_at": "2026-12-20T04:00:30-03:00"
+   "last_seen": "2026-12-20T20:58:45-03:00",
+   "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310888027000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310888027000",
@@ -37161,7 +37080,8 @@
    "first_seen": "2026-12-20T17:49:15-03:00",
    "notified": false,
    "last_seen": "2026-12-20T17:49:15-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T20:58:45-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29259589784085000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29259589784085000",
@@ -37292,6 +37212,445 @@
    "first_seen": "2026-12-20T17:49:15-03:00",
    "notified": false,
    "last_seen": "2026-12-20T17:49:15-03:00",
+   "active": false,
+   "cleared_at": "2026-12-20T20:58:45-03:00"
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29274017864027000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29274017864027000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 314,
+   "length_m": 649,
+   "description": "Tráfico parado",
+   "from": "Calle Julio Cesar",
+   "to": "Autopista Acceso Sur / Caletera Acceso Sur",
+   "road_numbers": [],
+   "start": "2026-12-20T23:15:15Z",
+   "end": "2026-12-21T00:22:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 4,
+   "route": "ASS",
+   "km": 5.72,
+   "km_from": 5.72,
+   "km_to": 5.72,
+   "sector": "Gabriela",
+   "lat": -33.58312,
+   "lon": -70.6107,
+   "geometry": [
+    [
+     -33.58225,
+     -70.60425
+    ],
+    [
+     -33.5824,
+     -70.60525
+    ],
+    [
+     -33.58244,
+     -70.60556
+    ],
+    [
+     -33.58247,
+     -70.60584
+    ],
+    [
+     -33.5825,
+     -70.60603
+    ],
+    [
+     -33.58254,
+     -70.60632
+    ],
+    [
+     -33.58255,
+     -70.60641
+    ],
+    [
+     -33.58257,
+     -70.60656
+    ],
+    [
+     -33.58259,
+     -70.60668
+    ],
+    [
+     -33.5826,
+     -70.60676
+    ],
+    [
+     -33.58266,
+     -70.60723
+    ],
+    [
+     -33.58268,
+     -70.60736
+    ],
+    [
+     -33.58272,
+     -70.60763
+    ],
+    [
+     -33.58277,
+     -70.60803
+    ],
+    [
+     -33.58289,
+     -70.60885
+    ],
+    [
+     -33.58296,
+     -70.6093
+    ],
+    [
+     -33.58299,
+     -70.6096
+    ],
+    [
+     -33.583,
+     -70.60973
+    ],
+    [
+     -33.58301,
+     -70.60984
+    ],
+    [
+     -33.58312,
+     -70.6107
+    ],
+    [
+     -33.58314,
+     -70.6108
+    ],
+    [
+     -33.58315,
+     -70.61089
+    ],
+    [
+     -33.58318,
+     -70.61107
+    ],
+    [
+     -33.5832,
+     -70.61117
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-20T20:58:45-03:00",
+   "notified": false,
+   "last_seen": "2026-12-20T20:58:45-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789020014000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789020014000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 593,
+   "description": "Cerrado",
+   "from": "Calle La Serena / Pasaje Escota",
+   "to": "Calle San Patricio",
+   "road_numbers": [],
+   "start": "2026-12-20T22:30:45Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "entorno",
+   "dist_m": 168,
+   "route": "ASS",
+   "km": 3.6,
+   "km_from": 3.6,
+   "km_to": 3.62,
+   "sector": "Gabriela",
+   "lat": -33.56395,
+   "lon": -70.61229,
+   "geometry": [
+    [
+     -33.56395,
+     -70.61229
+    ],
+    [
+     -33.56386,
+     -70.61139
+    ],
+    [
+     -33.56383,
+     -70.61112
+    ],
+    [
+     -33.56376,
+     -70.61038
+    ],
+    [
+     -33.56375,
+     -70.61027
+    ],
+    [
+     -33.56373,
+     -70.6102
+    ],
+    [
+     -33.5637,
+     -70.6101
+    ],
+    [
+     -33.56366,
+     -70.60997
+    ],
+    [
+     -33.56363,
+     -70.6099
+    ],
+    [
+     -33.56359,
+     -70.60977
+    ],
+    [
+     -33.56356,
+     -70.60965
+    ],
+    [
+     -33.56353,
+     -70.60947
+    ],
+    [
+     -33.56351,
+     -70.60936
+    ],
+    [
+     -33.56347,
+     -70.60899
+    ],
+    [
+     -33.56345,
+     -70.60875
+    ],
+    [
+     -33.56343,
+     -70.60859
+    ],
+    [
+     -33.5634,
+     -70.60825
+    ],
+    [
+     -33.56336,
+     -70.60786
+    ],
+    [
+     -33.56333,
+     -70.60749
+    ],
+    [
+     -33.5633,
+     -70.60713
+    ],
+    [
+     -33.56326,
+     -70.60675
+    ],
+    [
+     -33.56322,
+     -70.60639
+    ],
+    [
+     -33.56318,
+     -70.60597
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-20T20:58:45-03:00",
+   "notified": false,
+   "last_seen": "2026-12-20T20:58:45-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016012000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 128,
+   "length_m": 347,
+   "description": "Tráfico en cola",
+   "from": "Avenida Ejército Libertador",
+   "to": "Calle Eyzaguirre",
+   "road_numbers": [],
+   "start": "2026-12-20T23:57:45Z",
+   "end": "2026-12-21T00:18:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 397,
+   "route": "ASS",
+   "km": 9.5,
+   "km_from": 9.5,
+   "km_to": 9.5,
+   "sector": "Sargento Menadier",
+   "lat": -33.6148,
+   "lon": -70.59607,
+   "geometry": [
+    [
+     -33.61441,
+     -70.59236
+    ],
+    [
+     -33.61445,
+     -70.59308
+    ],
+    [
+     -33.61446,
+     -70.59323
+    ],
+    [
+     -33.61447,
+     -70.59341
+    ],
+    [
+     -33.61449,
+     -70.59362
+    ],
+    [
+     -33.61452,
+     -70.59383
+    ],
+    [
+     -33.61458,
+     -70.59428
+    ],
+    [
+     -33.61464,
+     -70.59475
+    ],
+    [
+     -33.6147,
+     -70.59521
+    ],
+    [
+     -33.61478,
+     -70.59584
+    ],
+    [
+     -33.61478,
+     -70.59586
+    ],
+    [
+     -33.6148,
+     -70.59607
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-20T20:58:45-03:00",
+   "notified": false,
+   "last_seen": "2026-12-20T20:58:45-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29144167252027000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29144167252027000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 124,
+   "length_m": 351,
+   "description": "Tráfico en cola",
+   "from": "Calle Vuelta Romero",
+   "to": "Calle Uno Norte",
+   "road_numbers": [
+    "G-571"
+   ],
+   "start": "2026-12-20T22:56:45Z",
+   "end": "2026-12-21T00:17:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 283,
+   "route": "R5",
+   "km": 47.71,
+   "km_from": 47.71,
+   "km_to": 47.81,
+   "sector": "Champa",
+   "lat": -33.85443,
+   "lon": -70.74518,
+   "geometry": [
+    [
+     -33.85443,
+     -70.74518
+    ],
+    [
+     -33.85447,
+     -70.74501
+    ],
+    [
+     -33.85453,
+     -70.74482
+    ],
+    [
+     -33.8546,
+     -70.74466
+    ],
+    [
+     -33.85462,
+     -70.74462
+    ],
+    [
+     -33.85469,
+     -70.74452
+    ],
+    [
+     -33.85476,
+     -70.74443
+    ],
+    [
+     -33.85493,
+     -70.74423
+    ],
+    [
+     -33.85512,
+     -70.74399
+    ],
+    [
+     -33.85519,
+     -70.74386
+    ],
+    [
+     -33.85525,
+     -70.74372
+    ],
+    [
+     -33.85551,
+     -70.74298
+    ],
+    [
+     -33.85562,
+     -70.74267
+    ],
+    [
+     -33.85573,
+     -70.74237
+    ],
+    [
+     -33.85592,
+     -70.74188
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-20T20:58:45-03:00",
+   "notified": false,
+   "last_seen": "2026-12-20T20:58:45-03:00",
    "active": true
   }
  }
