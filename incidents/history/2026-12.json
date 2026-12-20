@@ -23907,7 +23907,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-20T14:50:13-03:00",
+   "last_seen": "2026-12-20T17:49:15-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556030000": {
@@ -24014,7 +24014,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-20T14:50:13-03:00",
+   "last_seen": "2026-12-20T17:49:15-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556014000": {
@@ -24057,7 +24057,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-20T14:50:13-03:00",
+   "last_seen": "2026-12-20T17:49:15-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29204764456028000": {
@@ -25193,16 +25193,16 @@
    "category": 6,
    "category_name": "Congestión",
    "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 225,
-   "length_m": 488,
-   "description": "Tráfico parado",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 125,
+   "length_m": 447,
+   "description": "Tráfico en cola",
    "from": "Avenida Ejército Libertador",
    "to": "Calle Eyzaguirre",
    "road_numbers": [],
-   "start": "2026-12-16T22:58:16Z",
-   "end": "2026-12-17T00:33:16Z",
+   "start": "2026-12-20T20:36:45Z",
+   "end": "2026-12-20T21:08:15Z",
    "last_report": null,
    "probability": "certain",
    "relation": "entorno",
@@ -25215,14 +25215,6 @@
    "lat": -33.6148,
    "lon": -70.59607,
    "geometry": [
-    [
-     -33.6144,
-     -70.59084
-    ],
-    [
-     -33.6144,
-     -70.59105
-    ],
     [
      -33.6144,
      -70.59127
@@ -25288,13 +25280,12 @@
      -70.59607
     ]
    ],
-   "severity": "media",
+   "severity": "baja",
    "related_works": [],
    "first_seen": "2026-12-16T21:13:23-03:00",
    "notified": false,
-   "last_seen": "2026-12-16T21:13:23-03:00",
-   "active": false,
-   "cleared_at": "2026-12-17T02:52:36-03:00"
+   "last_seen": "2026-12-20T17:49:15-03:00",
+   "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310816113000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310816113000",
@@ -36840,7 +36831,8 @@
    "first_seen": "2026-12-20T14:50:13-03:00",
    "notified": false,
    "last_seen": "2026-12-20T14:50:13-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T17:49:15-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29250933336014000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29250933336014000",
@@ -36915,7 +36907,8 @@
    "first_seen": "2026-12-20T14:50:13-03:00",
    "notified": false,
    "last_seen": "2026-12-20T14:50:13-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T17:49:15-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016028000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016028000",
@@ -37014,7 +37007,8 @@
    "first_seen": "2026-12-20T14:50:13-03:00",
    "notified": false,
    "last_seen": "2026-12-20T14:50:13-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T17:49:15-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29250933264014000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29250933264014000",
@@ -37097,6 +37091,207 @@
    "first_seen": "2026-12-20T14:50:13-03:00",
    "notified": false,
    "last_seen": "2026-12-20T14:50:13-03:00",
+   "active": false,
+   "cleared_at": "2026-12-20T17:49:15-03:00"
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29103768144057000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29103768144057000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 144,
+   "length_m": 863,
+   "description": "Tráfico parado",
+   "from": "Calle Panamericana Sur",
+   "to": "Ruta 5 Sur",
+   "road_numbers": [
+    "5"
+   ],
+   "start": "2026-12-20T20:24:45Z",
+   "end": "2026-12-20T21:09:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 12,
+   "route": "R5",
+   "km": 66.51,
+   "km_from": 65.65,
+   "km_to": 66.51,
+   "sector": "Santa Blanca",
+   "lat": -34.01313,
+   "lon": -70.7032,
+   "geometry": [
+    [
+     -34.01313,
+     -70.7032
+    ],
+    [
+     -34.0101,
+     -70.7029
+    ],
+    [
+     -34.0077,
+     -70.70266
+    ],
+    [
+     -34.00658,
+     -70.70254
+    ],
+    [
+     -34.00641,
+     -70.70253
+    ],
+    [
+     -34.00624,
+     -70.70251
+    ],
+    [
+     -34.0054,
+     -70.70243
+    ],
+    [
+     -34.00539,
+     -70.70243
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-20T17:49:15-03:00",
+   "notified": false,
+   "last_seen": "2026-12-20T17:49:15-03:00",
+   "active": true
+  },
+  "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29259589784085000": {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29259589784085000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 175,
+   "length_m": 1040,
+   "description": "Tráfico en cola",
+   "from": "Calle El Rodeo",
+   "to": "Calle Sagrada Familia",
+   "road_numbers": [],
+   "start": "2026-12-20T20:45:45Z",
+   "end": "2026-12-20T21:08:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 1,
+   "route": "ASS",
+   "km": 11.42,
+   "km_from": 11.16,
+   "km_to": 12.22,
+   "sector": "Quitalmahue",
+   "lat": -33.63094,
+   "lon": -70.60336,
+   "geometry": [
+    [
+     -33.6298,
+     -70.60101
+    ],
+    [
+     -33.63002,
+     -70.60133
+    ],
+    [
+     -33.63014,
+     -70.60152
+    ],
+    [
+     -33.63031,
+     -70.60182
+    ],
+    [
+     -33.63058,
+     -70.60239
+    ],
+    [
+     -33.63078,
+     -70.60286
+    ],
+    [
+     -33.63094,
+     -70.60336
+    ],
+    [
+     -33.6312,
+     -70.60436
+    ],
+    [
+     -33.63134,
+     -70.60499
+    ],
+    [
+     -33.63141,
+     -70.60533
+    ],
+    [
+     -33.63148,
+     -70.60578
+    ],
+    [
+     -33.63151,
+     -70.60604
+    ],
+    [
+     -33.63158,
+     -70.60654
+    ],
+    [
+     -33.63172,
+     -70.6075
+    ],
+    [
+     -33.63179,
+     -70.6081
+    ],
+    [
+     -33.6319,
+     -70.60896
+    ],
+    [
+     -33.63198,
+     -70.60945
+    ],
+    [
+     -33.63204,
+     -70.60975
+    ],
+    [
+     -33.6321,
+     -70.61001
+    ],
+    [
+     -33.63222,
+     -70.61064
+    ],
+    [
+     -33.63227,
+     -70.61089
+    ],
+    [
+     -33.63233,
+     -70.61123
+    ],
+    [
+     -33.63239,
+     -70.61166
+    ],
+    [
+     -33.6324,
+     -70.61167
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-20T17:49:15-03:00",
+   "notified": false,
+   "last_seen": "2026-12-20T17:49:15-03:00",
    "active": true
   }
  }
