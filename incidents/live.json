@@ -1,10 +1,148 @@
 {
- "generated_at": "2026-12-20T10:19:33-03:00",
+ "generated_at": "2026-12-20T14:50:13-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 76,
+ "corridor_total": 92,
  "errors": [],
  "incidents": [
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29282674640022000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 159,
+   "length_m": 189,
+   "description": "Tráfico parado",
+   "from": "Pasaje Laura Vicuña",
+   "to": "Calle Bahia Catalina / Calle Lapizlazuli",
+   "road_numbers": [],
+   "start": "2026-12-20T17:48:45Z",
+   "end": "2026-12-20T18:09:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 201,
+   "route": "ASS",
+   "km": 2.71,
+   "km_from": 2.7,
+   "km_to": 2.71,
+   "sector": "Túnel Acceso Sur",
+   "lat": -33.5561,
+   "lon": -70.61422,
+   "geometry": [
+    [
+     -33.5561,
+     -70.61422
+    ],
+    [
+     -33.55609,
+     -70.61412
+    ],
+    [
+     -33.55602,
+     -70.61381
+    ],
+    [
+     -33.55591,
+     -70.61332
+    ],
+    [
+     -33.55582,
+     -70.61292
+    ],
+    [
+     -33.55579,
+     -70.61281
+    ],
+    [
+     -33.55572,
+     -70.61248
+    ],
+    [
+     -33.55571,
+     -70.6124
+    ],
+    [
+     -33.55569,
+     -70.61224
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29250933336014000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 177,
+   "length_m": 314,
+   "description": "Tráfico parado",
+   "from": "Avenida Chiloé / Pasaje Quellón",
+   "to": "Calle El Ruiseñor",
+   "road_numbers": [],
+   "start": "2026-12-20T17:46:15Z",
+   "end": "2026-12-20T18:09:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 334,
+   "route": "ASS",
+   "km": 13.39,
+   "km_from": 13.38,
+   "km_to": 13.39,
+   "sector": "Quitalmahue",
+   "lat": -33.6313,
+   "lon": -70.62475,
+   "geometry": [
+    [
+     -33.62848,
+     -70.62463
+    ],
+    [
+     -33.62874,
+     -70.62466
+    ],
+    [
+     -33.62909,
+     -70.62469
+    ],
+    [
+     -33.62943,
+     -70.62474
+    ],
+    [
+     -33.62974,
+     -70.62477
+    ],
+    [
+     -33.62995,
+     -70.62478
+    ],
+    [
+     -33.63044,
+     -70.62476
+    ],
+    [
+     -33.63056,
+     -70.62476
+    ],
+    [
+     -33.63086,
+     -70.62475
+    ],
+    [
+     -33.6313,
+     -70.62475
+    ]
+   ],
+   "severity": "media",
+   "related_works": []
+  },
   {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903624030000",
    "category": 8,
@@ -253,6 +391,180 @@
     [
      -33.56835,
      -70.60881
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016028000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 154,
+   "length_m": 447,
+   "description": "Tráfico en cola",
+   "from": "Avenida Ejército Libertador",
+   "to": "Calle Eyzaguirre",
+   "road_numbers": [],
+   "start": "2026-12-20T17:40:45Z",
+   "end": "2026-12-20T18:09:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 397,
+   "route": "ASS",
+   "km": 9.5,
+   "km_from": 9.5,
+   "km_to": 9.5,
+   "sector": "Sargento Menadier",
+   "lat": -33.6148,
+   "lon": -70.59607,
+   "geometry": [
+    [
+     -33.6144,
+     -70.59127
+    ],
+    [
+     -33.61439,
+     -70.59162
+    ],
+    [
+     -33.61439,
+     -70.59173
+    ],
+    [
+     -33.6144,
+     -70.59213
+    ],
+    [
+     -33.61441,
+     -70.59235
+    ],
+    [
+     -33.61445,
+     -70.59308
+    ],
+    [
+     -33.61446,
+     -70.59323
+    ],
+    [
+     -33.61447,
+     -70.59341
+    ],
+    [
+     -33.61449,
+     -70.59362
+    ],
+    [
+     -33.61452,
+     -70.59383
+    ],
+    [
+     -33.61458,
+     -70.59428
+    ],
+    [
+     -33.61464,
+     -70.59475
+    ],
+    [
+     -33.6147,
+     -70.59521
+    ],
+    [
+     -33.61478,
+     -70.59584
+    ],
+    [
+     -33.61478,
+     -70.59586
+    ],
+    [
+     -33.6148,
+     -70.59607
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29250933264014000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 136,
+   "length_m": 410,
+   "description": "Tráfico en cola",
+   "from": "Calle Reloj del Sol",
+   "to": "Avenida Chiloé / Pasaje Quellón",
+   "road_numbers": [],
+   "start": "2026-12-20T17:43:15Z",
+   "end": "2026-12-20T18:09:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 240,
+   "route": "ASS",
+   "km": 13.4,
+   "km_from": 13.38,
+   "km_to": 13.4,
+   "sector": "Quitalmahue",
+   "lat": -33.63216,
+   "lon": -70.62473,
+   "geometry": [
+    [
+     -33.63216,
+     -70.62473
+    ],
+    [
+     -33.63186,
+     -70.62473
+    ],
+    [
+     -33.6313,
+     -70.62475
+    ],
+    [
+     -33.63086,
+     -70.62475
+    ],
+    [
+     -33.63056,
+     -70.62476
+    ],
+    [
+     -33.63044,
+     -70.62476
+    ],
+    [
+     -33.62995,
+     -70.62478
+    ],
+    [
+     -33.62974,
+     -70.62477
+    ],
+    [
+     -33.62943,
+     -70.62474
+    ],
+    [
+     -33.62909,
+     -70.62469
+    ],
+    [
+     -33.62874,
+     -70.62466
+    ],
+    [
+     -33.62848,
+     -70.62463
     ]
    ],
    "severity": "baja",
