@@ -23907,7 +23907,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T22:22:56-03:00",
+   "last_seen": "2026-12-20T04:00:30-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556030000": {
@@ -24014,7 +24014,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T22:22:56-03:00",
+   "last_seen": "2026-12-20T04:00:30-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903556014000": {
@@ -24057,7 +24057,7 @@
    "related_works": [],
    "first_seen": "2026-12-16T15:18:18-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T22:22:56-03:00",
+   "last_seen": "2026-12-20T04:00:30-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29204764456028000": {
@@ -24387,7 +24387,8 @@
    "first_seen": "2026-12-16T21:13:23-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789156004000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789156004000",
@@ -24458,7 +24459,8 @@
    "first_seen": "2026-12-16T21:13:23-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789168004000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29279789168004000",
@@ -25103,7 +25105,8 @@
    "first_seen": "2026-12-16T21:13:23-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29276903588014000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29276903588014000",
@@ -29563,10 +29566,10 @@
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 775,
+   "length_m": 596,
    "description": "Cerrado",
    "from": "Avenida Cardenal Raul Silva Henriquez",
-   "to": "Pasaje Padre Alejandro Muñoz",
+   "to": "Avenida Joaquín Edwards Bello / Calle Joaquín Edwards Bello",
    "road_numbers": [],
    "start": "2026-12-19T22:22:15Z",
    "end": null,
@@ -29685,29 +29688,13 @@
     [
      -33.54686,
      -70.62505
-    ],
-    [
-     -33.54688,
-     -70.62519
-    ],
-    [
-     -33.5469,
-     -70.626
-    ],
-    [
-     -33.54693,
-     -70.62631
-    ],
-    [
-     -33.54696,
-     -70.62698
     ]
    ],
    "severity": "alta",
    "related_works": [],
    "first_seen": "2026-12-17T21:57:13-03:00",
    "notified": false,
-   "last_seen": "2026-12-19T22:22:56-03:00",
+   "last_seen": "2026-12-20T04:00:30-03:00",
    "active": true
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29274017792006000": {
@@ -29831,7 +29818,8 @@
    "first_seen": "2026-12-17T21:57:13-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336768013003": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29190336768013003",
@@ -32816,7 +32804,8 @@
    "first_seen": "2026-12-18T21:51:32-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29282674860014000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29282674860014000",
@@ -35650,7 +35639,8 @@
    "first_seen": "2026-12-19T19:29:34-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310888027000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29115310888027000",
@@ -35857,7 +35847,8 @@
    "first_seen": "2026-12-19T19:29:34-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903660006000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTR29276903660006000",
@@ -36094,7 +36085,8 @@
    "first_seen": "2026-12-19T22:22:56-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29178794452024000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29178794452024000",
@@ -36267,7 +36259,8 @@
    "first_seen": "2026-12-19T22:22:56-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29144167484016001": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29144167484016001",
@@ -36464,7 +36457,8 @@
    "first_seen": "2026-12-19T22:22:56-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29282674636013000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29282674636013000",
@@ -36547,7 +36541,8 @@
    "first_seen": "2026-12-19T22:22:56-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016028001": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29265361016028001",
@@ -36662,7 +36657,8 @@
    "first_seen": "2026-12-19T22:22:56-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   },
   "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29178794416012000": {
    "id": "TTI-50f3c6d6-abc1-4540-a88a-9be389f1a298-TTL29178794416012000",
@@ -36771,7 +36767,8 @@
    "first_seen": "2026-12-19T22:22:56-03:00",
    "notified": false,
    "last_seen": "2026-12-19T22:22:56-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-20T04:00:30-03:00"
   }
  }
 }
