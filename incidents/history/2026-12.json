@@ -38997,7 +38997,8 @@
    "first_seen": "2026-12-21T17:15:43-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL28630535168020000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL28630535168020000",
@@ -39463,7 +39464,7 @@
    "related_works": [],
    "first_seen": "2026-12-21T17:15:43-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29276903624030000": {
@@ -39578,7 +39579,7 @@
    "related_works": [],
    "first_seen": "2026-12-21T17:15:43-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29276903556014000": {
@@ -39621,7 +39622,7 @@
    "related_works": [],
    "first_seen": "2026-12-21T17:15:43-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29190336768037000": {
@@ -40229,7 +40230,8 @@
    "first_seen": "2026-12-21T23:09:35-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789240012000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789240012000",
@@ -40295,37 +40297,25 @@
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 340,
+   "length_m": 105,
    "description": "Cerrado",
-   "from": "Calle La Serena",
-   "to": "Calle Bahia Catalina",
+   "from": "Pasaje Carmen",
+   "to": "Calle La Orquesta",
    "road_numbers": [],
    "start": "2026-12-23T21:13:46Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 49,
+   "relation": "entorno",
+   "dist_m": 95,
    "route": "ASS",
    "km": 3.18,
    "km_from": 3.18,
-   "km_to": 3.19,
+   "km_to": 3.18,
    "sector": "Gabriela",
-   "lat": -33.56046,
-   "lon": -70.61467,
+   "lat": -33.56037,
+   "lon": -70.61418,
    "geometry": [
-    [
-     -33.56046,
-     -70.61467
-    ],
-    [
-     -33.56044,
-     -70.61454
-    ],
-    [
-     -33.5604,
-     -70.61436
-    ],
     [
      -33.56037,
      -70.61418
@@ -40333,45 +40323,13 @@
     [
      -33.56015,
      -70.61308
-    ],
-    [
-     -33.56009,
-     -70.61282
-    ],
-    [
-     -33.55999,
-     -70.61235
-    ],
-    [
-     -33.55996,
-     -70.61221
-    ],
-    [
-     -33.55994,
-     -70.61209
-    ],
-    [
-     -33.55991,
-     -70.61198
-    ],
-    [
-     -33.55986,
-     -70.61169
-    ],
-    [
-     -33.55981,
-     -70.6114
-    ],
-    [
-     -33.55976,
-     -70.61109
     ]
    ],
-   "severity": "alta",
+   "severity": "media",
    "related_works": [],
    "first_seen": "2026-12-21T23:09:35-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29274017792006000": {
@@ -40844,57 +40802,25 @@
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 436,
+   "length_m": 277,
    "description": "Cerrado",
-   "from": "Pasaje San Juan Bautista",
-   "to": "Calle Mástil",
+   "from": "Pasaje San Gabriel",
+   "to": "Calle La Serena / Pasaje Escota",
    "road_numbers": [],
    "start": "2026-12-23T22:37:45Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
    "relation": "entorno",
-   "dist_m": 252,
+   "dist_m": 168,
    "route": "ASS",
-   "km": 3.61,
-   "km_from": 3.61,
+   "km": 3.6,
+   "km_from": 3.6,
    "km_to": 3.62,
    "sector": "Gabriela",
-   "lat": -33.56386,
-   "lon": -70.61139,
+   "lat": -33.56395,
+   "lon": -70.61229,
    "geometry": [
-    [
-     -33.56326,
-     -70.60675
-    ],
-    [
-     -33.5633,
-     -70.60713
-    ],
-    [
-     -33.56333,
-     -70.60749
-    ],
-    [
-     -33.56336,
-     -70.60786
-    ],
-    [
-     -33.5634,
-     -70.60825
-    ],
-    [
-     -33.56343,
-     -70.60859
-    ],
-    [
-     -33.56345,
-     -70.60875
-    ],
-    [
-     -33.56347,
-     -70.60899
-    ],
     [
      -33.56351,
      -70.60936
@@ -40942,13 +40868,17 @@
     [
      -33.56386,
      -70.61139
+    ],
+    [
+     -33.56395,
+     -70.61229
     ]
    ],
    "severity": "media",
    "related_works": [],
    "first_seen": "2026-12-21T23:09:35-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789024006000": {
@@ -44679,7 +44609,7 @@
    "related_works": [],
    "first_seen": "2026-12-22T18:29:00-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29271132180014002": {
@@ -44786,7 +44716,7 @@
    "related_works": [],
    "first_seen": "2026-12-22T18:29:00-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29265360912022000": {
@@ -46230,7 +46160,8 @@
    "first_seen": "2026-12-22T22:41:10-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789240004000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789240004000",
@@ -46317,7 +46248,8 @@
    "first_seen": "2026-12-22T22:41:10-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789168012000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789168012000",
@@ -46415,9 +46347,9 @@
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 639,
+   "length_m": 493,
    "description": "Cerrado",
-   "from": "Avenida Creta",
+   "from": "Calle Palo de Rosa",
    "to": "Calle La Serena",
    "road_numbers": [],
    "start": "2026-12-23T23:01:15Z",
@@ -46434,18 +46366,6 @@
    "lat": -33.58929,
    "lon": -70.60796,
    "geometry": [
-    [
-     -33.5883,
-     -70.60116
-    ],
-    [
-     -33.58831,
-     -70.6013
-    ],
-    [
-     -33.58844,
-     -70.60231
-    ],
     [
      -33.58849,
      -70.60272
@@ -46527,7 +46447,7 @@
    "related_works": [],
    "first_seen": "2026-12-22T22:41:10-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL28884464580017000": {
@@ -50075,7 +49995,8 @@
    "first_seen": "2026-12-23T17:52:41-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29167252220022000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29167252220022000",
@@ -51273,33 +51194,25 @@
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 775,
+   "length_m": 568,
    "description": "Cerrado",
-   "from": "Avenida Cardenal Raul Silva Henriquez",
-   "to": "Pasaje Padre Alejandro Muñoz",
+   "from": "Pasaje Las Cardas",
+   "to": "Avenida Joaquín Edwards Bello / Calle Joaquín Edwards Bello",
    "road_numbers": [],
    "start": "2026-12-23T22:09:45Z",
    "end": null,
    "last_report": null,
    "probability": "probable",
    "relation": "ruta",
-   "dist_m": 9,
+   "dist_m": 15,
    "route": "ASS",
    "km": 1.56,
    "km_from": 1.54,
-   "km_to": 1.57,
+   "km_to": 1.56,
    "sector": "Túnel Acceso Sur",
-   "lat": -33.54641,
-   "lon": -70.6187,
+   "lat": -33.54643,
+   "lon": -70.61895,
    "geometry": [
-    [
-     -33.54642,
-     -70.61865
-    ],
-    [
-     -33.54641,
-     -70.6187
-    ],
     [
      -33.54643,
      -70.61895
@@ -51395,29 +51308,13 @@
     [
      -33.54686,
      -70.62505
-    ],
-    [
-     -33.54688,
-     -70.62519
-    ],
-    [
-     -33.5469,
-     -70.626
-    ],
-    [
-     -33.54693,
-     -70.62631
-    ],
-    [
-     -33.54696,
-     -70.62698
     ]
    ],
    "severity": "alta",
    "related_works": [],
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29274017792014000": {
@@ -51541,7 +51438,8 @@
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL28864265844193000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL28864265844193000",
@@ -51738,7 +51636,8 @@
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789024014000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789024014000",
@@ -51748,10 +51647,10 @@
    "magnitude": 4,
    "magnitude_name": "indefinida",
    "delay_s": null,
-   "length_m": 698,
+   "length_m": 520,
    "description": "Cerrado",
    "from": "Calle La Serena / Pasaje Escota",
-   "to": "Calle Julio Cesar / Calle Miguel Mujica",
+   "to": "Pasaje San Juan Bautista",
    "road_numbers": [],
    "start": "2026-12-23T22:19:45Z",
    "end": null,
@@ -51850,29 +51749,13 @@
     [
      -33.56326,
      -70.60675
-    ],
-    [
-     -33.56322,
-     -70.60639
-    ],
-    [
-     -33.56318,
-     -70.60597
-    ],
-    [
-     -33.56314,
-     -70.60559
-    ],
-    [
-     -33.56307,
-     -70.60485
     ]
    ],
    "severity": "media",
    "related_works": [],
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
-   "last_seen": "2026-12-23T21:57:49-03:00",
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29265361016028001": {
@@ -51988,7 +51871,8 @@
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29184565640014000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29184565640014000",
@@ -52083,7 +51967,8 @@
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29158595320012000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29158595320012000",
@@ -52138,7 +52023,8 @@
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29198993548016001": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29198993548016001",
@@ -52335,7 +52221,8 @@
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29149938652008001": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29149938652008001",
@@ -52532,7 +52419,8 @@
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29187451404014000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29187451404014000",
@@ -52631,7 +52519,8 @@
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29190336904037000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29190336904037000",
@@ -52730,6 +52619,389 @@
    "first_seen": "2026-12-23T21:57:49-03:00",
    "notified": false,
    "last_seen": "2026-12-23T21:57:49-03:00",
+   "active": false,
+   "cleared_at": "2026-12-24T03:57:23-03:00"
+  },
+  "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29144167188064000": {
+   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29144167188064000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 172,
+   "length_m": 1152,
+   "description": "Tráfico parado",
+   "from": "Calle Los Acacios",
+   "to": "Calle Ruta 5 Sur",
+   "road_numbers": [
+    "5"
+   ],
+   "start": "2026-12-24T06:51:45Z",
+   "end": "2026-12-24T07:31:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 5,
+   "route": "R5",
+   "km": 48.46,
+   "km_from": 48.15,
+   "km_to": 49.31,
+   "sector": "Champa",
+   "lat": -33.86114,
+   "lon": -70.74648,
+   "geometry": [
+    [
+     -33.86716,
+     -70.74118
+    ],
+    [
+     -33.86609,
+     -70.74153
+    ],
+    [
+     -33.86572,
+     -70.74167
+    ],
+    [
+     -33.86544,
+     -70.7418
+    ],
+    [
+     -33.86526,
+     -70.7419
+    ],
+    [
+     -33.86516,
+     -70.74197
+    ],
+    [
+     -33.86506,
+     -70.74203
+    ],
+    [
+     -33.86498,
+     -70.74209
+    ],
+    [
+     -33.86491,
+     -70.74214
+    ],
+    [
+     -33.86481,
+     -70.74221
+    ],
+    [
+     -33.86466,
+     -70.74234
+    ],
+    [
+     -33.86453,
+     -70.74245
+    ],
+    [
+     -33.86435,
+     -70.74263
+    ],
+    [
+     -33.86419,
+     -70.74281
+    ],
+    [
+     -33.86394,
+     -70.74309
+    ],
+    [
+     -33.86371,
+     -70.74336
+    ],
+    [
+     -33.86349,
+     -70.74364
+    ],
+    [
+     -33.86313,
+     -70.74408
+    ],
+    [
+     -33.86286,
+     -70.74441
+    ],
+    [
+     -33.86227,
+     -70.74513
+    ],
+    [
+     -33.86179,
+     -70.74573
+    ],
+    [
+     -33.86165,
+     -70.7459
+    ],
+    [
+     -33.86114,
+     -70.74648
+    ],
+    [
+     -33.86103,
+     -70.74661
+    ],
+    [
+     -33.86087,
+     -70.74674
+    ],
+    [
+     -33.86077,
+     -70.74683
+    ],
+    [
+     -33.86071,
+     -70.74688
+    ],
+    [
+     -33.86065,
+     -70.74692
+    ],
+    [
+     -33.86055,
+     -70.74699
+    ],
+    [
+     -33.8603,
+     -70.74713
+    ],
+    [
+     -33.85989,
+     -70.74732
+    ],
+    [
+     -33.85974,
+     -70.74737
+    ],
+    [
+     -33.8597,
+     -70.74739
+    ],
+    [
+     -33.8596,
+     -70.74742
+    ],
+    [
+     -33.85952,
+     -70.74744
+    ],
+    [
+     -33.85941,
+     -70.74747
+    ],
+    [
+     -33.85928,
+     -70.7475
+    ],
+    [
+     -33.85921,
+     -70.74751
+    ],
+    [
+     -33.85889,
+     -70.74756
+    ],
+    [
+     -33.85862,
+     -70.74759
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-24T03:57:23-03:00",
+   "notified": false,
+   "last_seen": "2026-12-24T03:57:23-03:00",
+   "active": true
+  },
+  "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29112425272009001": {
+   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29112425272009001",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 130,
+   "length_m": 1792,
+   "description": "Tráfico en cola",
+   "from": "Ruta 5 Sur",
+   "to": "Mostazal",
+   "road_numbers": [
+    "5"
+   ],
+   "start": "2026-12-24T06:54:45Z",
+   "end": "2026-12-24T07:16:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 12,
+   "route": "R5",
+   "km": 61.49,
+   "km_from": 60.45,
+   "km_to": 62.24,
+   "sector": "San Francisco Mostazal",
+   "lat": -33.96895,
+   "lon": -70.70767,
+   "geometry": [
+    [
+     -33.97535,
+     -70.70519
+    ],
+    [
+     -33.97512,
+     -70.70528
+    ],
+    [
+     -33.97434,
+     -70.70557
+    ],
+    [
+     -33.97408,
+     -70.70568
+    ],
+    [
+     -33.97281,
+     -70.70618
+    ],
+    [
+     -33.97277,
+     -70.70619
+    ],
+    [
+     -33.97255,
+     -70.70628
+    ],
+    [
+     -33.97207,
+     -70.70646
+    ],
+    [
+     -33.97182,
+     -70.70655
+    ],
+    [
+     -33.97112,
+     -70.70682
+    ],
+    [
+     -33.9708,
+     -70.70695
+    ],
+    [
+     -33.97067,
+     -70.707
+    ],
+    [
+     -33.97004,
+     -70.70724
+    ],
+    [
+     -33.96915,
+     -70.70759
+    ],
+    [
+     -33.96895,
+     -70.70767
+    ],
+    [
+     -33.96889,
+     -70.7077
+    ],
+    [
+     -33.96885,
+     -70.70771
+    ],
+    [
+     -33.9688,
+     -70.70773
+    ],
+    [
+     -33.9684,
+     -70.70788
+    ],
+    [
+     -33.96827,
+     -70.70793
+    ],
+    [
+     -33.96782,
+     -70.70809
+    ],
+    [
+     -33.96761,
+     -70.70817
+    ],
+    [
+     -33.96735,
+     -70.70826
+    ],
+    [
+     -33.96723,
+     -70.70831
+    ],
+    [
+     -33.9672,
+     -70.70833
+    ],
+    [
+     -33.96708,
+     -70.70838
+    ],
+    [
+     -33.96697,
+     -70.70842
+    ],
+    [
+     -33.96648,
+     -70.70862
+    ],
+    [
+     -33.96616,
+     -70.70875
+    ],
+    [
+     -33.96538,
+     -70.70905
+    ],
+    [
+     -33.96372,
+     -70.70969
+    ],
+    [
+     -33.96362,
+     -70.70972
+    ],
+    [
+     -33.96254,
+     -70.71015
+    ],
+    [
+     -33.96234,
+     -70.71022
+    ],
+    [
+     -33.96211,
+     -70.71032
+    ],
+    [
+     -33.96153,
+     -70.71053
+    ],
+    [
+     -33.96,
+     -70.71112
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-24T03:57:23-03:00",
+   "notified": false,
+   "last_seen": "2026-12-24T03:57:23-03:00",
    "active": true
   }
  }
