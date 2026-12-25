@@ -1,1032 +1,10 @@
 {
- "generated_at": "2026-12-24T21:15:25-03:00",
+ "generated_at": "2026-12-25T02:59:38-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 135,
+ "corridor_total": 92,
  "errors": [],
  "incidents": [
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29282674856014000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 775,
-   "description": "Cerrado",
-   "from": "Avenida Cardenal Raul Silva Henriquez",
-   "to": "Pasaje Padre Alejandro Muñoz",
-   "road_numbers": [],
-   "start": "2026-12-24T17:54:15Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 9,
-   "route": "ASS",
-   "km": 1.56,
-   "km_from": 1.54,
-   "km_to": 1.57,
-   "sector": "Túnel Acceso Sur",
-   "lat": -33.54641,
-   "lon": -70.6187,
-   "geometry": [
-    [
-     -33.54642,
-     -70.61865
-    ],
-    [
-     -33.54641,
-     -70.6187
-    ],
-    [
-     -33.54643,
-     -70.61895
-    ],
-    [
-     -33.54646,
-     -70.61922
-    ],
-    [
-     -33.5465,
-     -70.61954
-    ],
-    [
-     -33.54653,
-     -70.61987
-    ],
-    [
-     -33.54655,
-     -70.62023
-    ],
-    [
-     -33.54659,
-     -70.62058
-    ],
-    [
-     -33.54664,
-     -70.62103
-    ],
-    [
-     -33.54666,
-     -70.62142
-    ],
-    [
-     -33.54668,
-     -70.62181
-    ],
-    [
-     -33.5467,
-     -70.62192
-    ],
-    [
-     -33.54672,
-     -70.62209
-    ],
-    [
-     -33.54673,
-     -70.62223
-    ],
-    [
-     -33.54674,
-     -70.62237
-    ],
-    [
-     -33.54675,
-     -70.62263
-    ],
-    [
-     -33.54676,
-     -70.62279
-    ],
-    [
-     -33.54677,
-     -70.6229
-    ],
-    [
-     -33.54679,
-     -70.62306
-    ],
-    [
-     -33.5468,
-     -70.62333
-    ],
-    [
-     -33.5468,
-     -70.62348
-    ],
-    [
-     -33.54681,
-     -70.62389
-    ],
-    [
-     -33.54681,
-     -70.62429
-    ],
-    [
-     -33.54682,
-     -70.62437
-    ],
-    [
-     -33.54683,
-     -70.62469
-    ],
-    [
-     -33.54686,
-     -70.62505
-    ],
-    [
-     -33.54688,
-     -70.62519
-    ],
-    [
-     -33.5469,
-     -70.626
-    ],
-    [
-     -33.54693,
-     -70.62631
-    ],
-    [
-     -33.54696,
-     -70.62698
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789232004000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 184,
-   "description": "Cerrado",
-   "from": "Pasaje La Herradura",
-   "to": "Pasaje Mahuida",
-   "road_numbers": [],
-   "start": "2026-12-24T19:16:15Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 7,
-   "route": "ASS",
-   "km": 3.18,
-   "km_from": 3.18,
-   "km_to": 3.26,
-   "sector": "Gabriela",
-   "lat": -33.56062,
-   "lon": -70.61524,
-   "geometry": [
-    [
-     -33.56062,
-     -70.61524
-    ],
-    [
-     -33.56065,
-     -70.61532
-    ],
-    [
-     -33.56072,
-     -70.61543
-    ],
-    [
-     -33.56077,
-     -70.61551
-    ],
-    [
-     -33.56081,
-     -70.61556
-    ],
-    [
-     -33.56085,
-     -70.61561
-    ],
-    [
-     -33.56098,
-     -70.61573
-    ],
-    [
-     -33.56113,
-     -70.61594
-    ],
-    [
-     -33.56137,
-     -70.61622
-    ],
-    [
-     -33.56155,
-     -70.61646
-    ],
-    [
-     -33.56161,
-     -70.61655
-    ],
-    [
-     -33.56164,
-     -70.61663
-    ],
-    [
-     -33.56167,
-     -70.61674
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789156004000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 151,
-   "description": "Cerrado",
-   "from": "Pasaje Los Olmecas",
-   "to": "Pasaje El Piano",
-   "road_numbers": [],
-   "start": "2026-12-24T18:40:45Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 0,
-   "route": "ASS",
-   "km": 3.18,
-   "km_from": 3.18,
-   "km_to": 3.24,
-   "sector": "Gabriela",
-   "lat": -33.56058,
-   "lon": -70.61517,
-   "geometry": [
-    [
-     -33.56137,
-     -70.61622
-    ],
-    [
-     -33.56113,
-     -70.61594
-    ],
-    [
-     -33.56098,
-     -70.61573
-    ],
-    [
-     -33.56085,
-     -70.61561
-    ],
-    [
-     -33.56081,
-     -70.61556
-    ],
-    [
-     -33.56077,
-     -70.61551
-    ],
-    [
-     -33.56072,
-     -70.61543
-    ],
-    [
-     -33.56065,
-     -70.61532
-    ],
-    [
-     -33.56062,
-     -70.61524
-    ],
-    [
-     -33.56058,
-     -70.61517
-    ],
-    [
-     -33.56056,
-     -70.61505
-    ],
-    [
-     -33.56054,
-     -70.61496
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789240012000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 340,
-   "description": "Cerrado",
-   "from": "Calle Bahia Catalina",
-   "to": "Calle La Serena",
-   "road_numbers": [],
-   "start": "2026-12-24T15:24:45Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 49,
-   "route": "ASS",
-   "km": 3.18,
-   "km_from": 3.18,
-   "km_to": 3.19,
-   "sector": "Gabriela",
-   "lat": -33.56046,
-   "lon": -70.61467,
-   "geometry": [
-    [
-     -33.55976,
-     -70.61109
-    ],
-    [
-     -33.55981,
-     -70.6114
-    ],
-    [
-     -33.55986,
-     -70.61169
-    ],
-    [
-     -33.55991,
-     -70.61198
-    ],
-    [
-     -33.55994,
-     -70.61209
-    ],
-    [
-     -33.55996,
-     -70.61221
-    ],
-    [
-     -33.55999,
-     -70.61235
-    ],
-    [
-     -33.56009,
-     -70.61282
-    ],
-    [
-     -33.56015,
-     -70.61308
-    ],
-    [
-     -33.56037,
-     -70.61418
-    ],
-    [
-     -33.5604,
-     -70.61436
-    ],
-    [
-     -33.56044,
-     -70.61454
-    ],
-    [
-     -33.56046,
-     -70.61467
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789168012000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 340,
-   "description": "Cerrado",
-   "from": "Calle La Serena",
-   "to": "Calle Bahia Catalina",
-   "road_numbers": [],
-   "start": "2026-12-24T15:17:15Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 49,
-   "route": "ASS",
-   "km": 3.18,
-   "km_from": 3.18,
-   "km_to": 3.19,
-   "sector": "Gabriela",
-   "lat": -33.56046,
-   "lon": -70.61467,
-   "geometry": [
-    [
-     -33.56046,
-     -70.61467
-    ],
-    [
-     -33.56044,
-     -70.61454
-    ],
-    [
-     -33.5604,
-     -70.61436
-    ],
-    [
-     -33.56037,
-     -70.61418
-    ],
-    [
-     -33.56015,
-     -70.61308
-    ],
-    [
-     -33.56009,
-     -70.61282
-    ],
-    [
-     -33.55999,
-     -70.61235
-    ],
-    [
-     -33.55996,
-     -70.61221
-    ],
-    [
-     -33.55994,
-     -70.61209
-    ],
-    [
-     -33.55991,
-     -70.61198
-    ],
-    [
-     -33.55986,
-     -70.61169
-    ],
-    [
-     -33.55981,
-     -70.6114
-    ],
-    [
-     -33.55976,
-     -70.61109
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29274017864006000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 639,
-   "description": "Cerrado",
-   "from": "Avenida Creta",
-   "to": "Calle La Serena",
-   "road_numbers": [],
-   "start": "2026-12-24T16:56:15Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 79,
-   "route": "ASS",
-   "km": 6.46,
-   "km_from": 6.46,
-   "km_to": 6.49,
-   "sector": "Tocornal",
-   "lat": -33.58929,
-   "lon": -70.60796,
-   "geometry": [
-    [
-     -33.5883,
-     -70.60116
-    ],
-    [
-     -33.58831,
-     -70.6013
-    ],
-    [
-     -33.58844,
-     -70.60231
-    ],
-    [
-     -33.58849,
-     -70.60272
-    ],
-    [
-     -33.58853,
-     -70.60298
-    ],
-    [
-     -33.58854,
-     -70.60311
-    ],
-    [
-     -33.58854,
-     -70.60317
-    ],
-    [
-     -33.58863,
-     -70.60369
-    ],
-    [
-     -33.58867,
-     -70.60404
-    ],
-    [
-     -33.58869,
-     -70.60417
-    ],
-    [
-     -33.5887,
-     -70.60424
-    ],
-    [
-     -33.58873,
-     -70.60445
-    ],
-    [
-     -33.5888,
-     -70.60485
-    ],
-    [
-     -33.58893,
-     -70.60552
-    ],
-    [
-     -33.58896,
-     -70.60568
-    ],
-    [
-     -33.589,
-     -70.60595
-    ],
-    [
-     -33.58906,
-     -70.60637
-    ],
-    [
-     -33.58911,
-     -70.60671
-    ],
-    [
-     -33.58911,
-     -70.60678
-    ],
-    [
-     -33.58916,
-     -70.60705
-    ],
-    [
-     -33.58923,
-     -70.60748
-    ],
-    [
-     -33.58929,
-     -70.60796
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29274017792006000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 639,
-   "description": "Cerrado",
-   "from": "Calle La Serena",
-   "to": "Avenida Creta",
-   "road_numbers": [],
-   "start": "2026-12-24T17:20:15Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 79,
-   "route": "ASS",
-   "km": 6.46,
-   "km_from": 6.46,
-   "km_to": 6.49,
-   "sector": "Tocornal",
-   "lat": -33.58929,
-   "lon": -70.60796,
-   "geometry": [
-    [
-     -33.58929,
-     -70.60796
-    ],
-    [
-     -33.58923,
-     -70.60748
-    ],
-    [
-     -33.58916,
-     -70.60705
-    ],
-    [
-     -33.58911,
-     -70.60678
-    ],
-    [
-     -33.58911,
-     -70.60671
-    ],
-    [
-     -33.58906,
-     -70.60637
-    ],
-    [
-     -33.589,
-     -70.60595
-    ],
-    [
-     -33.58896,
-     -70.60568
-    ],
-    [
-     -33.58893,
-     -70.60552
-    ],
-    [
-     -33.5888,
-     -70.60485
-    ],
-    [
-     -33.58873,
-     -70.60445
-    ],
-    [
-     -33.5887,
-     -70.60424
-    ],
-    [
-     -33.58869,
-     -70.60417
-    ],
-    [
-     -33.58867,
-     -70.60404
-    ],
-    [
-     -33.58863,
-     -70.60369
-    ],
-    [
-     -33.58854,
-     -70.60317
-    ],
-    [
-     -33.58854,
-     -70.60311
-    ],
-    [
-     -33.58853,
-     -70.60298
-    ],
-    [
-     -33.58849,
-     -70.60272
-    ],
-    [
-     -33.58844,
-     -70.60231
-    ],
-    [
-     -33.58831,
-     -70.6013
-    ],
-    [
-     -33.5883,
-     -70.60116
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789020014000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 520,
-   "description": "Cerrado",
-   "from": "Calle La Serena / Pasaje Escota",
-   "to": "Pasaje San Juan Bautista",
-   "road_numbers": [],
-   "start": "2026-12-24T21:12:45Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 168,
-   "route": "ASS",
-   "km": 3.6,
-   "km_from": 3.6,
-   "km_to": 3.62,
-   "sector": "Gabriela",
-   "lat": -33.56395,
-   "lon": -70.61229,
-   "geometry": [
-    [
-     -33.56395,
-     -70.61229
-    ],
-    [
-     -33.56386,
-     -70.61139
-    ],
-    [
-     -33.56383,
-     -70.61112
-    ],
-    [
-     -33.56376,
-     -70.61038
-    ],
-    [
-     -33.56375,
-     -70.61027
-    ],
-    [
-     -33.56373,
-     -70.6102
-    ],
-    [
-     -33.5637,
-     -70.6101
-    ],
-    [
-     -33.56366,
-     -70.60997
-    ],
-    [
-     -33.56363,
-     -70.6099
-    ],
-    [
-     -33.56359,
-     -70.60977
-    ],
-    [
-     -33.56356,
-     -70.60965
-    ],
-    [
-     -33.56353,
-     -70.60947
-    ],
-    [
-     -33.56351,
-     -70.60936
-    ],
-    [
-     -33.56347,
-     -70.60899
-    ],
-    [
-     -33.56345,
-     -70.60875
-    ],
-    [
-     -33.56343,
-     -70.60859
-    ],
-    [
-     -33.5634,
-     -70.60825
-    ],
-    [
-     -33.56336,
-     -70.60786
-    ],
-    [
-     -33.56333,
-     -70.60749
-    ],
-    [
-     -33.5633,
-     -70.60713
-    ],
-    [
-     -33.56326,
-     -70.60675
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29279789096014000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 256,
-   "description": "Cerrado",
-   "from": "Pasaje Sor Teresa",
-   "to": "Calle Bahia Catalina",
-   "road_numbers": [],
-   "start": "2026-12-24T23:13:45Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "entorno",
-   "dist_m": 362,
-   "route": "ASS",
-   "km": 3.62,
-   "km_from": 3.61,
-   "km_to": 3.62,
-   "sector": "Gabriela",
-   "lat": -33.56373,
-   "lon": -70.6102,
-   "geometry": [
-    [
-     -33.56333,
-     -70.60749
-    ],
-    [
-     -33.56336,
-     -70.60786
-    ],
-    [
-     -33.5634,
-     -70.60825
-    ],
-    [
-     -33.56343,
-     -70.60859
-    ],
-    [
-     -33.56345,
-     -70.60875
-    ],
-    [
-     -33.56347,
-     -70.60899
-    ],
-    [
-     -33.56351,
-     -70.60936
-    ],
-    [
-     -33.56353,
-     -70.60947
-    ],
-    [
-     -33.56356,
-     -70.60965
-    ],
-    [
-     -33.56359,
-     -70.60977
-    ],
-    [
-     -33.56363,
-     -70.6099
-    ],
-    [
-     -33.56366,
-     -70.60997
-    ],
-    [
-     -33.5637,
-     -70.6101
-    ],
-    [
-     -33.56373,
-     -70.6102
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29276903556030000",
-   "category": 8,
-   "category_name": "Vía cerrada",
-   "icon": "⛔",
-   "magnitude": 4,
-   "magnitude_name": "indefinida",
-   "delay_s": null,
-   "length_m": 283,
-   "description": "Cerrado",
-   "from": "Caletera Acceso Sur",
-   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
-   "road_numbers": [],
-   "start": "2025-10-02T20:56:30Z",
-   "end": null,
-   "last_report": null,
-   "probability": "probable",
-   "relation": "ruta",
-   "dist_m": 0,
-   "route": "ASS",
-   "km": 4.26,
-   "km_from": 4.21,
-   "km_to": 4.27,
-   "sector": "Gabriela",
-   "lat": -33.5701,
-   "lon": -70.61279,
-   "geometry": [
-    [
-     -33.56971,
-     -70.61325
-    ],
-    [
-     -33.56974,
-     -70.61352
-    ],
-    [
-     -33.56978,
-     -70.61364
-    ],
-    [
-     -33.56984,
-     -70.61369
-    ],
-    [
-     -33.56992,
-     -70.6137
-    ],
-    [
-     -33.56999,
-     -70.61369
-    ],
-    [
-     -33.57004,
-     -70.61365
-    ],
-    [
-     -33.57008,
-     -70.61359
-    ],
-    [
-     -33.5701,
-     -70.61348
-    ],
-    [
-     -33.57011,
-     -70.61334
-    ],
-    [
-     -33.5701,
-     -70.61296
-    ],
-    [
-     -33.5701,
-     -70.61279
-    ],
-    [
-     -33.57009,
-     -70.61264
-    ],
-    [
-     -33.57009,
-     -70.61248
-    ],
-    [
-     -33.57009,
-     -70.6124
-    ],
-    [
-     -33.57008,
-     -70.61203
-    ],
-    [
-     -33.57007,
-     -70.61158
-    ],
-    [
-     -33.57007,
-     -70.61136
-    ]
-   ],
-   "severity": "baja",
-   "related_works": []
-  },
   {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29276903624030000",
    "category": 8,
@@ -1133,6 +111,109 @@
     [
      -33.56979,
      -70.61303
+    ]
+   ],
+   "severity": "baja",
+   "related_works": []
+  },
+  {
+   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29276903556030000",
+   "category": 8,
+   "category_name": "Vía cerrada",
+   "icon": "⛔",
+   "magnitude": 4,
+   "magnitude_name": "indefinida",
+   "delay_s": null,
+   "length_m": 283,
+   "description": "Cerrado",
+   "from": "Caletera Acceso Sur",
+   "to": "Avenida Cuatro Orienta / Calle Canal Troncal San Francisco",
+   "road_numbers": [],
+   "start": "2025-10-02T20:56:30Z",
+   "end": null,
+   "last_report": null,
+   "probability": "probable",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "ASS",
+   "km": 4.26,
+   "km_from": 4.21,
+   "km_to": 4.27,
+   "sector": "Gabriela",
+   "lat": -33.5701,
+   "lon": -70.61279,
+   "geometry": [
+    [
+     -33.56971,
+     -70.61325
+    ],
+    [
+     -33.56974,
+     -70.61352
+    ],
+    [
+     -33.56978,
+     -70.61364
+    ],
+    [
+     -33.56984,
+     -70.61369
+    ],
+    [
+     -33.56992,
+     -70.6137
+    ],
+    [
+     -33.56999,
+     -70.61369
+    ],
+    [
+     -33.57004,
+     -70.61365
+    ],
+    [
+     -33.57008,
+     -70.61359
+    ],
+    [
+     -33.5701,
+     -70.61348
+    ],
+    [
+     -33.57011,
+     -70.61334
+    ],
+    [
+     -33.5701,
+     -70.61296
+    ],
+    [
+     -33.5701,
+     -70.61279
+    ],
+    [
+     -33.57009,
+     -70.61264
+    ],
+    [
+     -33.57009,
+     -70.61248
+    ],
+    [
+     -33.57009,
+     -70.6124
+    ],
+    [
+     -33.57008,
+     -70.61203
+    ],
+    [
+     -33.57007,
+     -70.61158
+    ],
+    [
+     -33.57007,
+     -70.61136
     ]
    ],
    "severity": "baja",
