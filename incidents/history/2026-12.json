@@ -39440,7 +39440,7 @@
    "related_works": [],
    "first_seen": "2026-12-21T17:15:43-03:00",
    "notified": false,
-   "last_seen": "2026-12-26T13:25:06-03:00",
+   "last_seen": "2026-12-26T17:20:18-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29276903624030000": {
@@ -39555,7 +39555,7 @@
    "related_works": [],
    "first_seen": "2026-12-21T17:15:43-03:00",
    "notified": false,
-   "last_seen": "2026-12-26T13:25:06-03:00",
+   "last_seen": "2026-12-26T17:20:18-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTR29276903556014000": {
@@ -39598,7 +39598,7 @@
    "related_works": [],
    "first_seen": "2026-12-21T17:15:43-03:00",
    "notified": false,
-   "last_seen": "2026-12-26T13:25:06-03:00",
+   "last_seen": "2026-12-26T17:20:18-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29190336768037000": {
@@ -45638,7 +45638,8 @@
    "first_seen": "2026-12-22T18:29:00-03:00",
    "notified": false,
    "last_seen": "2026-12-26T13:25:06-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-26T17:20:18-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29181680068136000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29181680068136000",
@@ -48205,7 +48206,8 @@
    "first_seen": "2026-12-23T17:52:41-03:00",
    "notified": false,
    "last_seen": "2026-12-26T13:25:06-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-26T17:20:18-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29271132428022000": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29271132428022000",
@@ -55304,7 +55306,8 @@
    "first_seen": "2026-12-26T13:25:06-03:00",
    "notified": false,
    "last_seen": "2026-12-26T13:25:06-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-26T17:20:18-03:00"
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29187451336012002": {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29187451336012002",
@@ -55313,16 +55316,16 @@
    "icon": "🚗",
    "magnitude": 3,
    "magnitude_name": "mayor",
-   "delay_s": 256,
-   "length_m": 638,
+   "delay_s": 410,
+   "length_m": 789,
    "description": "Tráfico parado",
-   "from": "Calle Balmaceda",
-   "to": "Calle Balmaceda / Avenida San Martín",
+   "from": "Calle Bulnes",
+   "to": "Calle Bernardino Bravo / Avenida San Martín",
    "road_numbers": [
     "G-48"
    ],
-   "start": "2026-12-26T14:18:45Z",
-   "end": "2026-12-26T17:20:45Z",
+   "start": "2026-12-26T19:32:15Z",
+   "end": "2026-12-26T22:02:15Z",
    "last_report": null,
    "probability": "certain",
    "relation": "entorno",
@@ -55335,6 +55338,14 @@
    "lat": -33.73334,
    "lon": -70.73564,
    "geometry": [
+    [
+     -33.73233,
+     -70.74408
+    ],
+    [
+     -33.73247,
+     -70.7427
+    ],
     [
      -33.7325,
      -70.74247
@@ -55380,7 +55391,7 @@
    "related_works": [],
    "first_seen": "2026-12-26T13:25:06-03:00",
    "notified": false,
-   "last_seen": "2026-12-26T13:25:06-03:00",
+   "last_seen": "2026-12-26T17:20:18-03:00",
    "active": true
   },
   "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29187451156014002": {
@@ -55428,7 +55439,8 @@
    "first_seen": "2026-12-26T13:25:06-03:00",
    "notified": false,
    "last_seen": "2026-12-26T13:25:06-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-26T17:20:18-03:00"
   }
  }
 }

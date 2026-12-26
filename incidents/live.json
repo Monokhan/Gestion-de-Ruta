@@ -1,331 +1,10 @@
 {
- "generated_at": "2026-12-26T13:25:06-03:00",
+ "generated_at": "2026-12-26T17:20:18-03:00",
  "source": "TomTom Incident Details v5",
  "requests": 2,
- "corridor_total": 149,
+ "corridor_total": 79,
  "errors": [],
  "incidents": [
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29271132320014000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 218,
-   "length_m": 451,
-   "description": "Tráfico parado",
-   "from": "Calle Batallón Chacabuco / Pasaje Fresia",
-   "to": "Calle La Hilada",
-   "road_numbers": [],
-   "start": "2026-12-26T16:22:15Z",
-   "end": "2026-12-26T16:44:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 1,
-   "route": "ASS",
-   "km": 6.47,
-   "km_from": 6.46,
-   "km_to": 6.49,
-   "sector": "Tocornal",
-   "lat": -33.58961,
-   "lon": -70.60874,
-   "geometry": [
-    [
-     -33.58961,
-     -70.60874
-    ],
-    [
-     -33.58954,
-     -70.60861
-    ],
-    [
-     -33.5895,
-     -70.60853
-    ],
-    [
-     -33.58946,
-     -70.60847
-    ],
-    [
-     -33.5894,
-     -70.60832
-    ],
-    [
-     -33.58937,
-     -70.6082
-    ],
-    [
-     -33.58932,
-     -70.60804
-    ],
-    [
-     -33.58929,
-     -70.60796
-    ],
-    [
-     -33.58923,
-     -70.60748
-    ],
-    [
-     -33.58916,
-     -70.60705
-    ],
-    [
-     -33.58911,
-     -70.60678
-    ],
-    [
-     -33.58911,
-     -70.60671
-    ],
-    [
-     -33.58906,
-     -70.60637
-    ],
-    [
-     -33.589,
-     -70.60595
-    ],
-    [
-     -33.58896,
-     -70.60568
-    ],
-    [
-     -33.58893,
-     -70.60552
-    ],
-    [
-     -33.5888,
-     -70.60485
-    ],
-    [
-     -33.58873,
-     -70.60445
-    ],
-    [
-     -33.5887,
-     -70.60424
-    ],
-    [
-     -33.58869,
-     -70.60417
-    ],
-    [
-     -33.58867,
-     -70.60404
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29274017864022000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 413,
-   "length_m": 744,
-   "description": "Tráfico parado",
-   "from": "Avenida Creta",
-   "to": "Calle Batallón Chacabuco / Pasaje Fresia",
-   "road_numbers": [],
-   "start": "2026-12-26T16:12:15Z",
-   "end": "2026-12-26T16:54:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 1,
-   "route": "ASS",
-   "km": 6.47,
-   "km_from": 6.46,
-   "km_to": 6.49,
-   "sector": "Tocornal",
-   "lat": -33.58962,
-   "lon": -70.60875,
-   "geometry": [
-    [
-     -33.5883,
-     -70.60116
-    ],
-    [
-     -33.58831,
-     -70.6013
-    ],
-    [
-     -33.58844,
-     -70.60231
-    ],
-    [
-     -33.58849,
-     -70.60272
-    ],
-    [
-     -33.58853,
-     -70.60298
-    ],
-    [
-     -33.58854,
-     -70.60311
-    ],
-    [
-     -33.58854,
-     -70.60317
-    ],
-    [
-     -33.58863,
-     -70.60369
-    ],
-    [
-     -33.58867,
-     -70.60404
-    ],
-    [
-     -33.58869,
-     -70.60417
-    ],
-    [
-     -33.5887,
-     -70.60424
-    ],
-    [
-     -33.58873,
-     -70.60445
-    ],
-    [
-     -33.5888,
-     -70.60485
-    ],
-    [
-     -33.58893,
-     -70.60552
-    ],
-    [
-     -33.58896,
-     -70.60568
-    ],
-    [
-     -33.589,
-     -70.60595
-    ],
-    [
-     -33.58906,
-     -70.60637
-    ],
-    [
-     -33.58911,
-     -70.60671
-    ],
-    [
-     -33.58911,
-     -70.60678
-    ],
-    [
-     -33.58916,
-     -70.60705
-    ],
-    [
-     -33.58923,
-     -70.60748
-    ],
-    [
-     -33.58929,
-     -70.60796
-    ],
-    [
-     -33.58932,
-     -70.60804
-    ],
-    [
-     -33.58937,
-     -70.6082
-    ],
-    [
-     -33.5894,
-     -70.60832
-    ],
-    [
-     -33.58946,
-     -70.60847
-    ],
-    [
-     -33.5895,
-     -70.60853
-    ],
-    [
-     -33.58954,
-     -70.60861
-    ],
-    [
-     -33.58962,
-     -70.60875
-    ],
-    [
-     -33.58973,
-     -70.60895
-    ]
-   ],
-   "severity": "alta",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29190336624021000",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 2,
-   "magnitude_name": "moderada",
-   "delay_s": 165,
-   "length_m": 238,
-   "description": "Tráfico en cola",
-   "from": "Calle Maipú",
-   "to": "Calle Balmaceda / Calle Bernardino Bravo",
-   "road_numbers": [],
-   "start": "2026-12-26T16:18:15Z",
-   "end": "2026-12-26T16:43:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "ruta",
-   "dist_m": 48,
-   "route": "R5",
-   "km": 34.28,
-   "km_from": 34.06,
-   "km_to": 34.28,
-   "sector": "Buin",
-   "lat": -33.73549,
-   "lon": -70.73558,
-   "geometry": [
-    [
-     -33.73549,
-     -70.73558
-    ],
-    [
-     -33.73538,
-     -70.73553
-    ],
-    [
-     -33.73449,
-     -70.73554
-    ],
-    [
-     -33.73383,
-     -70.73553
-    ],
-    [
-     -33.73369,
-     -70.73553
-    ],
-    [
-     -33.73335,
-     -70.73552
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
   {
    "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29187451336012002",
    "category": 6,
@@ -333,16 +12,16 @@
    "icon": "🚗",
    "magnitude": 3,
    "magnitude_name": "mayor",
-   "delay_s": 256,
-   "length_m": 638,
+   "delay_s": 410,
+   "length_m": 789,
    "description": "Tráfico parado",
-   "from": "Calle Balmaceda",
-   "to": "Calle Balmaceda / Avenida San Martín",
+   "from": "Calle Bulnes",
+   "to": "Calle Bernardino Bravo / Avenida San Martín",
    "road_numbers": [
     "G-48"
    ],
-   "start": "2026-12-26T14:18:45Z",
-   "end": "2026-12-26T17:20:45Z",
+   "start": "2026-12-26T19:32:15Z",
+   "end": "2026-12-26T22:02:15Z",
    "last_report": null,
    "probability": "certain",
    "relation": "entorno",
@@ -355,6 +34,14 @@
    "lat": -33.73334,
    "lon": -70.73564,
    "geometry": [
+    [
+     -33.73233,
+     -70.74408
+    ],
+    [
+     -33.73247,
+     -70.7427
+    ],
     [
      -33.7325,
      -70.74247
@@ -394,49 +81,6 @@
     [
      -33.73334,
      -70.73564
-    ]
-   ],
-   "severity": "media",
-   "related_works": []
-  },
-  {
-   "id": "TTI-63b3fdae-4bea-4989-ae6f-7b16504f013b-TTL29187451156014002",
-   "category": 6,
-   "category_name": "Congestión",
-   "icon": "🚗",
-   "magnitude": 3,
-   "magnitude_name": "mayor",
-   "delay_s": 128,
-   "length_m": 135,
-   "description": "Tráfico parado",
-   "from": "Calle Arturo Prat",
-   "to": "Calle José Manuel Balmaceda",
-   "road_numbers": [],
-   "start": "2026-12-26T15:43:45Z",
-   "end": "2026-12-26T16:43:45Z",
-   "last_report": null,
-   "probability": "certain",
-   "relation": "entorno",
-   "dist_m": 378,
-   "route": "R5",
-   "km": 34.25,
-   "km_from": 34.25,
-   "km_to": 34.25,
-   "sector": "Buin",
-   "lat": -33.73414,
-   "lon": -70.73878,
-   "geometry": [
-    [
-     -33.73414,
-     -70.73878
-    ],
-    [
-     -33.7333,
-     -70.73864
-    ],
-    [
-     -33.73294,
-     -70.73858
     ]
    ],
    "severity": "media",
