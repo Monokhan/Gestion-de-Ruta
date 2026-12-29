@@ -56576,7 +56576,7 @@
    "related_works": [],
    "first_seen": "2026-12-28T16:01:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-29T14:37:58-03:00",
+   "last_seen": "2026-12-29T19:49:53-03:00",
    "active": true
   },
   "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTR29276903624030000": {
@@ -56691,7 +56691,7 @@
    "related_works": [],
    "first_seen": "2026-12-28T16:01:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-29T14:37:58-03:00",
+   "last_seen": "2026-12-29T19:49:53-03:00",
    "active": true
   },
   "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29112425200033000": {
@@ -56932,7 +56932,7 @@
    "related_works": [],
    "first_seen": "2026-12-28T16:01:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-29T14:37:58-03:00",
+   "last_seen": "2026-12-29T19:49:53-03:00",
    "active": true
   },
   "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29092225896009000": {
@@ -57202,6 +57202,527 @@
    "first_seen": "2026-12-29T14:37:58-03:00",
    "notified": false,
    "last_seen": "2026-12-29T14:37:58-03:00",
+   "active": false,
+   "cleared_at": "2026-12-29T19:49:53-03:00"
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL28630535168020000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL28630535168020000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 137,
+   "length_m": 350,
+   "description": "Tráfico parado",
+   "from": "Calle Los Arados",
+   "to": "Calle Las Heras Sur",
+   "road_numbers": [
+    "J-615"
+   ],
+   "start": "2026-12-29T22:38:15Z",
+   "end": "2026-12-29T23:08:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 62,
+   "route": "R5",
+   "km": 189.81,
+   "km_from": 189.81,
+   "km_to": 189.81,
+   "sector": "Curicó",
+   "lat": -34.984,
+   "lon": -71.21567,
+   "geometry": [
+    [
+     -34.9865,
+     -71.21334
+    ],
+    [
+     -34.98643,
+     -71.21341
+    ],
+    [
+     -34.9862,
+     -71.21362
+    ],
+    [
+     -34.98618,
+     -71.21364
+    ],
+    [
+     -34.98608,
+     -71.21373
+    ],
+    [
+     -34.98602,
+     -71.2138
+    ],
+    [
+     -34.98586,
+     -71.21394
+    ],
+    [
+     -34.98548,
+     -71.21428
+    ],
+    [
+     -34.98515,
+     -71.2146
+    ],
+    [
+     -34.98417,
+     -71.21552
+    ],
+    [
+     -34.984,
+     -71.21567
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-29T19:49:53-03:00",
+   "notified": false,
+   "last_seen": "2026-12-29T19:49:53-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29274017864027000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29274017864027000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 167,
+   "length_m": 556,
+   "description": "Tráfico en cola",
+   "from": "Calle Cleopatra",
+   "to": "Autopista Acceso Sur / Caletera Acceso Sur",
+   "road_numbers": [],
+   "start": "2026-12-29T22:46:15Z",
+   "end": "2026-12-29T23:08:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 4,
+   "route": "ASS",
+   "km": 5.72,
+   "km_from": 5.72,
+   "km_to": 5.72,
+   "sector": "Gabriela",
+   "lat": -33.58312,
+   "lon": -70.6107,
+   "geometry": [
+    [
+     -33.5824,
+     -70.60525
+    ],
+    [
+     -33.58244,
+     -70.60556
+    ],
+    [
+     -33.58247,
+     -70.60584
+    ],
+    [
+     -33.5825,
+     -70.60603
+    ],
+    [
+     -33.58254,
+     -70.60632
+    ],
+    [
+     -33.58255,
+     -70.60641
+    ],
+    [
+     -33.58257,
+     -70.60656
+    ],
+    [
+     -33.58259,
+     -70.60668
+    ],
+    [
+     -33.5826,
+     -70.60676
+    ],
+    [
+     -33.58266,
+     -70.60723
+    ],
+    [
+     -33.58268,
+     -70.60736
+    ],
+    [
+     -33.58272,
+     -70.60763
+    ],
+    [
+     -33.58277,
+     -70.60803
+    ],
+    [
+     -33.58289,
+     -70.60885
+    ],
+    [
+     -33.58296,
+     -70.6093
+    ],
+    [
+     -33.58299,
+     -70.6096
+    ],
+    [
+     -33.583,
+     -70.60973
+    ],
+    [
+     -33.58301,
+     -70.60984
+    ],
+    [
+     -33.58312,
+     -70.6107
+    ],
+    [
+     -33.58314,
+     -70.6108
+    ],
+    [
+     -33.58315,
+     -70.61089
+    ],
+    [
+     -33.58318,
+     -70.61107
+    ],
+    [
+     -33.5832,
+     -70.61117
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-29T19:49:53-03:00",
+   "notified": false,
+   "last_seen": "2026-12-29T19:49:53-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29190336844014000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29190336844014000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 289,
+   "length_m": 241,
+   "description": "Tráfico parado",
+   "from": "Calle El Maquinista",
+   "to": "Calle Bernardino Bravo",
+   "road_numbers": [],
+   "start": "2026-12-29T20:54:45Z",
+   "end": "2026-12-29T23:10:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 342,
+   "route": "R5",
+   "km": 33.58,
+   "km_from": 33.58,
+   "km_to": 33.82,
+   "sector": "Buin",
+   "lat": -33.73106,
+   "lon": -70.72885,
+   "geometry": [
+    [
+     -33.73106,
+     -70.72885
+    ],
+    [
+     -33.73212,
+     -70.7291
+    ],
+    [
+     -33.73237,
+     -70.72916
+    ],
+    [
+     -33.73319,
+     -70.72933
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-29T19:49:53-03:00",
+   "notified": false,
+   "last_seen": "2026-12-29T19:49:53-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29187451428021000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29187451428021000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 1,
+   "magnitude_name": "menor",
+   "delay_s": 107,
+   "length_m": 371,
+   "description": "Tráfico lento",
+   "from": "Calle Maipú",
+   "to": "Avenida Estadio",
+   "road_numbers": [],
+   "start": "2026-12-29T22:07:15Z",
+   "end": "2026-12-29T23:08:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 48,
+   "route": "R5",
+   "km": 34.28,
+   "km_from": 33.93,
+   "km_to": 34.28,
+   "sector": "Buin",
+   "lat": -33.73549,
+   "lon": -70.73558,
+   "geometry": [
+    [
+     -33.73549,
+     -70.73558
+    ],
+    [
+     -33.73538,
+     -70.73553
+    ],
+    [
+     -33.73449,
+     -70.73554
+    ],
+    [
+     -33.73383,
+     -70.73553
+    ],
+    [
+     -33.73369,
+     -70.73553
+    ],
+    [
+     -33.73335,
+     -70.73552
+    ],
+    [
+     -33.73278,
+     -70.73551
+    ],
+    [
+     -33.73216,
+     -70.7355
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-29T19:49:53-03:00",
+   "notified": false,
+   "last_seen": "2026-12-29T19:49:53-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29265361016012000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29265361016012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 159,
+   "length_m": 492,
+   "description": "Tráfico en cola",
+   "from": "Avenida Ejército Libertador",
+   "to": "Calle Eyzaguirre",
+   "road_numbers": [],
+   "start": "2026-12-29T22:48:15Z",
+   "end": "2026-12-29T23:08:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 254,
+   "route": "ASS",
+   "km": 9.5,
+   "km_from": 9.5,
+   "km_to": 9.5,
+   "sector": "Sargento Menadier",
+   "lat": -33.615,
+   "lon": -70.59762,
+   "geometry": [
+    [
+     -33.61441,
+     -70.59235
+    ],
+    [
+     -33.61445,
+     -70.59308
+    ],
+    [
+     -33.61446,
+     -70.59323
+    ],
+    [
+     -33.61447,
+     -70.59341
+    ],
+    [
+     -33.61449,
+     -70.59362
+    ],
+    [
+     -33.61452,
+     -70.59383
+    ],
+    [
+     -33.61458,
+     -70.59428
+    ],
+    [
+     -33.61464,
+     -70.59475
+    ],
+    [
+     -33.6147,
+     -70.59521
+    ],
+    [
+     -33.61478,
+     -70.59584
+    ],
+    [
+     -33.61478,
+     -70.59586
+    ],
+    [
+     -33.6148,
+     -70.59607
+    ],
+    [
+     -33.615,
+     -70.59762
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-29T19:49:53-03:00",
+   "notified": false,
+   "last_seen": "2026-12-29T19:49:53-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29204764840022001": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29204764840022001",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 80,
+   "length_m": 249,
+   "description": "Tráfico en cola",
+   "from": "Autopista Central",
+   "to": "Calle Ribera Norte Rio Maipo",
+   "road_numbers": [],
+   "start": "2026-12-29T22:29:45Z",
+   "end": "2026-12-29T23:08:45Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 101,
+   "route": "R5",
+   "km": 29.5,
+   "km_from": 29.5,
+   "km_to": 29.5,
+   "sector": "Buin",
+   "lat": -33.6938,
+   "lon": -70.72338,
+   "geometry": [
+    [
+     -33.69341,
+     -70.72275
+    ],
+    [
+     -33.69356,
+     -70.72273
+    ],
+    [
+     -33.69361,
+     -70.72273
+    ],
+    [
+     -33.69369,
+     -70.72275
+    ],
+    [
+     -33.69375,
+     -70.72279
+    ],
+    [
+     -33.6938,
+     -70.72286
+    ],
+    [
+     -33.69381,
+     -70.72294
+    ],
+    [
+     -33.69384,
+     -70.72308
+    ],
+    [
+     -33.69383,
+     -70.72324
+    ],
+    [
+     -33.6938,
+     -70.72338
+    ],
+    [
+     -33.69376,
+     -70.72346
+    ],
+    [
+     -33.69371,
+     -70.72352
+    ],
+    [
+     -33.69363,
+     -70.72356
+    ],
+    [
+     -33.69348,
+     -70.72363
+    ],
+    [
+     -33.69304,
+     -70.72378
+    ],
+    [
+     -33.69279,
+     -70.72389
+    ],
+    [
+     -33.69269,
+     -70.72396
+    ],
+    [
+     -33.69258,
+     -70.72405
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-29T19:49:53-03:00",
+   "notified": false,
+   "last_seen": "2026-12-29T19:49:53-03:00",
    "active": true
   }
  }
