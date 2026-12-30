@@ -56576,7 +56576,7 @@
    "related_works": [],
    "first_seen": "2026-12-28T16:01:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-30T00:06:15-03:00",
+   "last_seen": "2026-12-30T07:45:11-03:00",
    "active": true
   },
   "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTR29276903624030000": {
@@ -56691,7 +56691,7 @@
    "related_works": [],
    "first_seen": "2026-12-28T16:01:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-30T00:06:15-03:00",
+   "last_seen": "2026-12-30T07:45:11-03:00",
    "active": true
   },
   "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29112425200033000": {
@@ -56932,7 +56932,7 @@
    "related_works": [],
    "first_seen": "2026-12-28T16:01:08-03:00",
    "notified": false,
-   "last_seen": "2026-12-30T00:06:15-03:00",
+   "last_seen": "2026-12-30T07:45:11-03:00",
    "active": true
   },
   "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29092225896009000": {
@@ -57926,7 +57926,8 @@
    "first_seen": "2026-12-30T00:06:15-03:00",
    "notified": false,
    "last_seen": "2026-12-30T00:06:15-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-30T07:45:11-03:00"
   },
   "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTR29274017864006000": {
    "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTR29274017864006000",
@@ -57985,7 +57986,8 @@
    "first_seen": "2026-12-30T00:06:15-03:00",
    "notified": false,
    "last_seen": "2026-12-30T00:06:15-03:00",
-   "active": true
+   "active": false,
+   "cleared_at": "2026-12-30T07:45:11-03:00"
   },
   "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTR29274017792006000": {
    "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTR29274017792006000",
@@ -58052,6 +58054,595 @@
    "first_seen": "2026-12-30T00:06:15-03:00",
    "notified": false,
    "last_seen": "2026-12-30T00:06:15-03:00",
+   "active": false,
+   "cleared_at": "2026-12-30T07:45:11-03:00"
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29265360820021000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29265360820021000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 161,
+   "length_m": 213,
+   "description": "Tráfico parado",
+   "from": "Calle San Pedro",
+   "to": "Avenida Cuatro Oriente / Calle Arco Iris",
+   "road_numbers": [],
+   "start": "2026-12-30T10:38:15Z",
+   "end": "2026-12-30T11:04:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 7,
+   "route": "ASS",
+   "km": 9.91,
+   "km_from": 9.86,
+   "km_to": 9.92,
+   "sector": "Sargento Menadier",
+   "lat": -33.61939,
+   "lon": -70.59913,
+   "geometry": [
+    [
+     -33.61938,
+     -70.59935
+    ],
+    [
+     -33.61913,
+     -70.59939
+    ],
+    [
+     -33.61898,
+     -70.59942
+    ],
+    [
+     -33.619,
+     -70.59963
+    ],
+    [
+     -33.61902,
+     -70.59978
+    ],
+    [
+     -33.61903,
+     -70.59982
+    ],
+    [
+     -33.61904,
+     -70.59985
+    ],
+    [
+     -33.61906,
+     -70.5999
+    ],
+    [
+     -33.61909,
+     -70.59993
+    ],
+    [
+     -33.61914,
+     -70.59996
+    ],
+    [
+     -33.61921,
+     -70.59997
+    ],
+    [
+     -33.61929,
+     -70.59995
+    ],
+    [
+     -33.6193,
+     -70.59994
+    ],
+    [
+     -33.61931,
+     -70.59993
+    ],
+    [
+     -33.61933,
+     -70.59989
+    ],
+    [
+     -33.61935,
+     -70.59981
+    ],
+    [
+     -33.61937,
+     -70.59975
+    ],
+    [
+     -33.61938,
+     -70.59967
+    ],
+    [
+     -33.61938,
+     -70.59949
+    ],
+    [
+     -33.61938,
+     -70.59935
+    ],
+    [
+     -33.61939,
+     -70.59913
+    ],
+    [
+     -33.61938,
+     -70.59895
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-30T07:45:11-03:00",
+   "notified": false,
+   "last_seen": "2026-12-30T07:45:11-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL28823867940015000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL28823867940015000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 213,
+   "length_m": 138,
+   "description": "Tráfico parado",
+   "from": "San Fernando",
+   "to": "Carretera Panamericana Sur",
+   "road_numbers": [],
+   "start": "2026-12-30T10:42:45Z",
+   "end": "2026-12-30T11:04:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 33,
+   "route": "R5",
+   "km": 139.87,
+   "km_from": 139.87,
+   "km_to": 140.01,
+   "sector": "San Fernando",
+   "lat": -34.60071,
+   "lon": -70.97804,
+   "geometry": [
+    [
+     -34.60071,
+     -70.97804
+    ],
+    [
+     -34.60098,
+     -70.97827
+    ],
+    [
+     -34.60173,
+     -70.97888
+    ]
+   ],
+   "severity": "alta",
+   "related_works": [],
+   "first_seen": "2026-12-30T07:45:11-03:00",
+   "notified": false,
+   "last_seen": "2026-12-30T07:45:11-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29282675036025000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29282675036025000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 2,
+   "magnitude_name": "moderada",
+   "delay_s": 248,
+   "length_m": 2108,
+   "description": "Tráfico en cola",
+   "from": "Autopista Enlace Acceso Sur",
+   "to": "Autopista Vespucio Sur Express",
+   "road_numbers": [
+    "79"
+   ],
+   "start": "2026-12-30T09:51:15Z",
+   "end": "2026-12-30T13:44:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 0,
+   "route": "ASS",
+   "km": 1.41,
+   "km_from": 1.0,
+   "km_to": 3.02,
+   "sector": "Túnel Acceso Sur",
+   "lat": -33.54511,
+   "lon": -70.61917,
+   "geometry": [
+    [
+     -33.55917,
+     -70.61548
+    ],
+    [
+     -33.55871,
+     -70.61561
+    ],
+    [
+     -33.55834,
+     -70.61572
+    ],
+    [
+     -33.55704,
+     -70.61605
+    ],
+    [
+     -33.55643,
+     -70.6162
+    ],
+    [
+     -33.55637,
+     -70.61621
+    ],
+    [
+     -33.55492,
+     -70.61661
+    ],
+    [
+     -33.5545,
+     -70.61672
+    ],
+    [
+     -33.55404,
+     -70.61684
+    ],
+    [
+     -33.55382,
+     -70.6169
+    ],
+    [
+     -33.5531,
+     -70.6171
+    ],
+    [
+     -33.55156,
+     -70.61753
+    ],
+    [
+     -33.55123,
+     -70.61762
+    ],
+    [
+     -33.5509,
+     -70.61771
+    ],
+    [
+     -33.55017,
+     -70.61791
+    ],
+    [
+     -33.5498,
+     -70.618
+    ],
+    [
+     -33.54887,
+     -70.61823
+    ],
+    [
+     -33.54854,
+     -70.61828
+    ],
+    [
+     -33.54831,
+     -70.6183
+    ],
+    [
+     -33.5478,
+     -70.61834
+    ],
+    [
+     -33.5471,
+     -70.61839
+    ],
+    [
+     -33.54673,
+     -70.61844
+    ],
+    [
+     -33.5466,
+     -70.61847
+    ],
+    [
+     -33.54622,
+     -70.61858
+    ],
+    [
+     -33.54552,
+     -70.61889
+    ],
+    [
+     -33.54532,
+     -70.61903
+    ],
+    [
+     -33.54511,
+     -70.61917
+    ],
+    [
+     -33.54469,
+     -70.61939
+    ],
+    [
+     -33.54416,
+     -70.61961
+    ],
+    [
+     -33.54366,
+     -70.61978
+    ],
+    [
+     -33.54287,
+     -70.62005
+    ],
+    [
+     -33.54268,
+     -70.62011
+    ],
+    [
+     -33.54247,
+     -70.62015
+    ],
+    [
+     -33.54213,
+     -70.62019
+    ],
+    [
+     -33.54206,
+     -70.62017
+    ],
+    [
+     -33.5419,
+     -70.62019
+    ],
+    [
+     -33.54155,
+     -70.62026
+    ],
+    [
+     -33.54126,
+     -70.62031
+    ],
+    [
+     -33.54112,
+     -70.62033
+    ],
+    [
+     -33.54074,
+     -70.62037
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-30T07:45:11-03:00",
+   "notified": false,
+   "last_seen": "2026-12-30T07:45:11-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29190336804012000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29190336804012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 190,
+   "length_m": 247,
+   "description": "Tráfico parado",
+   "from": "Calle Caletera Ruta 5 Sur",
+   "to": "Camino Estacion",
+   "road_numbers": [],
+   "start": "2026-12-30T10:40:45Z",
+   "end": "2026-12-30T11:05:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 253,
+   "route": "R5",
+   "km": 33.88,
+   "km_from": 33.82,
+   "km_to": 33.88,
+   "sector": "Buin",
+   "lat": -33.73323,
+   "lon": -70.73097,
+   "geometry": [
+    [
+     -33.73323,
+     -70.73097
+    ],
+    [
+     -33.73321,
+     -70.73016
+    ],
+    [
+     -33.73319,
+     -70.72933
+    ],
+    [
+     -33.73361,
+     -70.72941
+    ],
+    [
+     -33.73404,
+     -70.72949
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-30T07:45:11-03:00",
+   "notified": false,
+   "last_seen": "2026-12-30T07:45:11-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29158595320012000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL29158595320012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 3,
+   "magnitude_name": "mayor",
+   "delay_s": 185,
+   "length_m": 361,
+   "description": "Tráfico parado",
+   "from": "Avenida Presidente José Joaquín Prieto Vial / Calle Diez Oriente",
+   "to": "Avenida General Baquedano / Avenida Paine",
+   "road_numbers": [],
+   "start": "2026-12-30T10:41:15Z",
+   "end": "2026-12-30T11:04:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "entorno",
+   "dist_m": 283,
+   "route": "R5",
+   "km": 43.0,
+   "km_from": 43.0,
+   "km_to": 43.0,
+   "sector": "Paine",
+   "lat": -33.81332,
+   "lon": -70.74719,
+   "geometry": [
+    [
+     -33.81332,
+     -70.74719
+    ],
+    [
+     -33.81348,
+     -70.74584
+    ],
+    [
+     -33.81363,
+     -70.74471
+    ],
+    [
+     -33.81375,
+     -70.74369
+    ],
+    [
+     -33.81378,
+     -70.74347
+    ],
+    [
+     -33.81379,
+     -70.74333
+    ]
+   ],
+   "severity": "media",
+   "related_works": [],
+   "first_seen": "2026-12-30T07:45:11-03:00",
+   "notified": false,
+   "last_seen": "2026-12-30T07:45:11-03:00",
+   "active": true
+  },
+  "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL28630535132012000": {
+   "id": "TTI-a5957e7b-b409-4c2e-9917-695f2b6ecb48-TTL28630535132012000",
+   "category": 6,
+   "category_name": "Congestión",
+   "icon": "🚗",
+   "magnitude": 1,
+   "magnitude_name": "menor",
+   "delay_s": 130,
+   "length_m": 884,
+   "description": "Tráfico lento",
+   "from": "Avenida Arturo Alessandri",
+   "to": "Camino a Zapallar",
+   "road_numbers": [],
+   "start": "2026-12-30T10:41:45Z",
+   "end": "2026-12-30T11:04:15Z",
+   "last_report": null,
+   "probability": "certain",
+   "relation": "ruta",
+   "dist_m": 22,
+   "route": "R5",
+   "km": 189.65,
+   "km_from": 188.92,
+   "km_to": 189.81,
+   "sector": "Curicó",
+   "lat": -34.98281,
+   "lon": -71.21459,
+   "geometry": [
+    [
+     -34.97875,
+     -71.20838
+    ],
+    [
+     -34.97902,
+     -71.2088
+    ],
+    [
+     -34.97922,
+     -71.20905
+    ],
+    [
+     -34.97943,
+     -71.20934
+    ],
+    [
+     -34.97957,
+     -71.20955
+    ],
+    [
+     -34.97985,
+     -71.20997
+    ],
+    [
+     -34.98028,
+     -71.21064
+    ],
+    [
+     -34.98147,
+     -71.21244
+    ],
+    [
+     -34.98253,
+     -71.21405
+    ],
+    [
+     -34.98254,
+     -71.21407
+    ],
+    [
+     -34.98262,
+     -71.21422
+    ],
+    [
+     -34.98267,
+     -71.21434
+    ],
+    [
+     -34.98272,
+     -71.21445
+    ],
+    [
+     -34.98281,
+     -71.21459
+    ],
+    [
+     -34.98299,
+     -71.21485
+    ],
+    [
+     -34.98314,
+     -71.21506
+    ],
+    [
+     -34.98346,
+     -71.21553
+    ],
+    [
+     -34.98373,
+     -71.21593
+    ]
+   ],
+   "severity": "baja",
+   "related_works": [],
+   "first_seen": "2026-12-30T07:45:11-03:00",
+   "notified": false,
+   "last_seen": "2026-12-30T07:45:11-03:00",
    "active": true
   }
  }
