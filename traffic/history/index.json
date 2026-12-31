@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:41:32-03:00",
+ "generated_at": "2026-12-31T16:07:41-03:00",
  "months": {
   "2026-11": {
    "file": "traffic/history/2026-11.csv",
@@ -8,8 +8,8 @@
   },
   "2026-12": {
    "file": "traffic/history/2026-12.csv",
-   "rows": 4418,
-   "bytes": 260475
+   "rows": 4465,
+   "bytes": 263257
   }
  }
 }
