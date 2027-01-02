@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:31:19-03:00",
+ "generated_at": "2027-01-02T13:31:41-03:00",
  "months": {
   "2026-11": {
    "n": 604,
@@ -29,6 +29,17 @@
     "baja": 120
    },
    "file": "incidents/history/2026-12.json"
+  },
+  "2027-01": {
+   "n": 1,
+   "en_ruta": 0,
+   "por_categoria": {
+    "Congestión": 1
+   },
+   "por_severidad": {
+    "baja": 1
+   },
+   "file": "incidents/history/2027-01.json"
   }
  }
 }
